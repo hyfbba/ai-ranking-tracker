@@ -1,0 +1,36 @@
+name: Fetch ranking data
+
+on:
+  schedule:
+    # 每 6 小时抓一次榜单（UTC 00/06/12/18 点）
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install pyarrow
+
+      - name: Fetch latest rankings
+        run: python3 scripts/fetch_data.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "chore(data): update ranking snapshots [skip ci]"
+          git push
