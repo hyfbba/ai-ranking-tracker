@@ -1,5 +1,7 @@
 # AI 榜单
 
+[![Android CI](https://github.com/hyfbba/ai-ranking-tracker/actions/workflows/android.yml/badge.svg)](https://github.com/hyfbba/ai-ranking-tracker/actions/workflows/android.yml)
+
 Android 应用：LMArena、SuperCLUE、OpenCompass 模型排名一览。
 
 ## 功能
