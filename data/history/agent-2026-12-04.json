@@ -1,0 +1,608 @@
+{
+  "board": "agent",
+  "source": "BenchLeader",
+  "fetchedAt": 1796527160775,
+  "resultDate": "2026-12-04",
+  "entries": [
+    {
+      "rank": 1,
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "score": 1434.8,
+      "index": 78.6,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/claude-fable-5-2"
+    },
+    {
+      "rank": 2,
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "score": 1347.8,
+      "index": 79.0,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/claude-opus-5-5"
+    },
+    {
+      "rank": 3,
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "score": 1313.8,
+      "index": 83.6,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gemini-4-neon"
+    },
+    {
+      "rank": 4,
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "score": 1304.9,
+      "index": 80.5,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/gemini-4-carbon"
+    },
+    {
+      "rank": 5,
+      "name": "GPT-6 Astra",
+      "vendor": "OpenAI",
+      "score": 1281.9,
+      "index": 75.1,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-astra"
+    },
+    {
+      "rank": 6,
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "score": 1281.2,
+      "index": 75.4,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/claude-sonnet-5-5"
+    },
+    {
+      "rank": 7,
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "score": 1276.1,
+      "index": 73.0,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/claude-opus-5-5"
+    },
+    {
+      "rank": 8,
+      "name": "Claude Fable 5.1",
+      "vendor": "Anthropic",
+      "score": 1272.4,
+      "index": 73.9,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/claude-fable-5-1"
+    },
+    {
+      "rank": 9,
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "score": 1262.3,
+      "index": 78.9,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gemini-4-hydrogen"
+    },
+    {
+      "rank": 10,
+      "name": "GPT-6.1 Sol",
+      "vendor": "OpenAI",
+      "score": 1237.9,
+      "index": 74.7,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-1-sol"
+    },
+    {
+      "rank": 11,
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "score": 1236.2,
+      "index": 78.3,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-2-astra"
+    },
+    {
+      "rank": 12,
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "score": 1231.8,
+      "index": 71.7,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-1-terra"
+    },
+    {
+      "rank": 13,
+      "name": "Gemini 4 Argon",
+      "vendor": "Google",
+      "score": 1231.5,
+      "index": 73.5,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/gemini-4-argon"
+    },
+    {
+      "rank": 14,
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "score": 1214.2,
+      "index": 76.2,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-2-sol"
+    },
+    {
+      "rank": 15,
+      "name": "GPT-6.1 Sol",
+      "vendor": "OpenAI",
+      "score": 1207.2,
+      "index": 72.5,
+      "priceUsdPerM": null,
+      "effort": "medium",
+      "url": "https://benchleader.com/models/gpt-6-1-sol"
+    },
+    {
+      "rank": 16,
+      "name": "Muse Wonder Full",
+      "vendor": "Meta",
+      "score": 1199.7,
+      "index": 73.0,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/muse-wonder-full"
+    },
+    {
+      "rank": 17,
+      "name": "New",
+      "vendor": "MiniMax",
+      "score": 1194.2,
+      "index": 69.9,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/new"
+    },
+    {
+      "rank": 18,
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "score": 1190.5,
+      "index": 68.8,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/claude-sonnet-5-5"
+    },
+    {
+      "rank": 19,
+      "name": "Claude Opus 5",
+      "vendor": "Anthropic",
+      "score": 1179.3,
+      "index": 70.1,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/claude-opus-5"
+    },
+    {
+      "rank": 20,
+      "name": "Claude Fable 5",
+      "vendor": "Anthropic",
+      "score": 1178.5,
+      "index": 69.3,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/claude-fable-5"
+    },
+    {
+      "rank": 21,
+      "name": "GPT-6 Sol",
+      "vendor": "OpenAI",
+      "score": 1175.8,
+      "index": 69.0,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-sol"
+    },
+    {
+      "rank": 22,
+      "name": "Qwen4 Max",
+      "vendor": "Alibaba",
+      "score": 1171.6,
+      "index": 71.7,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/qwen4-max"
+    },
+    {
+      "rank": 23,
+      "name": "Hy4",
+      "vendor": "Tencent",
+      "score": 1167.0,
+      "index": 67.5,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/hy4"
+    },
+    {
+      "rank": 24,
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "score": 1152.7,
+      "index": 69.5,
+      "priceUsdPerM": null,
+      "effort": "medium",
+      "url": "https://benchleader.com/models/gpt-6-1-terra"
+    },
+    {
+      "rank": 25,
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "score": 1146.5,
+      "index": 70.3,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/kimi-k3-1-pro"
+    },
+    {
+      "rank": 26,
+      "name": "GPT-5.6 Sol",
+      "vendor": "OpenAI",
+      "score": 1144.8,
+      "index": 67.0,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gpt-5-6-sol"
+    },
+    {
+      "rank": 27,
+      "name": "GLM 5.4",
+      "vendor": "Zhipu AI",
+      "score": 1130.8,
+      "index": 66.8,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/glm-5-4"
+    },
+    {
+      "rank": 28,
+      "name": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "score": 1120.3,
+      "index": 65.4,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/gemini-3-8-flash"
+    },
+    {
+      "rank": 29,
+      "name": "Grok 4.7",
+      "vendor": "xAI",
+      "score": 1115.6,
+      "index": 63.7,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/grok-4-7"
+    },
+    {
+      "rank": 30,
+      "name": "Muse Spark 1.3",
+      "vendor": "Meta",
+      "score": 1111.9,
+      "index": 67.9,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/muse-spark-1-3"
+    },
+    {
+      "rank": 31,
+      "name": "Claude Sonnet 5",
+      "vendor": "Anthropic",
+      "score": 1111.9,
+      "index": 63.1,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/claude-sonnet-5"
+    },
+    {
+      "rank": 32,
+      "name": "Muse Wonder",
+      "vendor": "Meta",
+      "score": 1104.2,
+      "index": 69.2,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/muse-wonder"
+    },
+    {
+      "rank": 33,
+      "name": "Inkling 2 Small",
+      "vendor": "其他",
+      "score": 1104.0,
+      "index": 63.1,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/inkling-2-small"
+    },
+    {
+      "rank": 34,
+      "name": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "score": 1102.5,
+      "index": 61.8,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/claude-haiku-5-5"
+    },
+    {
+      "rank": 35,
+      "name": "DeepSeek V4.1 Flash 1017",
+      "vendor": "DeepSeek",
+      "score": 1102.0,
+      "index": 66.4,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/deepseek-v4-1-flash-1017"
+    },
+    {
+      "rank": 36,
+      "name": "MiMo-V2.6-Pro",
+      "vendor": "Xiaomi",
+      "score": 1101.9,
+      "index": 63.1,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/mimo-v2-6-pro"
+    },
+    {
+      "rank": 37,
+      "name": "Grok 4.6",
+      "vendor": "xAI",
+      "score": 1100.5,
+      "index": 64.8,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/grok-4-6"
+    },
+    {
+      "rank": 38,
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "score": 1099.5,
+      "index": 61.6,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/gpt-6-luna"
+    },
+    {
+      "rank": 39,
+      "name": "Muse Ember",
+      "vendor": "Meta",
+      "score": 1096.7,
+      "index": 63.1,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/muse-ember"
+    },
+    {
+      "rank": 40,
+      "name": "GLM 5.3",
+      "vendor": "Zhipu AI",
+      "score": 1096.2,
+      "index": 63.5,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/glm-5-3"
+    },
+    {
+      "rank": 41,
+      "name": "Kimi K3",
+      "vendor": "Moonshot AI",
+      "score": 1095.8,
+      "index": 65.8,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/kimi-k3"
+    },
+    {
+      "rank": 42,
+      "name": "GPT-5.5",
+      "vendor": "OpenAI",
+      "score": 1095.7,
+      "index": 68.4,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gpt-5-5"
+    },
+    {
+      "rank": 43,
+      "name": "Qwen3.8 Max",
+      "vendor": "Alibaba",
+      "score": 1088.5,
+      "index": 65.6,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/qwen3-8-max"
+    },
+    {
+      "rank": 44,
+      "name": "GLM 5.2",
+      "vendor": "Zhipu AI",
+      "score": 1087.4,
+      "index": 62.0,
+      "priceUsdPerM": null,
+      "effort": "max",
+      "url": "https://benchleader.com/models/glm-5-2"
+    },
+    {
+      "rank": 45,
+      "name": "New",
+      "vendor": "Alibaba",
+      "score": 1087.2,
+      "index": null,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/new"
+    },
+    {
+      "rank": 46,
+      "name": "GPT-5.4",
+      "vendor": "OpenAI",
+      "score": 1086.2,
+      "index": 62.1,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/gpt-5-4"
+    },
+    {
+      "rank": 47,
+      "name": "MiMo-V2.6-Flash",
+      "vendor": "Xiaomi",
+      "score": 1080.0,
+      "index": 60.3,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/mimo-v2-6-flash"
+    },
+    {
+      "rank": 48,
+      "name": "DeepSeek V4 Pro",
+      "vendor": "DeepSeek",
+      "score": 1074.1,
+      "index": 60.0,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/deepseek-v4-pro"
+    },
+    {
+      "rank": 49,
+      "name": "GPT-5.5",
+      "vendor": "OpenAI",
+      "score": 1065.0,
+      "index": 64.0,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/gpt-5-5"
+    },
+    {
+      "rank": 50,
+      "name": "GPT-5.6 Terra",
+      "vendor": "OpenAI",
+      "score": 1063.7,
+      "index": 62.5,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gpt-5-6-terra"
+    },
+    {
+      "rank": 51,
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "score": 1061.2,
+      "index": 57.0,
+      "priceUsdPerM": null,
+      "effort": "medium",
+      "url": "https://benchleader.com/models/gpt-6-luna"
+    },
+    {
+      "rank": 52,
+      "name": "Gemini 3.7 Flash",
+      "vendor": "Google",
+      "score": 1060.3,
+      "index": 66.2,
+      "priceUsdPerM": null,
+      "effort": "high",
+      "url": "https://benchleader.com/models/gemini-3-7-flash"
+    },
+    {
+      "rank": 53,
+      "name": "GPT-5.6 Luna",
+      "vendor": "OpenAI",
+      "score": 1049.5,
+      "index": 61.3,
+      "priceUsdPerM": null,
+      "effort": "xhigh",
+      "url": "https://benchleader.com/models/gpt-5-6-luna"
+    },
+    {
+      "rank": 54,
+      "name": "GLM 5.3 Flash",
+      "vendor": "Zhipu AI",
+      "score": 1048.2,
+      "index": 65.1,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/glm-5-3-flash"
+    },
+    {
+      "rank": 55,
+      "name": "Step 5",
+      "vendor": "StepFun",
+      "score": 1043.9,
+      "index": 65.1,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/step-5"
+    },
+    {
+      "rank": 56,
+      "name": "MiniMax M3.1 Flash",
+      "vendor": "MiniMax",
+      "score": 1043.9,
+      "index": 62.1,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/minimax-m3-1-flash"
+    },
+    {
+      "rank": 57,
+      "name": "Gemini 3.1 Pro",
+      "vendor": "Google",
+      "score": 1039.8,
+      "index": 62.7,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/gemini-3-1-pro"
+    },
+    {
+      "rank": 58,
+      "name": "Qwen3.8-Flash-Next",
+      "vendor": "Alibaba",
+      "score": 1038.9,
+      "index": 61.7,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/qwen3-8-flash-next"
+    },
+    {
+      "rank": 59,
+      "name": "Qwen3.8 27B",
+      "vendor": "Alibaba",
+      "score": 1031.4,
+      "index": 59.3,
+      "priceUsdPerM": null,
+      "effort": null,
+      "url": "https://benchleader.com/models/qwen3-8-27b"
+    },
+    {
+      "rank": 60,
+      "name": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "score": 1015.8,
+      "index": 52.3,
+      "priceUsdPerM": null,
+      "effort": "low",
+      "url": "https://benchleader.com/models/gpt-6-luna"
+    }
+  ]
+}
