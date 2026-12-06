@@ -1,0 +1,18 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/release.keystore
+app/build/
+**/build/
+*.apk
+*.aab
+# Gradle wrapper jar 是二进制文件，推送工具传不了；CI 里用 `gradle wrapper` 生成
+gradle/wrapper/gradle-wrapper.jar
+__pycache__/
