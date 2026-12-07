@@ -1,7 +1,7 @@
 {
   "board": "text",
   "source": "Hugging Face 官方数据集",
-  "fetchedAt": 1796620853784,
+  "fetchedAt": 1796666208364,
   "resultDate": "2026-11-22",
   "entries": [
     {
@@ -17,9 +17,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 100.0,
-        "Creative Writing": 100.0,
-        "Coding": 100.0,
         "Multi-Turn": 100.0,
+        "Coding": 100.0,
+        "Creative Writing": 100.0,
         "Longer Query": 100.0,
         "Instruction Following": 100.0
       }
@@ -37,12 +37,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 99.0,
-        "Math": 100.0,
-        "Creative Writing": 99.5,
-        "Coding": 97.4,
         "Multi-Turn": 97.3,
+        "Coding": 97.4,
+        "Creative Writing": 99.5,
         "Longer Query": 99.3,
-        "Instruction Following": 99.6
+        "Instruction Following": 99.6,
+        "Math": 100.0
       }
     },
     {
@@ -58,12 +58,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 99.5,
-        "Math": 99.9,
-        "Creative Writing": 98.1,
-        "Coding": 99.0,
         "Multi-Turn": 94.7,
+        "Coding": 99.0,
+        "Creative Writing": 98.1,
         "Longer Query": 97.3,
-        "Instruction Following": 99.4
+        "Instruction Following": 99.4,
+        "Math": 99.9
       }
     },
     {
@@ -79,12 +79,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 97.6,
-        "Math": 97.1,
-        "Creative Writing": 99.6,
-        "Coding": 97.7,
         "Multi-Turn": 92.3,
+        "Coding": 97.7,
+        "Creative Writing": 99.6,
         "Longer Query": 96.6,
-        "Instruction Following": 99.2
+        "Instruction Following": 99.2,
+        "Math": 97.1
       }
     },
     {
@@ -100,12 +100,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 97.2,
-        "Math": 98.5,
-        "Creative Writing": 97.3,
-        "Coding": 96.0,
         "Multi-Turn": 90.6,
+        "Coding": 96.0,
+        "Creative Writing": 97.3,
         "Longer Query": 95.8,
-        "Instruction Following": 97.7
+        "Instruction Following": 97.7,
+        "Math": 98.5
       }
     },
     {
@@ -121,12 +121,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 96.9,
-        "Math": 98.2,
-        "Creative Writing": 94.4,
-        "Coding": 96.4,
         "Multi-Turn": 91.7,
+        "Coding": 96.4,
+        "Creative Writing": 94.4,
         "Longer Query": 94.5,
-        "Instruction Following": 97.1
+        "Instruction Following": 97.1,
+        "Math": 98.2
       }
     },
     {
@@ -142,12 +142,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 95.6,
-        "Math": 92.5,
-        "Creative Writing": 93.7,
-        "Coding": 95.4,
         "Multi-Turn": 93.2,
+        "Coding": 95.4,
+        "Creative Writing": 93.7,
         "Longer Query": 92.0,
-        "Instruction Following": 93.9
+        "Instruction Following": 93.9,
+        "Math": 92.5
       }
     },
     {
@@ -163,12 +163,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 96.0,
-        "Math": 96.2,
-        "Creative Writing": 96.6,
-        "Coding": 94.2,
         "Multi-Turn": 90.6,
+        "Coding": 94.2,
+        "Creative Writing": 96.6,
         "Longer Query": 95.5,
-        "Instruction Following": 96.8
+        "Instruction Following": 96.8,
+        "Math": 96.2
       }
     },
     {
@@ -184,12 +184,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 96.8,
-        "Math": 96.2,
-        "Creative Writing": 95.8,
-        "Coding": 96.7,
         "Multi-Turn": 93.3,
+        "Coding": 96.7,
+        "Creative Writing": 95.8,
         "Longer Query": 94.8,
-        "Instruction Following": 97.6
+        "Instruction Following": 97.6,
+        "Math": 96.2
       }
     },
     {
@@ -205,12 +205,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 95.1,
-        "Math": 97.2,
-        "Creative Writing": 94.6,
-        "Coding": 93.9,
         "Multi-Turn": 92.0,
+        "Coding": 93.9,
+        "Creative Writing": 94.6,
         "Longer Query": 93.3,
-        "Instruction Following": 94.1
+        "Instruction Following": 94.1,
+        "Math": 97.2
       }
     },
     {
@@ -226,12 +226,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 94.3,
-        "Math": 92.3,
-        "Creative Writing": 91.1,
-        "Coding": 93.9,
         "Multi-Turn": 90.4,
+        "Coding": 93.9,
+        "Creative Writing": 91.1,
         "Longer Query": 89.8,
-        "Instruction Following": 92.2
+        "Instruction Following": 92.2,
+        "Math": 92.3
       }
     },
     {
@@ -247,12 +247,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 95.4,
-        "Math": 93.0,
-        "Creative Writing": 91.4,
-        "Coding": 96.7,
         "Multi-Turn": 88.5,
+        "Coding": 96.7,
+        "Creative Writing": 91.4,
         "Longer Query": 92.6,
-        "Instruction Following": 94.1
+        "Instruction Following": 94.1,
+        "Math": 93.0
       }
     },
     {
@@ -268,12 +268,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 94.8,
-        "Math": 96.0,
-        "Creative Writing": 94.5,
-        "Coding": 94.9,
         "Multi-Turn": 92.4,
+        "Coding": 94.9,
+        "Creative Writing": 94.5,
         "Longer Query": 93.6,
-        "Instruction Following": 95.2
+        "Instruction Following": 95.2,
+        "Math": 96.0
       }
     },
     {
@@ -289,12 +289,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 94.6,
-        "Math": 93.5,
-        "Creative Writing": 93.5,
-        "Coding": 95.0,
         "Multi-Turn": 92.6,
+        "Coding": 95.0,
+        "Creative Writing": 93.5,
         "Longer Query": 92.8,
-        "Instruction Following": 94.6
+        "Instruction Following": 94.6,
+        "Math": 93.5
       }
     },
     {
@@ -310,12 +310,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 93.6,
-        "Math": 94.6,
-        "Creative Writing": 93.3,
-        "Coding": 92.9,
         "Multi-Turn": 90.4,
+        "Coding": 92.9,
+        "Creative Writing": 93.3,
         "Longer Query": 90.9,
-        "Instruction Following": 92.8
+        "Instruction Following": 92.8,
+        "Math": 94.6
       }
     },
     {
@@ -331,12 +331,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 93.8,
-        "Math": 94.5,
-        "Creative Writing": 93.0,
-        "Coding": 93.1,
         "Multi-Turn": 90.9,
+        "Coding": 93.1,
+        "Creative Writing": 93.0,
         "Longer Query": 90.8,
-        "Instruction Following": 92.7
+        "Instruction Following": 92.7,
+        "Math": 94.5
       }
     },
     {
@@ -352,12 +352,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.9,
-        "Math": 89.9,
-        "Creative Writing": 87.8,
-        "Coding": 93.3,
         "Multi-Turn": 91.2,
+        "Coding": 93.3,
+        "Creative Writing": 87.8,
         "Longer Query": 88.0,
-        "Instruction Following": 90.5
+        "Instruction Following": 90.5,
+        "Math": 89.9
       }
     },
     {
@@ -373,12 +373,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.5,
-        "Math": 94.5,
-        "Creative Writing": 91.3,
-        "Coding": 92.0,
         "Multi-Turn": 89.6,
+        "Coding": 92.0,
+        "Creative Writing": 91.3,
         "Longer Query": 89.1,
-        "Instruction Following": 90.5
+        "Instruction Following": 90.5,
+        "Math": 94.5
       }
     },
     {
@@ -394,12 +394,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.0,
-        "Math": 91.6,
-        "Creative Writing": 92.9,
-        "Coding": 90.8,
         "Multi-Turn": 90.1,
+        "Coding": 90.8,
+        "Creative Writing": 92.9,
         "Longer Query": 88.8,
-        "Instruction Following": 90.2
+        "Instruction Following": 90.2,
+        "Math": 91.6
       }
     },
     {
@@ -415,12 +415,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.5,
-        "Math": 90.2,
-        "Creative Writing": 92.8,
-        "Coding": 90.7,
         "Multi-Turn": 89.9,
+        "Coding": 90.7,
+        "Creative Writing": 92.8,
         "Longer Query": 87.0,
-        "Instruction Following": 89.3
+        "Instruction Following": 89.3,
+        "Math": 90.2
       }
     },
     {
@@ -436,12 +436,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.1,
-        "Math": 94.4,
-        "Creative Writing": 90.7,
-        "Coding": 91.8,
         "Multi-Turn": 89.9,
+        "Coding": 91.8,
+        "Creative Writing": 90.7,
         "Longer Query": 87.6,
-        "Instruction Following": 90.5
+        "Instruction Following": 90.5,
+        "Math": 94.4
       }
     },
     {
@@ -457,12 +457,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.2,
-        "Math": 91.1,
-        "Creative Writing": 86.6,
-        "Coding": 92.6,
         "Multi-Turn": 90.1,
+        "Coding": 92.6,
+        "Creative Writing": 86.6,
         "Longer Query": 85.5,
-        "Instruction Following": 89.2
+        "Instruction Following": 89.2,
+        "Math": 91.1
       }
     },
     {
@@ -478,12 +478,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.8,
-        "Math": 92.6,
-        "Creative Writing": 96.8,
-        "Coding": 91.2,
         "Multi-Turn": 86.8,
+        "Coding": 91.2,
+        "Creative Writing": 96.8,
         "Longer Query": 91.3,
-        "Instruction Following": 93.2
+        "Instruction Following": 93.2,
+        "Math": 92.6
       }
     },
     {
@@ -499,12 +499,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 93.1,
-        "Math": 93.0,
-        "Creative Writing": 89.0,
-        "Coding": 93.4,
         "Multi-Turn": 90.5,
+        "Coding": 93.4,
+        "Creative Writing": 89.0,
         "Longer Query": 90.1,
-        "Instruction Following": 92.6
+        "Instruction Following": 92.6,
+        "Math": 93.0
       }
     },
     {
@@ -520,12 +520,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.6,
-        "Math": 91.6,
-        "Creative Writing": 88.2,
-        "Coding": 92.5,
         "Multi-Turn": 89.3,
+        "Coding": 92.5,
+        "Creative Writing": 88.2,
         "Longer Query": 88.8,
-        "Instruction Following": 89.6
+        "Instruction Following": 89.6,
+        "Math": 91.6
       }
     },
     {
@@ -541,12 +541,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.9,
-        "Math": 93.8,
-        "Creative Writing": 89.8,
-        "Coding": 92.8,
         "Multi-Turn": 89.0,
+        "Coding": 92.8,
+        "Creative Writing": 89.8,
         "Longer Query": 89.6,
-        "Instruction Following": 92.3
+        "Instruction Following": 92.3,
+        "Math": 93.8
       }
     },
     {
@@ -562,12 +562,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.7,
-        "Math": 87.7,
-        "Creative Writing": 89.8,
-        "Coding": 90.7,
         "Multi-Turn": 89.1,
+        "Coding": 90.7,
+        "Creative Writing": 89.8,
         "Longer Query": 83.5,
-        "Instruction Following": 87.3
+        "Instruction Following": 87.3,
+        "Math": 87.7
       }
     },
     {
@@ -583,12 +583,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.7,
-        "Math": 94.6,
-        "Creative Writing": 87.6,
-        "Coding": 93.9,
         "Multi-Turn": 88.6,
+        "Coding": 93.9,
+        "Creative Writing": 87.6,
         "Longer Query": 89.0,
-        "Instruction Following": 92.2
+        "Instruction Following": 92.2,
+        "Math": 94.6
       }
     },
     {
@@ -604,12 +604,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.9,
-        "Math": 90.1,
-        "Creative Writing": 90.8,
-        "Coding": 91.3,
         "Multi-Turn": 89.2,
+        "Coding": 91.3,
+        "Creative Writing": 90.8,
         "Longer Query": 88.1,
-        "Instruction Following": 90.6
+        "Instruction Following": 90.6,
+        "Math": 90.1
       }
     },
     {
@@ -625,12 +625,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.4,
-        "Math": 91.7,
-        "Creative Writing": 89.0,
-        "Coding": 92.1,
         "Multi-Turn": 89.1,
+        "Coding": 92.1,
+        "Creative Writing": 89.0,
         "Longer Query": 89.1,
-        "Instruction Following": 91.9
+        "Instruction Following": 91.9,
+        "Math": 91.7
       }
     },
     {
@@ -646,12 +646,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.5,
-        "Math": 91.5,
-        "Creative Writing": 89.8,
-        "Coding": 91.4,
         "Multi-Turn": 88.2,
+        "Coding": 91.4,
+        "Creative Writing": 89.8,
         "Longer Query": 88.4,
-        "Instruction Following": 90.5
+        "Instruction Following": 90.5,
+        "Math": 91.5
       }
     },
     {
@@ -667,12 +667,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.1,
-        "Math": 93.0,
-        "Creative Writing": 90.5,
-        "Coding": 92.8,
         "Multi-Turn": 87.4,
+        "Coding": 92.8,
+        "Creative Writing": 90.5,
         "Longer Query": 89.0,
-        "Instruction Following": 92.5
+        "Instruction Following": 92.5,
+        "Math": 93.0
       }
     },
     {
@@ -688,12 +688,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.0,
-        "Math": 91.9,
-        "Creative Writing": 86.8,
-        "Coding": 92.4,
         "Multi-Turn": 89.7,
+        "Coding": 92.4,
+        "Creative Writing": 86.8,
         "Longer Query": 87.3,
-        "Instruction Following": 90.7
+        "Instruction Following": 90.7,
+        "Math": 91.9
       }
     },
     {
@@ -709,12 +709,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.6,
-        "Math": 91.2,
-        "Creative Writing": 87.3,
-        "Coding": 91.4,
         "Multi-Turn": 88.4,
+        "Coding": 91.4,
+        "Creative Writing": 87.3,
         "Longer Query": 85.5,
-        "Instruction Following": 89.8
+        "Instruction Following": 89.8,
+        "Math": 91.2
       }
     },
     {
@@ -730,12 +730,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.6,
-        "Math": 89.9,
-        "Creative Writing": 89.3,
-        "Coding": 88.2,
         "Multi-Turn": 88.4,
+        "Coding": 88.2,
+        "Creative Writing": 89.3,
         "Longer Query": 83.7,
-        "Instruction Following": 86.4
+        "Instruction Following": 86.4,
+        "Math": 89.9
       }
     },
     {
@@ -751,12 +751,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.1,
-        "Math": 90.9,
-        "Creative Writing": 86.8,
-        "Coding": 92.9,
         "Multi-Turn": 88.9,
+        "Coding": 92.9,
+        "Creative Writing": 86.8,
         "Longer Query": 88.6,
-        "Instruction Following": 91.6
+        "Instruction Following": 91.6,
+        "Math": 90.9
       }
     },
     {
@@ -772,12 +772,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.6,
-        "Math": 90.6,
-        "Creative Writing": 86.8,
-        "Coding": 93.2,
         "Multi-Turn": 87.2,
+        "Coding": 93.2,
+        "Creative Writing": 86.8,
         "Longer Query": 87.5,
-        "Instruction Following": 91.2
+        "Instruction Following": 91.2,
+        "Math": 90.6
       }
     },
     {
@@ -793,12 +793,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.5,
-        "Math": 89.7,
-        "Creative Writing": 88.9,
-        "Coding": 91.1,
         "Multi-Turn": 88.5,
+        "Coding": 91.1,
+        "Creative Writing": 88.9,
         "Longer Query": 86.3,
-        "Instruction Following": 88.5
+        "Instruction Following": 88.5,
+        "Math": 89.7
       }
     },
     {
@@ -814,12 +814,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.7,
-        "Math": 91.6,
-        "Creative Writing": 89.2,
-        "Coding": 91.8,
         "Multi-Turn": 89.0,
+        "Coding": 91.8,
+        "Creative Writing": 89.2,
         "Longer Query": 89.2,
-        "Instruction Following": 91.8
+        "Instruction Following": 91.8,
+        "Math": 91.6
       }
     },
     {
@@ -835,12 +835,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.0,
-        "Math": 88.9,
-        "Creative Writing": 86.7,
-        "Coding": 91.4,
         "Multi-Turn": 86.0,
+        "Coding": 91.4,
+        "Creative Writing": 86.7,
         "Longer Query": 85.6,
-        "Instruction Following": 91.0
+        "Instruction Following": 91.0,
+        "Math": 88.9
       }
     },
     {
@@ -856,12 +856,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.4,
-        "Math": 86.7,
-        "Creative Writing": 89.1,
-        "Coding": 87.3,
         "Multi-Turn": 86.1,
+        "Coding": 87.3,
+        "Creative Writing": 89.1,
         "Longer Query": 83.4,
-        "Instruction Following": 86.5
+        "Instruction Following": 86.5,
+        "Math": 86.7
       }
     },
     {
@@ -877,12 +877,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 92.0,
-        "Math": 88.2,
-        "Creative Writing": 86.4,
-        "Coding": 93.2,
         "Multi-Turn": 87.3,
+        "Coding": 93.2,
+        "Creative Writing": 86.4,
         "Longer Query": 88.2,
-        "Instruction Following": 91.6
+        "Instruction Following": 91.6,
+        "Math": 88.2
       }
     },
     {
@@ -898,12 +898,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.8,
-        "Math": 89.7,
-        "Creative Writing": 88.6,
-        "Coding": 92.2,
         "Multi-Turn": 87.3,
+        "Coding": 92.2,
+        "Creative Writing": 88.6,
         "Longer Query": 88.5,
-        "Instruction Following": 92.5
+        "Instruction Following": 92.5,
+        "Math": 89.7
       }
     },
     {
@@ -919,12 +919,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.3,
-        "Math": 90.1,
-        "Creative Writing": 86.2,
-        "Coding": 91.5,
         "Multi-Turn": 86.3,
+        "Coding": 91.5,
+        "Creative Writing": 86.2,
         "Longer Query": 86.5,
-        "Instruction Following": 88.4
+        "Instruction Following": 88.4,
+        "Math": 90.1
       }
     },
     {
@@ -940,12 +940,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.9,
-        "Math": 89.0,
-        "Creative Writing": 87.0,
-        "Coding": 89.7,
         "Multi-Turn": 87.0,
+        "Coding": 89.7,
+        "Creative Writing": 87.0,
         "Longer Query": 84.1,
-        "Instruction Following": 86.8
+        "Instruction Following": 86.8,
+        "Math": 89.0
       }
     },
     {
@@ -961,12 +961,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.2,
-        "Math": 85.4,
-        "Creative Writing": 88.1,
-        "Coding": 89.3,
         "Multi-Turn": 87.9,
+        "Coding": 89.3,
+        "Creative Writing": 88.1,
         "Longer Query": 84.7,
-        "Instruction Following": 87.6
+        "Instruction Following": 87.6,
+        "Math": 85.4
       }
     },
     {
@@ -982,12 +982,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.0,
-        "Math": 87.2,
-        "Creative Writing": 86.1,
-        "Coding": 88.1,
         "Multi-Turn": 86.5,
+        "Coding": 88.1,
+        "Creative Writing": 86.1,
         "Longer Query": 81.3,
-        "Instruction Following": 84.4
+        "Instruction Following": 84.4,
+        "Math": 87.2
       }
     },
     {
@@ -1003,12 +1003,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.6,
-        "Math": 85.3,
-        "Creative Writing": 86.7,
-        "Coding": 88.0,
         "Multi-Turn": 86.1,
+        "Coding": 88.0,
+        "Creative Writing": 86.7,
         "Longer Query": 80.3,
-        "Instruction Following": 84.3
+        "Instruction Following": 84.3,
+        "Math": 85.3
       }
     },
     {
@@ -1024,12 +1024,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 91.0,
-        "Math": 87.8,
-        "Creative Writing": 87.5,
-        "Coding": 92.6,
         "Multi-Turn": 87.8,
+        "Coding": 92.6,
+        "Creative Writing": 87.5,
         "Longer Query": 88.3,
-        "Instruction Following": 91.2
+        "Instruction Following": 91.2,
+        "Math": 87.8
       }
     },
     {
@@ -1045,12 +1045,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.9,
-        "Math": 88.8,
-        "Creative Writing": 82.4,
-        "Coding": 92.3,
         "Multi-Turn": 85.4,
+        "Coding": 92.3,
+        "Creative Writing": 82.4,
         "Longer Query": 84.1,
-        "Instruction Following": 87.5
+        "Instruction Following": 87.5,
+        "Math": 88.8
       }
     },
     {
@@ -1066,12 +1066,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.2,
-        "Math": 88.3,
-        "Creative Writing": 83.7,
-        "Coding": 91.1,
         "Multi-Turn": 86.4,
+        "Coding": 91.1,
+        "Creative Writing": 83.7,
         "Longer Query": 84.1,
-        "Instruction Following": 88.9
+        "Instruction Following": 88.9,
+        "Math": 88.3
       }
     },
     {
@@ -1087,12 +1087,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.9,
-        "Math": 85.1,
-        "Creative Writing": 77.4,
-        "Coding": 90.9,
         "Multi-Turn": 84.9,
+        "Coding": 90.9,
+        "Creative Writing": 77.4,
         "Longer Query": 82.1,
-        "Instruction Following": 85.1
+        "Instruction Following": 85.1,
+        "Math": 85.1
       }
     },
     {
@@ -1108,12 +1108,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.2,
-        "Math": 85.0,
-        "Creative Writing": 82.8,
-        "Coding": 89.6,
         "Multi-Turn": 84.8,
+        "Coding": 89.6,
+        "Creative Writing": 82.8,
         "Longer Query": 79.8,
-        "Instruction Following": 83.5
+        "Instruction Following": 83.5,
+        "Math": 85.0
       }
     },
     {
@@ -1129,12 +1129,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 90.6,
-        "Math": 88.5,
-        "Creative Writing": 87.8,
-        "Coding": 93.2,
         "Multi-Turn": 87.1,
+        "Coding": 93.2,
+        "Creative Writing": 87.8,
         "Longer Query": 88.2,
-        "Instruction Following": 91.9
+        "Instruction Following": 91.9,
+        "Math": 88.5
       }
     },
     {
@@ -1150,12 +1150,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.2,
-        "Math": 87.6,
-        "Creative Writing": 87.4,
-        "Coding": 89.9,
         "Multi-Turn": 86.4,
+        "Coding": 89.9,
+        "Creative Writing": 87.4,
         "Longer Query": 85.5,
-        "Instruction Following": 87.7
+        "Instruction Following": 87.7,
+        "Math": 87.6
       }
     },
     {
@@ -1171,12 +1171,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.5,
-        "Math": 88.1,
-        "Creative Writing": 86.4,
-        "Coding": 89.4,
         "Multi-Turn": 86.2,
+        "Coding": 89.4,
+        "Creative Writing": 86.4,
         "Longer Query": 84.8,
-        "Instruction Following": 86.7
+        "Instruction Following": 86.7,
+        "Math": 88.1
       }
     },
     {
@@ -1192,12 +1192,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.0,
-        "Math": 85.2,
-        "Creative Writing": 86.8,
-        "Coding": 88.5,
         "Multi-Turn": 86.5,
+        "Coding": 88.5,
+        "Creative Writing": 86.8,
         "Longer Query": 82.8,
-        "Instruction Following": 85.3
+        "Instruction Following": 85.3,
+        "Math": 85.2
       }
     },
     {
@@ -1213,12 +1213,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.9,
-        "Math": 90.2,
-        "Creative Writing": 84.8,
-        "Coding": 91.7,
         "Multi-Turn": 86.0,
+        "Coding": 91.7,
+        "Creative Writing": 84.8,
         "Longer Query": 85.2,
-        "Instruction Following": 90.3
+        "Instruction Following": 90.3,
+        "Math": 90.2
       }
     },
     {
@@ -1234,12 +1234,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.1,
-        "Math": 87.5,
-        "Creative Writing": 81.9,
-        "Coding": 89.1,
         "Multi-Turn": 81.1,
+        "Coding": 89.1,
+        "Creative Writing": 81.9,
         "Longer Query": 81.3,
-        "Instruction Following": 84.0
+        "Instruction Following": 84.0,
+        "Math": 87.5
       }
     },
     {
@@ -1255,12 +1255,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.0,
-        "Math": 87.2,
-        "Creative Writing": 87.4,
-        "Coding": 87.5,
         "Multi-Turn": 85.3,
+        "Coding": 87.5,
+        "Creative Writing": 87.4,
         "Longer Query": 82.8,
-        "Instruction Following": 86.4
+        "Instruction Following": 86.4,
+        "Math": 87.2
       }
     },
     {
@@ -1276,12 +1276,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.2,
-        "Math": 89.3,
-        "Creative Writing": 84.7,
-        "Coding": 89.8,
         "Multi-Turn": 85.1,
+        "Coding": 89.8,
+        "Creative Writing": 84.7,
         "Longer Query": 82.4,
-        "Instruction Following": 85.6
+        "Instruction Following": 85.6,
+        "Math": 89.3
       }
     },
     {
@@ -1297,12 +1297,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.7,
-        "Math": 84.2,
-        "Creative Writing": 87.1,
-        "Coding": 86.7,
         "Multi-Turn": 85.9,
+        "Coding": 86.7,
+        "Creative Writing": 87.1,
         "Longer Query": 79.6,
-        "Instruction Following": 83.7
+        "Instruction Following": 83.7,
+        "Math": 84.2
       }
     },
     {
@@ -1318,12 +1318,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.5,
-        "Math": 84.1,
-        "Creative Writing": 86.8,
-        "Coding": 89.0,
         "Multi-Turn": 86.2,
+        "Coding": 89.0,
+        "Creative Writing": 86.8,
         "Longer Query": 84.5,
-        "Instruction Following": 87.9
+        "Instruction Following": 87.9,
+        "Math": 84.1
       }
     },
     {
@@ -1339,12 +1339,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.2,
-        "Math": 84.7,
-        "Creative Writing": 85.3,
-        "Coding": 87.6,
         "Multi-Turn": 83.8,
+        "Coding": 87.6,
+        "Creative Writing": 85.3,
         "Longer Query": 78.6,
-        "Instruction Following": 83.4
+        "Instruction Following": 83.4,
+        "Math": 84.7
       }
     },
     {
@@ -1360,12 +1360,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.2,
-        "Math": 91.1,
-        "Creative Writing": 81.1,
-        "Coding": 89.1,
         "Multi-Turn": 84.8,
+        "Coding": 89.1,
+        "Creative Writing": 81.1,
         "Longer Query": 81.4,
-        "Instruction Following": 85.4
+        "Instruction Following": 85.4,
+        "Math": 91.1
       }
     },
     {
@@ -1381,12 +1381,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.5,
-        "Math": 89.0,
-        "Creative Writing": 84.1,
-        "Coding": 90.7,
         "Multi-Turn": 84.6,
+        "Coding": 90.7,
+        "Creative Writing": 84.1,
         "Longer Query": 84.2,
-        "Instruction Following": 87.7
+        "Instruction Following": 87.7,
+        "Math": 89.0
       }
     },
     {
@@ -1402,12 +1402,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.5,
-        "Math": 88.4,
-        "Creative Writing": 83.8,
-        "Coding": 88.2,
         "Multi-Turn": 86.1,
+        "Coding": 88.2,
+        "Creative Writing": 83.8,
         "Longer Query": 82.7,
-        "Instruction Following": 86.1
+        "Instruction Following": 86.1,
+        "Math": 88.4
       }
     },
     {
@@ -1423,12 +1423,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.3,
-        "Math": 81.1,
-        "Creative Writing": 84.7,
-        "Coding": 84.4,
         "Multi-Turn": 80.9,
+        "Coding": 84.4,
+        "Creative Writing": 84.7,
         "Longer Query": 76.6,
-        "Instruction Following": 81.9
+        "Instruction Following": 81.9,
+        "Math": 81.1
       }
     },
     {
@@ -1444,12 +1444,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.6,
-        "Math": 86.2,
-        "Creative Writing": 85.4,
-        "Coding": 87.5,
         "Multi-Turn": 85.8,
+        "Coding": 87.5,
+        "Creative Writing": 85.4,
         "Longer Query": 83.0,
-        "Instruction Following": 87.2
+        "Instruction Following": 87.2,
+        "Math": 86.2
       }
     },
     {
@@ -1465,12 +1465,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.3,
-        "Math": 86.3,
-        "Creative Writing": 86.6,
-        "Coding": 85.5,
         "Multi-Turn": 86.5,
+        "Coding": 85.5,
+        "Creative Writing": 86.6,
         "Longer Query": 80.0,
-        "Instruction Following": 83.6
+        "Instruction Following": 83.6,
+        "Math": 86.3
       }
     },
     {
@@ -1486,12 +1486,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.1,
-        "Math": 88.9,
-        "Creative Writing": 83.7,
-        "Coding": 90.9,
         "Multi-Turn": 86.3,
+        "Coding": 90.9,
+        "Creative Writing": 83.7,
         "Longer Query": 85.6,
-        "Instruction Following": 88.6
+        "Instruction Following": 88.6,
+        "Math": 88.9
       }
     },
     {
@@ -1507,12 +1507,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.4,
-        "Math": 87.5,
-        "Creative Writing": 84.6,
-        "Coding": 92.2,
         "Multi-Turn": 85.3,
+        "Coding": 92.2,
+        "Creative Writing": 84.6,
         "Longer Query": 85.0,
-        "Instruction Following": 88.9
+        "Instruction Following": 88.9,
+        "Math": 87.5
       }
     },
     {
@@ -1528,12 +1528,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.7,
-        "Math": 90.1,
-        "Creative Writing": 82.6,
-        "Coding": 89.2,
         "Multi-Turn": 84.5,
+        "Coding": 89.2,
+        "Creative Writing": 82.6,
         "Longer Query": 82.6,
-        "Instruction Following": 85.4
+        "Instruction Following": 85.4,
+        "Math": 90.1
       }
     },
     {
@@ -1549,12 +1549,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.6,
-        "Math": 84.0,
-        "Creative Writing": 83.4,
-        "Coding": 87.0,
         "Multi-Turn": 83.0,
+        "Coding": 87.0,
+        "Creative Writing": 83.4,
         "Longer Query": 78.8,
-        "Instruction Following": 83.0
+        "Instruction Following": 83.0,
+        "Math": 84.0
       }
     },
     {
@@ -1570,12 +1570,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.6,
-        "Math": 86.1,
-        "Creative Writing": 82.0,
-        "Coding": 87.8,
         "Multi-Turn": 85.4,
+        "Coding": 87.8,
+        "Creative Writing": 82.0,
         "Longer Query": 81.5,
-        "Instruction Following": 84.2
+        "Instruction Following": 84.2,
+        "Math": 86.1
       }
     },
     {
@@ -1591,12 +1591,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.2,
-        "Math": 82.5,
-        "Creative Writing": 87.5,
-        "Coding": 91.1,
         "Multi-Turn": 87.6,
+        "Coding": 91.1,
+        "Creative Writing": 87.5,
         "Longer Query": 87.7,
-        "Instruction Following": 89.4
+        "Instruction Following": 89.4,
+        "Math": 82.5
       }
     },
     {
@@ -1612,12 +1612,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.2,
-        "Math": 84.3,
-        "Creative Writing": 81.8,
-        "Coding": 86.7,
         "Multi-Turn": 86.8,
+        "Coding": 86.7,
+        "Creative Writing": 81.8,
         "Longer Query": 79.6,
-        "Instruction Following": 83.8
+        "Instruction Following": 83.8,
+        "Math": 84.3
       }
     },
     {
@@ -1633,12 +1633,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.7,
-        "Math": 87.7,
-        "Creative Writing": 78.9,
-        "Coding": 90.6,
         "Multi-Turn": 84.5,
+        "Coding": 90.6,
+        "Creative Writing": 78.9,
         "Longer Query": 82.7,
-        "Instruction Following": 86.1
+        "Instruction Following": 86.1,
+        "Math": 87.7
       }
     },
     {
@@ -1654,12 +1654,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.5,
-        "Math": 87.2,
-        "Creative Writing": 82.0,
-        "Coding": 88.7,
         "Multi-Turn": 85.3,
+        "Coding": 88.7,
+        "Creative Writing": 82.0,
         "Longer Query": 82.1,
-        "Instruction Following": 84.8
+        "Instruction Following": 84.8,
+        "Math": 87.2
       }
     },
     {
@@ -1675,12 +1675,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.7,
-        "Math": 82.8,
-        "Creative Writing": 82.3,
-        "Coding": 86.6,
         "Multi-Turn": 83.5,
+        "Coding": 86.6,
+        "Creative Writing": 82.3,
         "Longer Query": 76.2,
-        "Instruction Following": 81.0
+        "Instruction Following": 81.0,
+        "Math": 82.8
       }
     },
     {
@@ -1696,12 +1696,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.7,
-        "Math": 86.2,
-        "Creative Writing": 83.9,
-        "Coding": 90.1,
         "Multi-Turn": 86.6,
+        "Coding": 90.1,
+        "Creative Writing": 83.9,
         "Longer Query": 84.4,
-        "Instruction Following": 87.6
+        "Instruction Following": 87.6,
+        "Math": 86.2
       }
     },
     {
@@ -1717,12 +1717,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.0,
-        "Math": 81.9,
-        "Creative Writing": 83.3,
-        "Coding": 86.4,
         "Multi-Turn": 84.4,
+        "Coding": 86.4,
+        "Creative Writing": 83.3,
         "Longer Query": 77.7,
-        "Instruction Following": 81.6
+        "Instruction Following": 81.6,
+        "Math": 81.9
       }
     },
     {
@@ -1738,12 +1738,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.6,
-        "Math": 86.2,
-        "Creative Writing": 82.2,
-        "Coding": 89.1,
         "Multi-Turn": 84.4,
+        "Coding": 89.1,
+        "Creative Writing": 82.2,
         "Longer Query": 81.7,
-        "Instruction Following": 84.8
+        "Instruction Following": 84.8,
+        "Math": 86.2
       }
     },
     {
@@ -1759,12 +1759,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.9,
-        "Math": 82.8,
-        "Creative Writing": 82.0,
-        "Coding": 87.6,
         "Multi-Turn": 85.4,
+        "Coding": 87.6,
+        "Creative Writing": 82.0,
         "Longer Query": 80.5,
-        "Instruction Following": 83.2
+        "Instruction Following": 83.2,
+        "Math": 82.8
       }
     },
     {
@@ -1780,12 +1780,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.7,
-        "Math": 84.3,
-        "Creative Writing": 84.6,
-        "Coding": 87.5,
         "Multi-Turn": 85.3,
+        "Coding": 87.5,
+        "Creative Writing": 84.6,
         "Longer Query": 81.0,
-        "Instruction Following": 84.3
+        "Instruction Following": 84.3,
+        "Math": 84.3
       }
     },
     {
@@ -1801,12 +1801,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 89.1,
-        "Math": 86.5,
-        "Creative Writing": 85.0,
-        "Coding": 91.4,
         "Multi-Turn": 86.2,
+        "Coding": 91.4,
+        "Creative Writing": 85.0,
         "Longer Query": 87.6,
-        "Instruction Following": 89.3
+        "Instruction Following": 89.3,
+        "Math": 86.5
       }
     },
     {
@@ -1822,12 +1822,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.4,
-        "Math": 89.5,
-        "Creative Writing": 82.1,
-        "Coding": 86.8,
         "Multi-Turn": 84.8,
+        "Coding": 86.8,
+        "Creative Writing": 82.1,
         "Longer Query": 79.9,
-        "Instruction Following": 84.4
+        "Instruction Following": 84.4,
+        "Math": 89.5
       }
     },
     {
@@ -1843,12 +1843,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.9,
-        "Math": 83.2,
-        "Creative Writing": 82.1,
-        "Coding": 87.8,
         "Multi-Turn": 85.6,
+        "Coding": 87.8,
+        "Creative Writing": 82.1,
         "Longer Query": 80.9,
-        "Instruction Following": 84.4
+        "Instruction Following": 84.4,
+        "Math": 83.2
       }
     },
     {
@@ -1864,12 +1864,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 88.0,
-        "Math": 87.7,
-        "Creative Writing": 81.3,
-        "Coding": 89.1,
         "Multi-Turn": 84.0,
+        "Coding": 89.1,
+        "Creative Writing": 81.3,
         "Longer Query": 81.2,
-        "Instruction Following": 86.5
+        "Instruction Following": 86.5,
+        "Math": 87.7
       }
     },
     {
@@ -1885,12 +1885,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.3,
-        "Math": 83.5,
-        "Creative Writing": 81.1,
-        "Coding": 85.3,
         "Multi-Turn": 81.6,
+        "Coding": 85.3,
+        "Creative Writing": 81.1,
         "Longer Query": 77.2,
-        "Instruction Following": 82.2
+        "Instruction Following": 82.2,
+        "Math": 83.5
       }
     },
     {
@@ -1906,12 +1906,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.6,
-        "Math": 81.9,
-        "Creative Writing": 85.5,
-        "Coding": 88.7,
         "Multi-Turn": 83.1,
+        "Coding": 88.7,
+        "Creative Writing": 85.5,
         "Longer Query": 84.8,
-        "Instruction Following": 85.8
+        "Instruction Following": 85.8,
+        "Math": 81.9
       }
     },
     {
@@ -1927,12 +1927,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.2,
-        "Math": 80.3,
-        "Creative Writing": 84.1,
-        "Coding": 82.7,
         "Multi-Turn": 82.0,
+        "Coding": 82.7,
+        "Creative Writing": 84.1,
         "Longer Query": 76.0,
-        "Instruction Following": 80.7
+        "Instruction Following": 80.7,
+        "Math": 80.3
       }
     },
     {
@@ -1948,12 +1948,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.4,
-        "Math": 81.8,
-        "Creative Writing": 80.0,
-        "Coding": 87.0,
         "Multi-Turn": 83.3,
+        "Coding": 87.0,
+        "Creative Writing": 80.0,
         "Longer Query": 77.6,
-        "Instruction Following": 82.2
+        "Instruction Following": 82.2,
+        "Math": 81.8
       }
     },
     {
@@ -1969,12 +1969,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.6,
-        "Math": 80.5,
-        "Creative Writing": 82.4,
-        "Coding": 82.9,
         "Multi-Turn": 86.3,
+        "Coding": 82.9,
+        "Creative Writing": 82.4,
         "Longer Query": 77.2,
-        "Instruction Following": 82.1
+        "Instruction Following": 82.1,
+        "Math": 80.5
       }
     },
     {
@@ -1990,12 +1990,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.6,
-        "Math": 79.5,
-        "Creative Writing": 82.5,
-        "Coding": 84.5,
         "Multi-Turn": 80.3,
+        "Coding": 84.5,
+        "Creative Writing": 82.5,
         "Longer Query": 73.6,
-        "Instruction Following": 79.2
+        "Instruction Following": 79.2,
+        "Math": 79.5
       }
     },
     {
@@ -2011,12 +2011,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.8,
-        "Math": 84.6,
-        "Creative Writing": 80.6,
-        "Coding": 89.3,
         "Multi-Turn": 85.2,
+        "Coding": 89.3,
+        "Creative Writing": 80.6,
         "Longer Query": 82.6,
-        "Instruction Following": 86.2
+        "Instruction Following": 86.2,
+        "Math": 84.6
       }
     },
     {
@@ -2032,12 +2032,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.6,
-        "Math": 82.6,
-        "Creative Writing": 80.5,
-        "Coding": 89.0,
         "Multi-Turn": 84.3,
+        "Coding": 89.0,
+        "Creative Writing": 80.5,
         "Longer Query": 81.4,
-        "Instruction Following": 84.9
+        "Instruction Following": 84.9,
+        "Math": 82.6
       }
     },
     {
@@ -2053,12 +2053,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.4,
-        "Math": 84.1,
-        "Creative Writing": 80.1,
-        "Coding": 89.4,
         "Multi-Turn": 81.9,
+        "Coding": 89.4,
+        "Creative Writing": 80.1,
         "Longer Query": 79.2,
-        "Instruction Following": 83.1
+        "Instruction Following": 83.1,
+        "Math": 84.1
       }
     },
     {
@@ -2074,12 +2074,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.7,
-        "Math": 86.0,
-        "Creative Writing": 82.1,
-        "Coding": 90.6,
         "Multi-Turn": 83.7,
+        "Coding": 90.6,
+        "Creative Writing": 82.1,
         "Longer Query": 82.5,
-        "Instruction Following": 86.6
+        "Instruction Following": 86.6,
+        "Math": 86.0
       }
     },
     {
@@ -2095,12 +2095,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.8,
-        "Math": 78.2,
-        "Creative Writing": 83.7,
-        "Coding": 85.1,
         "Multi-Turn": 82.7,
+        "Coding": 85.1,
+        "Creative Writing": 83.7,
         "Longer Query": 81.6,
-        "Instruction Following": 82.8
+        "Instruction Following": 82.8,
+        "Math": 78.2
       }
     },
     {
@@ -2116,12 +2116,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.9,
-        "Math": 82.5,
-        "Creative Writing": 80.1,
-        "Coding": 85.8,
         "Multi-Turn": 81.3,
+        "Coding": 85.8,
+        "Creative Writing": 80.1,
         "Longer Query": 76.9,
-        "Instruction Following": 81.7
+        "Instruction Following": 81.7,
+        "Math": 82.5
       }
     },
     {
@@ -2137,12 +2137,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.6,
-        "Math": 83.0,
-        "Creative Writing": 81.8,
-        "Coding": 86.0,
         "Multi-Turn": 83.6,
+        "Coding": 86.0,
+        "Creative Writing": 81.8,
         "Longer Query": 79.2,
-        "Instruction Following": 84.0
+        "Instruction Following": 84.0,
+        "Math": 83.0
       }
     },
     {
@@ -2158,12 +2158,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.8,
-        "Math": 84.5,
-        "Creative Writing": 81.7,
-        "Coding": 87.0,
         "Multi-Turn": 83.0,
+        "Coding": 87.0,
+        "Creative Writing": 81.7,
         "Longer Query": 79.8,
-        "Instruction Following": 83.4
+        "Instruction Following": 83.4,
+        "Math": 84.5
       }
     },
     {
@@ -2179,12 +2179,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.8,
-        "Math": 80.8,
-        "Creative Writing": 80.6,
-        "Coding": 85.3,
         "Multi-Turn": 82.0,
+        "Coding": 85.3,
+        "Creative Writing": 80.6,
         "Longer Query": 76.1,
-        "Instruction Following": 81.4
+        "Instruction Following": 81.4,
+        "Math": 80.8
       }
     },
     {
@@ -2200,12 +2200,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.7,
-        "Math": 88.2,
-        "Creative Writing": 80.0,
-        "Coding": 89.9,
         "Multi-Turn": 82.2,
+        "Coding": 89.9,
+        "Creative Writing": 80.0,
         "Longer Query": 79.4,
-        "Instruction Following": 84.8
+        "Instruction Following": 84.8,
+        "Math": 88.2
       }
     },
     {
@@ -2221,12 +2221,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.0,
-        "Math": 84.0,
-        "Creative Writing": 80.8,
-        "Coding": 88.9,
         "Multi-Turn": 85.2,
+        "Coding": 88.9,
+        "Creative Writing": 80.8,
         "Longer Query": 81.8,
-        "Instruction Following": 85.3
+        "Instruction Following": 85.3,
+        "Math": 84.0
       }
     },
     {
@@ -2242,12 +2242,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.7,
-        "Math": 85.3,
-        "Creative Writing": 74.4,
-        "Coding": 89.0,
         "Multi-Turn": 80.1,
+        "Coding": 89.0,
+        "Creative Writing": 74.4,
         "Longer Query": 73.5,
-        "Instruction Following": 81.2
+        "Instruction Following": 81.2,
+        "Math": 85.3
       }
     },
     {
@@ -2263,12 +2263,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.3,
-        "Math": 82.1,
-        "Creative Writing": 82.2,
-        "Coding": 85.5,
         "Multi-Turn": 82.4,
+        "Coding": 85.5,
+        "Creative Writing": 82.2,
         "Longer Query": 78.1,
-        "Instruction Following": 81.8
+        "Instruction Following": 81.8,
+        "Math": 82.1
       }
     },
     {
@@ -2284,12 +2284,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.1,
-        "Math": 84.0,
-        "Creative Writing": 78.2,
-        "Coding": 88.4,
         "Multi-Turn": 82.6,
+        "Coding": 88.4,
+        "Creative Writing": 78.2,
         "Longer Query": 77.6,
-        "Instruction Following": 83.6
+        "Instruction Following": 83.6,
+        "Math": 84.0
       }
     },
     {
@@ -2305,12 +2305,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 87.0,
-        "Math": 85.6,
-        "Creative Writing": 79.4,
-        "Coding": 91.0,
         "Multi-Turn": 83.0,
+        "Coding": 91.0,
+        "Creative Writing": 79.4,
         "Longer Query": 81.0,
-        "Instruction Following": 85.6
+        "Instruction Following": 85.6,
+        "Math": 85.6
       }
     },
     {
@@ -2326,12 +2326,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.5,
-        "Math": 82.7,
-        "Creative Writing": 80.4,
-        "Coding": 87.5,
         "Multi-Turn": 82.7,
+        "Coding": 87.5,
+        "Creative Writing": 80.4,
         "Longer Query": 79.5,
-        "Instruction Following": 82.8
+        "Instruction Following": 82.8,
+        "Math": 82.7
       }
     },
     {
@@ -2347,12 +2347,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.1,
-        "Math": 83.3,
-        "Creative Writing": 77.0,
-        "Coding": 85.8,
         "Multi-Turn": 83.2,
+        "Coding": 85.8,
+        "Creative Writing": 77.0,
         "Longer Query": 78.4,
-        "Instruction Following": 82.5
+        "Instruction Following": 82.5,
+        "Math": 83.3
       }
     },
     {
@@ -2368,12 +2368,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.5,
-        "Math": 82.5,
-        "Creative Writing": 80.2,
-        "Coding": 83.0,
         "Multi-Turn": 79.9,
+        "Coding": 83.0,
+        "Creative Writing": 80.2,
         "Longer Query": 75.1,
-        "Instruction Following": 80.1
+        "Instruction Following": 80.1,
+        "Math": 82.5
       }
     },
     {
@@ -2389,9 +2389,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.9,
-        "Creative Writing": 80.5,
-        "Coding": 84.4,
         "Multi-Turn": 81.1,
+        "Coding": 84.4,
+        "Creative Writing": 80.5,
         "Longer Query": 79.1,
         "Instruction Following": 82.2
       }
@@ -2409,12 +2409,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.0,
-        "Math": 82.5,
-        "Creative Writing": 75.1,
-        "Coding": 85.1,
         "Multi-Turn": 80.8,
+        "Coding": 85.1,
+        "Creative Writing": 75.1,
         "Longer Query": 73.3,
-        "Instruction Following": 79.8
+        "Instruction Following": 79.8,
+        "Math": 82.5
       }
     },
     {
@@ -2430,12 +2430,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.9,
-        "Math": 82.6,
-        "Creative Writing": 84.1,
-        "Coding": 85.2,
         "Multi-Turn": 83.9,
+        "Coding": 85.2,
+        "Creative Writing": 84.1,
         "Longer Query": 78.7,
-        "Instruction Following": 82.5
+        "Instruction Following": 82.5,
+        "Math": 82.6
       }
     },
     {
@@ -2451,12 +2451,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.8,
-        "Math": 84.0,
-        "Creative Writing": 83.4,
-        "Coding": 90.4,
         "Multi-Turn": 85.1,
+        "Coding": 90.4,
+        "Creative Writing": 83.4,
         "Longer Query": 84.3,
-        "Instruction Following": 86.3
+        "Instruction Following": 86.3,
+        "Math": 84.0
       }
     },
     {
@@ -2472,12 +2472,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.8,
-        "Math": 83.9,
-        "Creative Writing": 78.4,
-        "Coding": 86.5,
         "Multi-Turn": 83.7,
+        "Coding": 86.5,
+        "Creative Writing": 78.4,
         "Longer Query": 79.4,
-        "Instruction Following": 82.7
+        "Instruction Following": 82.7,
+        "Math": 83.9
       }
     },
     {
@@ -2493,12 +2493,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.8,
-        "Math": 82.7,
-        "Creative Writing": 83.2,
-        "Coding": 89.7,
         "Multi-Turn": 85.0,
+        "Coding": 89.7,
+        "Creative Writing": 83.2,
         "Longer Query": 82.4,
-        "Instruction Following": 86.0
+        "Instruction Following": 86.0,
+        "Math": 82.7
       }
     },
     {
@@ -2514,12 +2514,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.5,
-        "Math": 79.8,
-        "Creative Writing": 82.5,
-        "Coding": 82.2,
         "Multi-Turn": 78.4,
+        "Coding": 82.2,
+        "Creative Writing": 82.5,
         "Longer Query": 74.5,
-        "Instruction Following": 79.2
+        "Instruction Following": 79.2,
+        "Math": 79.8
       }
     },
     {
@@ -2535,12 +2535,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.3,
-        "Math": 84.1,
-        "Creative Writing": 77.4,
-        "Coding": 85.5,
         "Multi-Turn": 81.7,
+        "Coding": 85.5,
+        "Creative Writing": 77.4,
         "Longer Query": 76.8,
-        "Instruction Following": 81.6
+        "Instruction Following": 81.6,
+        "Math": 84.1
       }
     },
     {
@@ -2556,12 +2556,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.1,
-        "Math": 81.3,
-        "Creative Writing": 80.9,
-        "Coding": 81.0,
         "Multi-Turn": 85.1,
+        "Coding": 81.0,
+        "Creative Writing": 80.9,
         "Longer Query": 76.0,
-        "Instruction Following": 82.1
+        "Instruction Following": 82.1,
+        "Math": 81.3
       }
     },
     {
@@ -2577,12 +2577,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.1,
-        "Math": 85.2,
-        "Creative Writing": 72.8,
-        "Coding": 86.1,
         "Multi-Turn": 81.7,
+        "Coding": 86.1,
+        "Creative Writing": 72.8,
         "Longer Query": 75.5,
-        "Instruction Following": 80.2
+        "Instruction Following": 80.2,
+        "Math": 85.2
       }
     },
     {
@@ -2598,12 +2598,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.4,
-        "Math": 81.1,
-        "Creative Writing": 81.8,
-        "Coding": 84.1,
         "Multi-Turn": 80.7,
+        "Coding": 84.1,
+        "Creative Writing": 81.8,
         "Longer Query": 78.2,
-        "Instruction Following": 82.3
+        "Instruction Following": 82.3,
+        "Math": 81.1
       }
     },
     {
@@ -2619,12 +2619,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.7,
-        "Math": 81.8,
-        "Creative Writing": 82.0,
-        "Coding": 83.4,
         "Multi-Turn": 80.7,
+        "Coding": 83.4,
+        "Creative Writing": 82.0,
         "Longer Query": 78.7,
-        "Instruction Following": 81.7
+        "Instruction Following": 81.7,
+        "Math": 81.8
       }
     },
     {
@@ -2640,12 +2640,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.1,
-        "Math": 85.2,
-        "Creative Writing": 78.5,
-        "Coding": 86.2,
         "Multi-Turn": 82.1,
+        "Coding": 86.2,
+        "Creative Writing": 78.5,
         "Longer Query": 77.2,
-        "Instruction Following": 82.8
+        "Instruction Following": 82.8,
+        "Math": 85.2
       }
     },
     {
@@ -2661,12 +2661,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.6,
-        "Math": 83.5,
-        "Creative Writing": 82.0,
-        "Coding": 81.5,
         "Multi-Turn": 81.9,
+        "Coding": 81.5,
+        "Creative Writing": 82.0,
         "Longer Query": 74.2,
-        "Instruction Following": 78.7
+        "Instruction Following": 78.7,
+        "Math": 83.5
       }
     },
     {
@@ -2682,12 +2682,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.6,
-        "Math": 81.5,
-        "Creative Writing": 79.6,
-        "Coding": 84.3,
         "Multi-Turn": 80.6,
+        "Coding": 84.3,
+        "Creative Writing": 79.6,
         "Longer Query": 75.0,
-        "Instruction Following": 79.8
+        "Instruction Following": 79.8,
+        "Math": 81.5
       }
     },
     {
@@ -2703,12 +2703,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.3,
-        "Math": 84.1,
-        "Creative Writing": 75.0,
-        "Coding": 85.2,
         "Multi-Turn": 77.3,
+        "Coding": 85.2,
+        "Creative Writing": 75.0,
         "Longer Query": 74.2,
-        "Instruction Following": 79.8
+        "Instruction Following": 79.8,
+        "Math": 84.1
       }
     },
     {
@@ -2724,12 +2724,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 85.1,
-        "Math": 83.6,
-        "Creative Writing": 78.3,
-        "Coding": 87.5,
         "Multi-Turn": 81.5,
+        "Coding": 87.5,
+        "Creative Writing": 78.3,
         "Longer Query": 77.7,
-        "Instruction Following": 82.1
+        "Instruction Following": 82.1,
+        "Math": 83.6
       }
     },
     {
@@ -2745,12 +2745,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.7,
-        "Math": 87.8,
-        "Creative Writing": 73.3,
-        "Coding": 87.3,
         "Multi-Turn": 81.8,
+        "Coding": 87.3,
+        "Creative Writing": 73.3,
         "Longer Query": 75.6,
-        "Instruction Following": 81.9
+        "Instruction Following": 81.9,
+        "Math": 87.8
       }
     },
     {
@@ -2766,12 +2766,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 86.2,
-        "Math": 85.9,
-        "Creative Writing": 74.2,
-        "Coding": 88.3,
         "Multi-Turn": 82.5,
+        "Coding": 88.3,
+        "Creative Writing": 74.2,
         "Longer Query": 76.9,
-        "Instruction Following": 84.1
+        "Instruction Following": 84.1,
+        "Math": 85.9
       }
     },
     {
@@ -2787,12 +2787,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.5,
-        "Math": 86.2,
-        "Creative Writing": 80.4,
-        "Coding": 87.1,
         "Multi-Turn": 82.6,
+        "Coding": 87.1,
+        "Creative Writing": 80.4,
         "Longer Query": 79.0,
-        "Instruction Following": 85.5
+        "Instruction Following": 85.5,
+        "Math": 86.2
       }
     },
     {
@@ -2808,12 +2808,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.0,
-        "Math": 88.5,
-        "Creative Writing": 84.6,
-        "Coding": 86.7,
         "Multi-Turn": 81.8,
+        "Coding": 86.7,
+        "Creative Writing": 84.6,
         "Longer Query": 80.4,
-        "Instruction Following": 84.3
+        "Instruction Following": 84.3,
+        "Math": 88.5
       }
     },
     {
@@ -2829,12 +2829,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.5,
-        "Math": 84.7,
-        "Creative Writing": 79.2,
-        "Coding": 85.8,
         "Multi-Turn": 83.8,
+        "Coding": 85.8,
+        "Creative Writing": 79.2,
         "Longer Query": 76.8,
-        "Instruction Following": 81.3
+        "Instruction Following": 81.3,
+        "Math": 84.7
       }
     },
     {
@@ -2850,12 +2850,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.7,
-        "Math": 82.1,
-        "Creative Writing": 77.7,
-        "Coding": 85.8,
         "Multi-Turn": 83.3,
+        "Coding": 85.8,
+        "Creative Writing": 77.7,
         "Longer Query": 76.4,
-        "Instruction Following": 82.3
+        "Instruction Following": 82.3,
+        "Math": 82.1
       }
     },
     {
@@ -2871,12 +2871,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.7,
-        "Math": 82.7,
-        "Creative Writing": 81.3,
-        "Coding": 82.4,
         "Multi-Turn": 81.8,
+        "Coding": 82.4,
+        "Creative Writing": 81.3,
         "Longer Query": 76.4,
-        "Instruction Following": 79.9
+        "Instruction Following": 79.9,
+        "Math": 82.7
       }
     },
     {
@@ -2892,12 +2892,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.2,
-        "Math": 78.9,
-        "Creative Writing": 78.6,
-        "Coding": 86.3,
         "Multi-Turn": 80.3,
+        "Coding": 86.3,
+        "Creative Writing": 78.6,
         "Longer Query": 76.7,
-        "Instruction Following": 80.7
+        "Instruction Following": 80.7,
+        "Math": 78.9
       }
     },
     {
@@ -2913,12 +2913,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.9,
-        "Math": 83.2,
-        "Creative Writing": 76.2,
-        "Coding": 82.3,
         "Multi-Turn": 80.4,
+        "Coding": 82.3,
+        "Creative Writing": 76.2,
         "Longer Query": 70.3,
-        "Instruction Following": 77.4
+        "Instruction Following": 77.4,
+        "Math": 83.2
       }
     },
     {
@@ -2934,12 +2934,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.4,
-        "Math": 83.7,
-        "Creative Writing": 76.7,
-        "Coding": 84.5,
         "Multi-Turn": 81.0,
+        "Coding": 84.5,
+        "Creative Writing": 76.7,
         "Longer Query": 77.4,
-        "Instruction Following": 80.7
+        "Instruction Following": 80.7,
+        "Math": 83.7
       }
     },
     {
@@ -2955,12 +2955,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.7,
-        "Math": 80.6,
-        "Creative Writing": 81.1,
-        "Coding": 82.8,
         "Multi-Turn": 78.5,
+        "Coding": 82.8,
+        "Creative Writing": 81.1,
         "Longer Query": 73.5,
-        "Instruction Following": 78.5
+        "Instruction Following": 78.5,
+        "Math": 80.6
       }
     },
     {
@@ -2976,12 +2976,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.5,
-        "Math": 81.4,
-        "Creative Writing": 78.7,
-        "Coding": 85.2,
         "Multi-Turn": 81.9,
+        "Coding": 85.2,
+        "Creative Writing": 78.7,
         "Longer Query": 74.6,
-        "Instruction Following": 81.7
+        "Instruction Following": 81.7,
+        "Math": 81.4
       }
     },
     {
@@ -2997,12 +2997,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.2,
-        "Math": 82.2,
-        "Creative Writing": 79.9,
-        "Coding": 84.8,
         "Multi-Turn": 81.5,
+        "Coding": 84.8,
+        "Creative Writing": 79.9,
         "Longer Query": 77.4,
-        "Instruction Following": 79.9
+        "Instruction Following": 79.9,
+        "Math": 82.2
       }
     },
     {
@@ -3018,12 +3018,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.8,
-        "Math": 81.8,
-        "Creative Writing": 79.9,
-        "Coding": 81.5,
         "Multi-Turn": 79.4,
+        "Coding": 81.5,
+        "Creative Writing": 79.9,
         "Longer Query": 76.0,
-        "Instruction Following": 80.8
+        "Instruction Following": 80.8,
+        "Math": 81.8
       }
     },
     {
@@ -3039,12 +3039,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.6,
-        "Math": 79.3,
-        "Creative Writing": 77.0,
-        "Coding": 85.6,
         "Multi-Turn": 79.6,
+        "Coding": 85.6,
+        "Creative Writing": 77.0,
         "Longer Query": 73.0,
-        "Instruction Following": 80.1
+        "Instruction Following": 80.1,
+        "Math": 79.3
       }
     },
     {
@@ -3060,9 +3060,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.8,
-        "Creative Writing": 80.4,
-        "Coding": 83.8,
         "Multi-Turn": 82.5,
+        "Coding": 83.8,
+        "Creative Writing": 80.4,
         "Longer Query": 76.1,
         "Instruction Following": 81.3
       }
@@ -3080,12 +3080,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.4,
-        "Math": 82.6,
-        "Creative Writing": 75.6,
-        "Coding": 87.5,
         "Multi-Turn": 81.3,
+        "Coding": 87.5,
+        "Creative Writing": 75.6,
         "Longer Query": 78.2,
-        "Instruction Following": 82.3
+        "Instruction Following": 82.3,
+        "Math": 82.6
       }
     },
     {
@@ -3101,12 +3101,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.3,
-        "Math": 80.7,
-        "Creative Writing": 77.0,
-        "Coding": 81.3,
         "Multi-Turn": 82.9,
+        "Coding": 81.3,
+        "Creative Writing": 77.0,
         "Longer Query": 74.8,
-        "Instruction Following": 79.1
+        "Instruction Following": 79.1,
+        "Math": 80.7
       }
     },
     {
@@ -3122,9 +3122,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.2,
-        "Creative Writing": 74.4,
-        "Coding": 87.8,
         "Multi-Turn": 80.6,
+        "Coding": 87.8,
+        "Creative Writing": 74.4,
         "Longer Query": 75.3,
         "Instruction Following": 82.6
       }
@@ -3142,12 +3142,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.0,
-        "Math": 80.5,
-        "Creative Writing": 76.0,
-        "Coding": 85.4,
         "Multi-Turn": 80.3,
+        "Coding": 85.4,
+        "Creative Writing": 76.0,
         "Longer Query": 75.4,
-        "Instruction Following": 79.7
+        "Instruction Following": 79.7,
+        "Math": 80.5
       }
     },
     {
@@ -3163,12 +3163,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.3,
-        "Math": 82.8,
-        "Creative Writing": 73.7,
-        "Coding": 84.0,
         "Multi-Turn": 81.2,
+        "Coding": 84.0,
+        "Creative Writing": 73.7,
         "Longer Query": 75.6,
-        "Instruction Following": 79.6
+        "Instruction Following": 79.6,
+        "Math": 82.8
       }
     },
     {
@@ -3184,12 +3184,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.6,
-        "Math": 81.7,
-        "Creative Writing": 80.8,
-        "Coding": 80.3,
         "Multi-Turn": 79.0,
+        "Coding": 80.3,
+        "Creative Writing": 80.8,
         "Longer Query": 72.6,
-        "Instruction Following": 78.4
+        "Instruction Following": 78.4,
+        "Math": 81.7
       }
     },
     {
@@ -3205,12 +3205,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.5,
-        "Math": 81.2,
-        "Creative Writing": 74.2,
-        "Coding": 84.4,
         "Multi-Turn": 78.3,
+        "Coding": 84.4,
+        "Creative Writing": 74.2,
         "Longer Query": 73.6,
-        "Instruction Following": 78.2
+        "Instruction Following": 78.2,
+        "Math": 81.2
       }
     },
     {
@@ -3226,12 +3226,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.6,
-        "Math": 81.3,
-        "Creative Writing": 79.5,
-        "Coding": 84.2,
         "Multi-Turn": 79.2,
+        "Coding": 84.2,
+        "Creative Writing": 79.5,
         "Longer Query": 78.0,
-        "Instruction Following": 82.0
+        "Instruction Following": 82.0,
+        "Math": 81.3
       }
     },
     {
@@ -3247,12 +3247,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.2,
-        "Math": 80.1,
-        "Creative Writing": 78.7,
-        "Coding": 83.8,
         "Multi-Turn": 80.3,
+        "Coding": 83.8,
+        "Creative Writing": 78.7,
         "Longer Query": 77.1,
-        "Instruction Following": 79.2
+        "Instruction Following": 79.2,
+        "Math": 80.1
       }
     },
     {
@@ -3268,12 +3268,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.1,
-        "Math": 79.3,
-        "Creative Writing": 77.9,
-        "Coding": 86.8,
         "Multi-Turn": 81.6,
+        "Coding": 86.8,
+        "Creative Writing": 77.9,
         "Longer Query": 77.6,
-        "Instruction Following": 83.0
+        "Instruction Following": 83.0,
+        "Math": 79.3
       }
     },
     {
@@ -3289,12 +3289,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.6,
-        "Math": 84.5,
-        "Creative Writing": 73.0,
-        "Coding": 87.4,
         "Multi-Turn": 78.4,
+        "Coding": 87.4,
+        "Creative Writing": 73.0,
         "Longer Query": 73.8,
-        "Instruction Following": 82.7
+        "Instruction Following": 82.7,
+        "Math": 84.5
       }
     },
     {
@@ -3310,12 +3310,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.1,
-        "Math": 80.6,
-        "Creative Writing": 74.1,
-        "Coding": 82.8,
         "Multi-Turn": 78.9,
+        "Coding": 82.8,
+        "Creative Writing": 74.1,
         "Longer Query": 73.7,
-        "Instruction Following": 78.3
+        "Instruction Following": 78.3,
+        "Math": 80.6
       }
     },
     {
@@ -3331,12 +3331,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.3,
-        "Math": 77.8,
-        "Creative Writing": 79.0,
-        "Coding": 83.0,
         "Multi-Turn": 80.5,
+        "Coding": 83.0,
+        "Creative Writing": 79.0,
         "Longer Query": 73.8,
-        "Instruction Following": 77.1
+        "Instruction Following": 77.1,
+        "Math": 77.8
       }
     },
     {
@@ -3352,12 +3352,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 84.1,
-        "Math": 79.2,
-        "Creative Writing": 77.8,
-        "Coding": 87.5,
         "Multi-Turn": 80.9,
+        "Coding": 87.5,
+        "Creative Writing": 77.8,
         "Longer Query": 79.5,
-        "Instruction Following": 83.5
+        "Instruction Following": 83.5,
+        "Math": 79.2
       }
     },
     {
@@ -3373,12 +3373,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.4,
-        "Math": 79.8,
-        "Creative Writing": 72.2,
-        "Coding": 86.8,
         "Multi-Turn": 77.4,
+        "Coding": 86.8,
+        "Creative Writing": 72.2,
         "Longer Query": 74.7,
-        "Instruction Following": 79.1
+        "Instruction Following": 79.1,
+        "Math": 79.8
       }
     },
     {
@@ -3394,12 +3394,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.2,
-        "Math": 76.5,
-        "Creative Writing": 74.8,
-        "Coding": 83.5,
         "Multi-Turn": 77.1,
+        "Coding": 83.5,
+        "Creative Writing": 74.8,
         "Longer Query": 74.0,
-        "Instruction Following": 78.1
+        "Instruction Following": 78.1,
+        "Math": 76.5
       }
     },
     {
@@ -3415,12 +3415,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.7,
-        "Math": 80.0,
-        "Creative Writing": 74.6,
-        "Coding": 82.6,
         "Multi-Turn": 78.6,
+        "Coding": 82.6,
+        "Creative Writing": 74.6,
         "Longer Query": 73.4,
-        "Instruction Following": 79.0
+        "Instruction Following": 79.0,
+        "Math": 80.0
       }
     },
     {
@@ -3436,12 +3436,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.2,
-        "Math": 83.2,
-        "Creative Writing": 70.5,
-        "Coding": 83.0,
         "Multi-Turn": 75.4,
+        "Coding": 83.0,
+        "Creative Writing": 70.5,
         "Longer Query": 70.1,
-        "Instruction Following": 77.1
+        "Instruction Following": 77.1,
+        "Math": 83.2
       }
     },
     {
@@ -3457,12 +3457,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 80.9,
-        "Math": 79.1,
-        "Creative Writing": 75.9,
-        "Coding": 81.2,
         "Multi-Turn": 79.6,
+        "Coding": 81.2,
+        "Creative Writing": 75.9,
         "Longer Query": 73.2,
-        "Instruction Following": 76.6
+        "Instruction Following": 76.6,
+        "Math": 79.1
       }
     },
     {
@@ -3478,12 +3478,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 83.0,
-        "Math": 79.1,
-        "Creative Writing": 76.6,
-        "Coding": 83.9,
         "Multi-Turn": 79.3,
+        "Coding": 83.9,
+        "Creative Writing": 76.6,
         "Longer Query": 77.6,
-        "Instruction Following": 81.6
+        "Instruction Following": 81.6,
+        "Math": 79.1
       }
     },
     {
@@ -3499,12 +3499,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 82.7,
-        "Math": 81.1,
-        "Creative Writing": 76.5,
-        "Coding": 85.3,
         "Multi-Turn": 79.3,
+        "Coding": 85.3,
+        "Creative Writing": 76.5,
         "Longer Query": 75.7,
-        "Instruction Following": 82.2
+        "Instruction Following": 82.2,
+        "Math": 81.1
       }
     },
     {
@@ -3520,12 +3520,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.2,
-        "Math": 81.2,
-        "Creative Writing": 73.8,
-        "Coding": 83.5,
         "Multi-Turn": 79.4,
+        "Coding": 83.5,
+        "Creative Writing": 73.8,
         "Longer Query": 72.1,
-        "Instruction Following": 78.1
+        "Instruction Following": 78.1,
+        "Math": 81.2
       }
     },
     {
@@ -3541,12 +3541,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.5,
-        "Math": 78.0,
-        "Creative Writing": 75.8,
-        "Coding": 82.2,
         "Multi-Turn": 81.2,
+        "Coding": 82.2,
+        "Creative Writing": 75.8,
         "Longer Query": 74.3,
-        "Instruction Following": 78.7
+        "Instruction Following": 78.7,
+        "Math": 78.0
       }
     },
     {
@@ -3562,12 +3562,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.7,
-        "Math": 82.0,
-        "Creative Writing": 70.6,
-        "Coding": 85.7,
         "Multi-Turn": 78.4,
+        "Coding": 85.7,
+        "Creative Writing": 70.6,
         "Longer Query": 71.9,
-        "Instruction Following": 78.3
+        "Instruction Following": 78.3,
+        "Math": 82.0
       }
     },
     {
@@ -3583,12 +3583,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.4,
-        "Math": 78.9,
-        "Creative Writing": 70.6,
-        "Coding": 83.3,
         "Multi-Turn": 77.2,
+        "Coding": 83.3,
+        "Creative Writing": 70.6,
         "Longer Query": 71.4,
-        "Instruction Following": 76.7
+        "Instruction Following": 76.7,
+        "Math": 78.9
       }
     },
     {
@@ -3604,12 +3604,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 79.1,
-        "Math": 78.9,
-        "Creative Writing": 74.1,
-        "Coding": 81.2,
         "Multi-Turn": 76.3,
+        "Coding": 81.2,
+        "Creative Writing": 74.1,
         "Longer Query": 69.4,
-        "Instruction Following": 75.5
+        "Instruction Following": 75.5,
+        "Math": 78.9
       }
     },
     {
@@ -3625,12 +3625,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 79.8,
-        "Math": 75.2,
-        "Creative Writing": 76.8,
-        "Coding": 80.4,
         "Multi-Turn": 79.5,
+        "Coding": 80.4,
+        "Creative Writing": 76.8,
         "Longer Query": 72.5,
-        "Instruction Following": 77.3
+        "Instruction Following": 77.3,
+        "Math": 75.2
       }
     },
     {
@@ -3646,12 +3646,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 79.7,
-        "Math": 79.1,
-        "Creative Writing": 75.0,
-        "Coding": 81.4,
         "Multi-Turn": 75.6,
+        "Coding": 81.4,
+        "Creative Writing": 75.0,
         "Longer Query": 67.3,
-        "Instruction Following": 74.8
+        "Instruction Following": 74.8,
+        "Math": 79.1
       }
     },
     {
@@ -3667,12 +3667,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.9,
-        "Math": 75.8,
-        "Creative Writing": 76.2,
-        "Coding": 78.2,
         "Multi-Turn": 75.7,
+        "Coding": 78.2,
+        "Creative Writing": 76.2,
         "Longer Query": 70.6,
-        "Instruction Following": 75.7
+        "Instruction Following": 75.7,
+        "Math": 75.8
       }
     },
     {
@@ -3688,12 +3688,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 80.0,
-        "Math": 76.6,
-        "Creative Writing": 70.3,
-        "Coding": 81.9,
         "Multi-Turn": 76.1,
+        "Coding": 81.9,
+        "Creative Writing": 70.3,
         "Longer Query": 68.7,
-        "Instruction Following": 74.7
+        "Instruction Following": 74.7,
+        "Math": 76.6
       }
     },
     {
@@ -3709,12 +3709,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.5,
-        "Math": 73.7,
-        "Creative Writing": 76.2,
-        "Coding": 77.1,
         "Multi-Turn": 78.2,
+        "Coding": 77.1,
+        "Creative Writing": 76.2,
         "Longer Query": 69.3,
-        "Instruction Following": 74.2
+        "Instruction Following": 74.2,
+        "Math": 73.7
       }
     },
     {
@@ -3730,12 +3730,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 81.6,
-        "Math": 78.2,
-        "Creative Writing": 80.0,
-        "Coding": 86.2,
         "Multi-Turn": 79.3,
+        "Coding": 86.2,
+        "Creative Writing": 80.0,
         "Longer Query": 78.8,
-        "Instruction Following": 82.4
+        "Instruction Following": 82.4,
+        "Math": 78.2
       }
     },
     {
@@ -3751,9 +3751,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.7,
-        "Creative Writing": 74.4,
-        "Coding": 80.4,
         "Multi-Turn": 74.8,
+        "Coding": 80.4,
+        "Creative Writing": 74.4,
         "Longer Query": 67.9,
         "Instruction Following": 75.1
       }
@@ -3771,12 +3771,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.4,
-        "Math": 75.6,
-        "Creative Writing": 76.9,
-        "Coding": 77.8,
         "Multi-Turn": 78.4,
+        "Coding": 77.8,
+        "Creative Writing": 76.9,
         "Longer Query": 67.0,
-        "Instruction Following": 74.3
+        "Instruction Following": 74.3,
+        "Math": 75.6
       }
     },
     {
@@ -3792,12 +3792,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 79.3,
-        "Math": 76.5,
-        "Creative Writing": 71.7,
-        "Coding": 82.1,
         "Multi-Turn": 75.3,
+        "Coding": 82.1,
+        "Creative Writing": 71.7,
         "Longer Query": 67.6,
-        "Instruction Following": 76.0
+        "Instruction Following": 76.0,
+        "Math": 76.5
       }
     },
     {
@@ -3813,12 +3813,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.0,
-        "Math": 78.5,
-        "Creative Writing": 75.6,
-        "Coding": 78.2,
         "Multi-Turn": 78.6,
+        "Coding": 78.2,
+        "Creative Writing": 75.6,
         "Longer Query": 67.5,
-        "Instruction Following": 76.0
+        "Instruction Following": 76.0,
+        "Math": 78.5
       }
     },
     {
@@ -3834,12 +3834,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 79.3,
-        "Math": 80.3,
-        "Creative Writing": 70.2,
-        "Coding": 81.9,
         "Multi-Turn": 77.7,
+        "Coding": 81.9,
+        "Creative Writing": 70.2,
         "Longer Query": 69.3,
-        "Instruction Following": 76.6
+        "Instruction Following": 76.6,
+        "Math": 80.3
       }
     },
     {
@@ -3855,12 +3855,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.5,
-        "Math": 75.0,
-        "Creative Writing": 71.5,
-        "Coding": 78.8,
         "Multi-Turn": 76.3,
+        "Coding": 78.8,
+        "Creative Writing": 71.5,
         "Longer Query": 62.7,
-        "Instruction Following": 71.6
+        "Instruction Following": 71.6,
+        "Math": 75.0
       }
     },
     {
@@ -3876,12 +3876,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.4,
-        "Math": 72.8,
-        "Creative Writing": 74.1,
-        "Coding": 79.8,
         "Multi-Turn": 77.8,
+        "Coding": 79.8,
+        "Creative Writing": 74.1,
         "Longer Query": 68.4,
-        "Instruction Following": 73.5
+        "Instruction Following": 73.5,
+        "Math": 72.8
       }
     },
     {
@@ -3897,12 +3897,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.6,
-        "Math": 77.5,
-        "Creative Writing": 72.9,
-        "Coding": 79.1,
         "Multi-Turn": 74.4,
+        "Coding": 79.1,
+        "Creative Writing": 72.9,
         "Longer Query": 70.3,
-        "Instruction Following": 75.9
+        "Instruction Following": 75.9,
+        "Math": 77.5
       }
     },
     {
@@ -3918,12 +3918,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.5,
-        "Math": 74.2,
-        "Creative Writing": 77.4,
-        "Coding": 78.4,
         "Multi-Turn": 74.9,
+        "Coding": 78.4,
+        "Creative Writing": 77.4,
         "Longer Query": 70.6,
-        "Instruction Following": 77.2
+        "Instruction Following": 77.2,
+        "Math": 74.2
       }
     },
     {
@@ -3939,12 +3939,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.2,
-        "Math": 79.3,
-        "Creative Writing": 70.3,
-        "Coding": 80.5,
         "Multi-Turn": 73.3,
+        "Coding": 80.5,
+        "Creative Writing": 70.3,
         "Longer Query": 67.3,
-        "Instruction Following": 74.3
+        "Instruction Following": 74.3,
+        "Math": 79.3
       }
     },
     {
@@ -3960,12 +3960,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.8,
-        "Math": 75.2,
-        "Creative Writing": 73.5,
-        "Coding": 76.8,
         "Multi-Turn": 75.5,
+        "Coding": 76.8,
+        "Creative Writing": 73.5,
         "Longer Query": 68.0,
-        "Instruction Following": 73.0
+        "Instruction Following": 73.0,
+        "Math": 75.2
       }
     },
     {
@@ -3981,12 +3981,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.1,
-        "Math": 78.8,
-        "Creative Writing": 70.5,
-        "Coding": 79.7,
         "Multi-Turn": 75.0,
+        "Coding": 79.7,
+        "Creative Writing": 70.5,
         "Longer Query": 67.0,
-        "Instruction Following": 72.8
+        "Instruction Following": 72.8,
+        "Math": 78.8
       }
     },
     {
@@ -4002,12 +4002,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.8,
-        "Math": 75.7,
-        "Creative Writing": 78.4,
-        "Coding": 81.6,
         "Multi-Turn": 78.3,
+        "Coding": 81.6,
+        "Creative Writing": 78.4,
         "Longer Query": 75.3,
-        "Instruction Following": 78.1
+        "Instruction Following": 78.1,
+        "Math": 75.7
       }
     },
     {
@@ -4023,12 +4023,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.2,
-        "Math": 77.9,
-        "Creative Writing": 74.7,
-        "Coding": 77.7,
         "Multi-Turn": 74.3,
+        "Coding": 77.7,
+        "Creative Writing": 74.7,
         "Longer Query": 71.3,
-        "Instruction Following": 77.3
+        "Instruction Following": 77.3,
+        "Math": 77.9
       }
     },
     {
@@ -4044,12 +4044,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.2,
-        "Math": 78.0,
-        "Creative Writing": 64.9,
-        "Coding": 79.1,
         "Multi-Turn": 72.5,
+        "Coding": 79.1,
+        "Creative Writing": 64.9,
         "Longer Query": 61.5,
-        "Instruction Following": 70.8
+        "Instruction Following": 70.8,
+        "Math": 78.0
       }
     },
     {
@@ -4065,12 +4065,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.3,
-        "Math": 75.6,
-        "Creative Writing": 73.9,
-        "Coding": 77.7,
         "Multi-Turn": 73.9,
+        "Coding": 77.7,
+        "Creative Writing": 73.9,
         "Longer Query": 68.0,
-        "Instruction Following": 74.6
+        "Instruction Following": 74.6,
+        "Math": 75.6
       }
     },
     {
@@ -4086,9 +4086,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.3,
-        "Creative Writing": 69.2,
-        "Coding": 78.0,
         "Multi-Turn": 74.3,
+        "Coding": 78.0,
+        "Creative Writing": 69.2,
         "Longer Query": 63.7,
         "Instruction Following": 70.3
       }
@@ -4106,12 +4106,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.3,
-        "Math": 73.6,
-        "Creative Writing": 67.1,
-        "Coding": 79.8,
         "Multi-Turn": 72.3,
+        "Coding": 79.8,
+        "Creative Writing": 67.1,
         "Longer Query": 64.3,
-        "Instruction Following": 73.1
+        "Instruction Following": 73.1,
+        "Math": 73.6
       }
     },
     {
@@ -4127,12 +4127,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.1,
-        "Math": 74.4,
-        "Creative Writing": 66.7,
-        "Coding": 80.1,
         "Multi-Turn": 70.3,
+        "Coding": 80.1,
+        "Creative Writing": 66.7,
         "Longer Query": 62.5,
-        "Instruction Following": 70.9
+        "Instruction Following": 70.9,
+        "Math": 74.4
       }
     },
     {
@@ -4148,9 +4148,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.7,
-        "Creative Writing": 66.3,
-        "Coding": 80.7,
         "Multi-Turn": 72.4,
+        "Coding": 80.7,
+        "Creative Writing": 66.3,
         "Longer Query": 68.0,
         "Instruction Following": 74.8
       }
@@ -4168,12 +4168,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.3,
-        "Math": 76.3,
-        "Creative Writing": 72.3,
-        "Coding": 79.2,
         "Multi-Turn": 75.5,
+        "Coding": 79.2,
+        "Creative Writing": 72.3,
         "Longer Query": 69.5,
-        "Instruction Following": 75.5
+        "Instruction Following": 75.5,
+        "Math": 76.3
       }
     },
     {
@@ -4189,12 +4189,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 74.5,
-        "Math": 67.1,
-        "Creative Writing": 74.4,
-        "Coding": 72.6,
         "Multi-Turn": 73.1,
+        "Coding": 72.6,
+        "Creative Writing": 74.4,
         "Longer Query": 63.9,
-        "Instruction Following": 71.2
+        "Instruction Following": 71.2,
+        "Math": 67.1
       }
     },
     {
@@ -4210,12 +4210,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.9,
-        "Math": 76.1,
-        "Creative Writing": 70.7,
-        "Coding": 78.7,
         "Multi-Turn": 73.8,
+        "Coding": 78.7,
+        "Creative Writing": 70.7,
         "Longer Query": 63.7,
-        "Instruction Following": 70.6
+        "Instruction Following": 70.6,
+        "Math": 76.1
       }
     },
     {
@@ -4231,12 +4231,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.2,
-        "Math": 74.6,
-        "Creative Writing": 72.7,
-        "Coding": 82.9,
         "Multi-Turn": 75.6,
+        "Coding": 82.9,
+        "Creative Writing": 72.7,
         "Longer Query": 71.5,
-        "Instruction Following": 75.7
+        "Instruction Following": 75.7,
+        "Math": 74.6
       }
     },
     {
@@ -4252,9 +4252,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.1,
-        "Creative Writing": 66.5,
-        "Coding": 80.5,
         "Multi-Turn": 74.5,
+        "Coding": 80.5,
+        "Creative Writing": 66.5,
         "Longer Query": 63.5,
         "Instruction Following": 72.3
       }
@@ -4272,12 +4272,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.1,
-        "Math": 72.7,
-        "Creative Writing": 73.6,
-        "Coding": 75.8,
         "Multi-Turn": 73.7,
+        "Coding": 75.8,
+        "Creative Writing": 73.6,
         "Longer Query": 65.7,
-        "Instruction Following": 73.2
+        "Instruction Following": 73.2,
+        "Math": 72.7
       }
     },
     {
@@ -4293,12 +4293,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.6,
-        "Math": 78.0,
-        "Creative Writing": 67.5,
-        "Coding": 77.8,
         "Multi-Turn": 73.7,
+        "Coding": 77.8,
+        "Creative Writing": 67.5,
         "Longer Query": 60.7,
-        "Instruction Following": 71.1
+        "Instruction Following": 71.1,
+        "Math": 78.0
       }
     },
     {
@@ -4314,12 +4314,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.1,
-        "Math": 75.7,
-        "Creative Writing": 70.7,
-        "Coding": 77.6,
         "Multi-Turn": 76.0,
+        "Coding": 77.6,
+        "Creative Writing": 70.7,
         "Longer Query": 65.7,
-        "Instruction Following": 73.9
+        "Instruction Following": 73.9,
+        "Math": 75.7
       }
     },
     {
@@ -4335,12 +4335,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.3,
-        "Math": 76.0,
-        "Creative Writing": 74.4,
-        "Coding": 83.1,
         "Multi-Turn": 76.9,
+        "Coding": 83.1,
+        "Creative Writing": 74.4,
         "Longer Query": 74.7,
-        "Instruction Following": 78.5
+        "Instruction Following": 78.5,
+        "Math": 76.0
       }
     },
     {
@@ -4356,12 +4356,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.3,
-        "Math": 73.3,
-        "Creative Writing": 67.7,
-        "Coding": 79.4,
         "Multi-Turn": 72.7,
+        "Coding": 79.4,
+        "Creative Writing": 67.7,
         "Longer Query": 65.9,
-        "Instruction Following": 71.8
+        "Instruction Following": 71.8,
+        "Math": 73.3
       }
     },
     {
@@ -4377,12 +4377,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.2,
-        "Math": 74.6,
-        "Creative Writing": 71.2,
-        "Coding": 77.7,
         "Multi-Turn": 72.5,
+        "Coding": 77.7,
+        "Creative Writing": 71.2,
         "Longer Query": 62.7,
-        "Instruction Following": 72.7
+        "Instruction Following": 72.7,
+        "Math": 74.6
       }
     },
     {
@@ -4398,12 +4398,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.4,
-        "Math": 75.4,
-        "Creative Writing": 64.2,
-        "Coding": 79.0,
         "Multi-Turn": 70.0,
+        "Coding": 79.0,
+        "Creative Writing": 64.2,
         "Longer Query": 58.4,
-        "Instruction Following": 68.9
+        "Instruction Following": 68.9,
+        "Math": 75.4
       }
     },
     {
@@ -4419,9 +4419,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 78.2,
-        "Creative Writing": 55.8,
-        "Coding": 84.9,
         "Multi-Turn": 71.8,
+        "Coding": 84.9,
+        "Creative Writing": 55.8,
         "Longer Query": 63.7,
         "Instruction Following": 76.5
       }
@@ -4439,12 +4439,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 74.3,
-        "Math": 74.0,
-        "Creative Writing": 68.0,
-        "Coding": 76.8,
         "Multi-Turn": 71.9,
+        "Coding": 76.8,
+        "Creative Writing": 68.0,
         "Longer Query": 62.8,
-        "Instruction Following": 70.0
+        "Instruction Following": 70.0,
+        "Math": 74.0
       }
     },
     {
@@ -4460,12 +4460,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.5,
-        "Math": 71.5,
-        "Creative Writing": 68.2,
-        "Coding": 77.7,
         "Multi-Turn": 74.2,
+        "Coding": 77.7,
+        "Creative Writing": 68.2,
         "Longer Query": 65.6,
-        "Instruction Following": 72.7
+        "Instruction Following": 72.7,
+        "Math": 71.5
       }
     },
     {
@@ -4481,12 +4481,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 74.6,
-        "Math": 74.6,
-        "Creative Writing": 69.4,
-        "Coding": 76.5,
         "Multi-Turn": 70.1,
+        "Coding": 76.5,
+        "Creative Writing": 69.4,
         "Longer Query": 61.5,
-        "Instruction Following": 71.9
+        "Instruction Following": 71.9,
+        "Math": 74.6
       }
     },
     {
@@ -4502,12 +4502,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.5,
-        "Math": 72.8,
-        "Creative Writing": 66.5,
-        "Coding": 78.2,
         "Multi-Turn": 75.3,
+        "Coding": 78.2,
+        "Creative Writing": 66.5,
         "Longer Query": 63.7,
-        "Instruction Following": 72.3
+        "Instruction Following": 72.3,
+        "Math": 72.8
       }
     },
     {
@@ -4523,12 +4523,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.7,
-        "Math": 79.3,
-        "Creative Writing": 67.9,
-        "Coding": 76.6,
         "Multi-Turn": 71.4,
+        "Coding": 76.6,
+        "Creative Writing": 67.9,
         "Longer Query": 62.9,
-        "Instruction Following": 69.1
+        "Instruction Following": 69.1,
+        "Math": 79.3
       }
     },
     {
@@ -4544,12 +4544,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 76.2,
-        "Math": 73.7,
-        "Creative Writing": 74.0,
-        "Coding": 79.1,
         "Multi-Turn": 75.5,
+        "Coding": 79.1,
+        "Creative Writing": 74.0,
         "Longer Query": 71.6,
-        "Instruction Following": 75.3
+        "Instruction Following": 75.3,
+        "Math": 73.7
       }
     },
     {
@@ -4565,12 +4565,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 75.6,
-        "Math": 70.5,
-        "Creative Writing": 70.9,
-        "Coding": 79.4,
         "Multi-Turn": 72.7,
+        "Coding": 79.4,
+        "Creative Writing": 70.9,
         "Longer Query": 67.6,
-        "Instruction Following": 73.0
+        "Instruction Following": 73.0,
+        "Math": 70.5
       }
     },
     {
@@ -4586,12 +4586,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.8,
-        "Math": 71.3,
-        "Creative Writing": 68.9,
-        "Coding": 77.2,
         "Multi-Turn": 72.9,
+        "Coding": 77.2,
+        "Creative Writing": 68.9,
         "Longer Query": 62.7,
-        "Instruction Following": 69.7
+        "Instruction Following": 69.7,
+        "Math": 71.3
       }
     },
     {
@@ -4607,12 +4607,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.9,
-        "Math": 78.7,
-        "Creative Writing": 69.0,
-        "Coding": 76.4,
         "Multi-Turn": 71.7,
+        "Coding": 76.4,
+        "Creative Writing": 69.0,
         "Longer Query": 60.7,
-        "Instruction Following": 68.3
+        "Instruction Following": 68.3,
+        "Math": 78.7
       }
     },
     {
@@ -4628,12 +4628,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 77.5,
-        "Math": 78.9,
-        "Creative Writing": 66.3,
-        "Coding": 79.0,
         "Multi-Turn": 70.2,
+        "Coding": 79.0,
+        "Creative Writing": 66.3,
         "Longer Query": 65.5,
-        "Instruction Following": 73.4
+        "Instruction Following": 73.4,
+        "Math": 78.9
       }
     },
     {
@@ -4649,12 +4649,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.8,
-        "Math": 67.9,
-        "Creative Writing": 69.2,
-        "Coding": 74.5,
         "Multi-Turn": 72.6,
+        "Coding": 74.5,
+        "Creative Writing": 69.2,
         "Longer Query": 66.4,
-        "Instruction Following": 69.7
+        "Instruction Following": 69.7,
+        "Math": 67.9
       }
     },
     {
@@ -4670,12 +4670,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 70.7,
-        "Math": 66.4,
-        "Creative Writing": 72.5,
-        "Coding": 67.9,
         "Multi-Turn": 71.8,
+        "Coding": 67.9,
+        "Creative Writing": 72.5,
         "Longer Query": 61.1,
-        "Instruction Following": 68.3
+        "Instruction Following": 68.3,
+        "Math": 66.4
       }
     },
     {
@@ -4691,12 +4691,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 74.9,
-        "Math": 72.1,
-        "Creative Writing": 64.2,
-        "Coding": 77.6,
         "Multi-Turn": 66.1,
+        "Coding": 77.6,
+        "Creative Writing": 64.2,
         "Longer Query": 61.8,
-        "Instruction Following": 70.2
+        "Instruction Following": 70.2,
+        "Math": 72.1
       }
     },
     {
@@ -4712,12 +4712,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.7,
-        "Math": 73.0,
-        "Creative Writing": 67.8,
-        "Coding": 75.5,
         "Multi-Turn": 71.6,
+        "Coding": 75.5,
+        "Creative Writing": 67.8,
         "Longer Query": 59.1,
-        "Instruction Following": 69.9
+        "Instruction Following": 69.9,
+        "Math": 73.0
       }
     },
     {
@@ -4733,12 +4733,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 71.0,
-        "Math": 66.9,
-        "Creative Writing": 72.2,
-        "Coding": 72.9,
         "Multi-Turn": 73.6,
+        "Coding": 72.9,
+        "Creative Writing": 72.2,
         "Longer Query": 65.5,
-        "Instruction Following": 70.4
+        "Instruction Following": 70.4,
+        "Math": 66.9
       }
     },
     {
@@ -4754,12 +4754,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.7,
-        "Math": 65.5,
-        "Creative Writing": 70.8,
-        "Coding": 73.5,
         "Multi-Turn": 72.3,
+        "Coding": 73.5,
+        "Creative Writing": 70.8,
         "Longer Query": 64.0,
-        "Instruction Following": 69.6
+        "Instruction Following": 69.6,
+        "Math": 65.5
       }
     },
     {
@@ -4775,12 +4775,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 68.7,
-        "Math": 63.6,
-        "Creative Writing": 69.7,
-        "Coding": 68.6,
         "Multi-Turn": 70.6,
+        "Coding": 68.6,
+        "Creative Writing": 69.7,
         "Longer Query": 60.9,
-        "Instruction Following": 67.5
+        "Instruction Following": 67.5,
+        "Math": 63.6
       }
     },
     {
@@ -4796,12 +4796,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 74.5,
-        "Math": 74.6,
-        "Creative Writing": 62.9,
-        "Coding": 79.3,
         "Multi-Turn": 70.7,
+        "Coding": 79.3,
+        "Creative Writing": 62.9,
         "Longer Query": 61.6,
-        "Instruction Following": 70.9
+        "Instruction Following": 70.9,
+        "Math": 74.6
       }
     },
     {
@@ -4817,12 +4817,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.5,
-        "Math": 66.7,
-        "Creative Writing": 70.8,
-        "Coding": 72.6,
         "Multi-Turn": 68.6,
+        "Coding": 72.6,
+        "Creative Writing": 70.8,
         "Longer Query": 61.7,
-        "Instruction Following": 69.1
+        "Instruction Following": 69.1,
+        "Math": 66.7
       }
     },
     {
@@ -4838,12 +4838,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.6,
-        "Math": 73.7,
-        "Creative Writing": 66.6,
-        "Coding": 73.8,
         "Multi-Turn": 69.3,
+        "Coding": 73.8,
+        "Creative Writing": 66.6,
         "Longer Query": 59.6,
-        "Instruction Following": 68.0
+        "Instruction Following": 68.0,
+        "Math": 73.7
       }
     },
     {
@@ -4859,12 +4859,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 71.5,
-        "Math": 69.1,
-        "Creative Writing": 67.2,
-        "Coding": 73.3,
         "Multi-Turn": 72.1,
+        "Coding": 73.3,
+        "Creative Writing": 67.2,
         "Longer Query": 62.4,
-        "Instruction Following": 68.8
+        "Instruction Following": 68.8,
+        "Math": 69.1
       }
     },
     {
@@ -4880,12 +4880,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 69.4,
-        "Math": 66.0,
-        "Creative Writing": 72.0,
-        "Coding": 71.9,
         "Multi-Turn": 66.8,
+        "Coding": 71.9,
+        "Creative Writing": 72.0,
         "Longer Query": 59.4,
-        "Instruction Following": 66.7
+        "Instruction Following": 66.7,
+        "Math": 66.0
       }
     },
     {
@@ -4901,12 +4901,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.0,
-        "Math": 68.0,
-        "Creative Writing": 61.5,
-        "Coding": 75.9,
         "Multi-Turn": 69.0,
+        "Coding": 75.9,
+        "Creative Writing": 61.5,
         "Longer Query": 60.4,
-        "Instruction Following": 69.2
+        "Instruction Following": 69.2,
+        "Math": 68.0
       }
     },
     {
@@ -4922,12 +4922,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.5,
-        "Math": 64.5,
-        "Creative Writing": 64.3,
-        "Coding": 74.9,
         "Multi-Turn": 70.0,
+        "Coding": 74.9,
+        "Creative Writing": 64.3,
         "Longer Query": 61.7,
-        "Instruction Following": 70.5
+        "Instruction Following": 70.5,
+        "Math": 64.5
       }
     },
     {
@@ -4943,12 +4943,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 71.5,
-        "Math": 73.8,
-        "Creative Writing": 70.2,
-        "Coding": 71.4,
         "Multi-Turn": 69.8,
+        "Coding": 71.4,
+        "Creative Writing": 70.2,
         "Longer Query": 58.1,
-        "Instruction Following": 69.5
+        "Instruction Following": 69.5,
+        "Math": 73.8
       }
     },
     {
@@ -4964,12 +4964,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 69.1,
-        "Math": 67.5,
-        "Creative Writing": 72.7,
-        "Coding": 69.4,
         "Multi-Turn": 67.2,
+        "Coding": 69.4,
+        "Creative Writing": 72.7,
         "Longer Query": 59.6,
-        "Instruction Following": 68.0
+        "Instruction Following": 68.0,
+        "Math": 67.5
       }
     },
     {
@@ -4985,9 +4985,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.7,
-        "Creative Writing": 59.5,
-        "Coding": 78.6,
         "Multi-Turn": 67.6,
+        "Coding": 78.6,
+        "Creative Writing": 59.5,
         "Longer Query": 62.0,
         "Instruction Following": 68.4
       }
@@ -5005,12 +5005,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.6,
-        "Math": 73.6,
-        "Creative Writing": 60.7,
-        "Coding": 77.2,
         "Multi-Turn": 69.4,
+        "Coding": 77.2,
+        "Creative Writing": 60.7,
         "Longer Query": 61.7,
-        "Instruction Following": 69.0
+        "Instruction Following": 69.0,
+        "Math": 73.6
       }
     },
     {
@@ -5026,12 +5026,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 71.2,
-        "Math": 73.1,
-        "Creative Writing": 64.4,
-        "Coding": 74.3,
         "Multi-Turn": 68.5,
+        "Coding": 74.3,
+        "Creative Writing": 64.4,
         "Longer Query": 60.3,
-        "Instruction Following": 66.2
+        "Instruction Following": 66.2,
+        "Math": 73.1
       }
     },
     {
@@ -5047,12 +5047,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 73.6,
-        "Math": 70.6,
-        "Creative Writing": 72.6,
-        "Coding": 77.0,
         "Multi-Turn": 72.3,
+        "Coding": 77.0,
+        "Creative Writing": 72.6,
         "Longer Query": 70.6,
-        "Instruction Following": 75.3
+        "Instruction Following": 75.3,
+        "Math": 70.6
       }
     },
     {
@@ -5068,12 +5068,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 70.5,
-        "Math": 61.6,
-        "Creative Writing": 64.1,
-        "Coding": 72.3,
         "Multi-Turn": 68.1,
+        "Coding": 72.3,
+        "Creative Writing": 64.1,
         "Longer Query": 59.8,
-        "Instruction Following": 65.6
+        "Instruction Following": 65.6,
+        "Math": 61.6
       }
     },
     {
@@ -5089,12 +5089,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 72.2,
-        "Math": 66.5,
-        "Creative Writing": 63.6,
-        "Coding": 75.4,
         "Multi-Turn": 69.0,
+        "Coding": 75.4,
+        "Creative Writing": 63.6,
         "Longer Query": 60.4,
-        "Instruction Following": 68.3
+        "Instruction Following": 68.3,
+        "Math": 66.5
       }
     },
     {
@@ -5110,9 +5110,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 70.9,
-        "Creative Writing": 66.6,
-        "Coding": 69.6,
         "Multi-Turn": 69.5,
+        "Coding": 69.6,
+        "Creative Writing": 66.6,
         "Longer Query": 58.2,
         "Instruction Following": 67.6
       }
@@ -5130,12 +5130,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.6,
-        "Math": 58.4,
-        "Creative Writing": 66.5,
-        "Coding": 66.5,
         "Multi-Turn": 64.8,
+        "Coding": 66.5,
+        "Creative Writing": 66.5,
         "Longer Query": 54.3,
-        "Instruction Following": 62.5
+        "Instruction Following": 62.5,
+        "Math": 58.4
       }
     },
     {
@@ -5151,12 +5151,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.1,
-        "Math": 63.0,
-        "Creative Writing": 66.1,
-        "Coding": 68.7,
         "Multi-Turn": 66.5,
+        "Coding": 68.7,
+        "Creative Writing": 66.1,
         "Longer Query": 54.3,
-        "Instruction Following": 64.5
+        "Instruction Following": 64.5,
+        "Math": 63.0
       }
     },
     {
@@ -5172,12 +5172,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 69.8,
-        "Math": 65.4,
-        "Creative Writing": 65.6,
-        "Coding": 71.5,
         "Multi-Turn": 69.0,
+        "Coding": 71.5,
+        "Creative Writing": 65.6,
         "Longer Query": 57.8,
-        "Instruction Following": 65.6
+        "Instruction Following": 65.6,
+        "Math": 65.4
       }
     },
     {
@@ -5193,12 +5193,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.2,
-        "Math": 63.2,
-        "Creative Writing": 67.1,
-        "Coding": 69.8,
         "Multi-Turn": 67.9,
+        "Coding": 69.8,
+        "Creative Writing": 67.1,
         "Longer Query": 56.4,
-        "Instruction Following": 65.5
+        "Instruction Following": 65.5,
+        "Math": 63.2
       }
     },
     {
@@ -5214,12 +5214,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 69.8,
-        "Math": 67.6,
-        "Creative Writing": 62.2,
-        "Coding": 72.1,
         "Multi-Turn": 66.4,
+        "Coding": 72.1,
+        "Creative Writing": 62.2,
         "Longer Query": 57.4,
-        "Instruction Following": 65.1
+        "Instruction Following": 65.1,
+        "Math": 67.6
       }
     },
     {
@@ -5235,12 +5235,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 71.4,
-        "Math": 68.0,
-        "Creative Writing": 70.5,
-        "Coding": 74.5,
         "Multi-Turn": 72.4,
+        "Coding": 74.5,
+        "Creative Writing": 70.5,
         "Longer Query": 67.5,
-        "Instruction Following": 71.7
+        "Instruction Following": 71.7,
+        "Math": 68.0
       }
     },
     {
@@ -5256,12 +5256,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 69.4,
-        "Math": 65.0,
-        "Creative Writing": 63.1,
-        "Coding": 71.7,
         "Multi-Turn": 67.6,
+        "Coding": 71.7,
+        "Creative Writing": 63.1,
         "Longer Query": 56.9,
-        "Instruction Following": 65.1
+        "Instruction Following": 65.1,
+        "Math": 65.0
       }
     },
     {
@@ -5277,12 +5277,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 70.1,
-        "Math": 66.3,
-        "Creative Writing": 67.2,
-        "Coding": 74.9,
         "Multi-Turn": 70.8,
+        "Coding": 74.9,
+        "Creative Writing": 67.2,
         "Longer Query": 60.2,
-        "Instruction Following": 68.1
+        "Instruction Following": 68.1,
+        "Math": 66.3
       }
     },
     {
@@ -5298,12 +5298,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 68.2,
-        "Math": 63.8,
-        "Creative Writing": 66.2,
-        "Coding": 71.1,
         "Multi-Turn": 67.3,
+        "Coding": 71.1,
+        "Creative Writing": 66.2,
         "Longer Query": 58.4,
-        "Instruction Following": 65.8
+        "Instruction Following": 65.8,
+        "Math": 63.8
       }
     },
     {
@@ -5319,9 +5319,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 70.1,
-        "Creative Writing": 55.2,
-        "Coding": 76.8,
         "Multi-Turn": 66.5,
+        "Coding": 76.8,
+        "Creative Writing": 55.2,
         "Longer Query": 56.7,
         "Instruction Following": 64.7
       }
@@ -5339,12 +5339,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 68.6,
-        "Math": 65.4,
-        "Creative Writing": 59.4,
-        "Coding": 71.5,
         "Multi-Turn": 66.0,
+        "Coding": 71.5,
+        "Creative Writing": 59.4,
         "Longer Query": 56.5,
-        "Instruction Following": 64.6
+        "Instruction Following": 64.6,
+        "Math": 65.4
       }
     },
     {
@@ -5360,12 +5360,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 68.8,
-        "Math": 67.2,
-        "Creative Writing": 62.2,
-        "Coding": 71.6,
         "Multi-Turn": 64.0,
+        "Coding": 71.6,
+        "Creative Writing": 62.2,
         "Longer Query": 54.1,
-        "Instruction Following": 64.3
+        "Instruction Following": 64.3,
+        "Math": 67.2
       }
     },
     {
@@ -5381,12 +5381,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 63.8,
-        "Math": 56.8,
-        "Creative Writing": 64.3,
-        "Coding": 62.1,
         "Multi-Turn": 62.3,
+        "Coding": 62.1,
+        "Creative Writing": 64.3,
         "Longer Query": 53.9,
-        "Instruction Following": 60.4
+        "Instruction Following": 60.4,
+        "Math": 56.8
       }
     },
     {
@@ -5402,12 +5402,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.2,
-        "Math": 61.8,
-        "Creative Writing": 63.3,
-        "Coding": 69.0,
         "Multi-Turn": 66.4,
+        "Coding": 69.0,
+        "Creative Writing": 63.3,
         "Longer Query": 55.9,
-        "Instruction Following": 63.7
+        "Instruction Following": 63.7,
+        "Math": 61.8
       }
     },
     {
@@ -5423,12 +5423,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.9,
-        "Math": 62.7,
-        "Creative Writing": 63.4,
-        "Coding": 70.8,
         "Multi-Turn": 65.8,
+        "Coding": 70.8,
+        "Creative Writing": 63.4,
         "Longer Query": 65.2,
-        "Instruction Following": 65.4
+        "Instruction Following": 65.4,
+        "Math": 62.7
       }
     },
     {
@@ -5444,12 +5444,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.4,
-        "Math": 67.8,
-        "Creative Writing": 55.0,
-        "Coding": 70.8,
         "Multi-Turn": 63.8,
+        "Coding": 70.8,
+        "Creative Writing": 55.0,
         "Longer Query": 50.1,
-        "Instruction Following": 60.0
+        "Instruction Following": 60.0,
+        "Math": 67.8
       }
     },
     {
@@ -5465,12 +5465,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.2,
-        "Math": 65.3,
-        "Creative Writing": 63.7,
-        "Coding": 70.2,
         "Multi-Turn": 66.4,
+        "Coding": 70.2,
+        "Creative Writing": 63.7,
         "Longer Query": 54.9,
-        "Instruction Following": 64.1
+        "Instruction Following": 64.1,
+        "Math": 65.3
       }
     },
     {
@@ -5502,12 +5502,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.3,
-        "Math": 61.0,
-        "Creative Writing": 66.3,
-        "Coding": 65.7,
         "Multi-Turn": 62.0,
+        "Coding": 65.7,
+        "Creative Writing": 66.3,
         "Longer Query": 55.6,
-        "Instruction Following": 62.8
+        "Instruction Following": 62.8,
+        "Math": 61.0
       }
     },
     {
@@ -5523,12 +5523,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.5,
-        "Math": 60.8,
-        "Creative Writing": 63.9,
-        "Coding": 68.9,
         "Multi-Turn": 65.9,
+        "Coding": 68.9,
+        "Creative Writing": 63.9,
         "Longer Query": 56.4,
-        "Instruction Following": 63.0
+        "Instruction Following": 63.0,
+        "Math": 60.8
       }
     },
     {
@@ -5544,12 +5544,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.8,
-        "Math": 61.8,
-        "Creative Writing": 62.9,
-        "Coding": 70.7,
         "Multi-Turn": 64.9,
+        "Coding": 70.7,
+        "Creative Writing": 62.9,
         "Longer Query": 55.4,
-        "Instruction Following": 64.0
+        "Instruction Following": 64.0,
+        "Math": 61.8
       }
     },
     {
@@ -5565,12 +5565,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.8,
-        "Math": 62.3,
-        "Creative Writing": 62.8,
-        "Coding": 69.1,
         "Multi-Turn": 67.3,
+        "Coding": 69.1,
+        "Creative Writing": 62.8,
         "Longer Query": 52.6,
-        "Instruction Following": 63.0
+        "Instruction Following": 63.0,
+        "Math": 62.3
       }
     },
     {
@@ -5586,12 +5586,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.4,
-        "Math": 61.3,
-        "Creative Writing": 64.0,
-        "Coding": 66.9,
         "Multi-Turn": 64.7,
+        "Coding": 66.9,
+        "Creative Writing": 64.0,
         "Longer Query": 48.0,
-        "Instruction Following": 62.1
+        "Instruction Following": 62.1,
+        "Math": 61.3
       }
     },
     {
@@ -5607,12 +5607,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.1,
-        "Math": 63.3,
-        "Creative Writing": 64.8,
-        "Coding": 68.2,
         "Multi-Turn": 65.1,
+        "Coding": 68.2,
+        "Creative Writing": 64.8,
         "Longer Query": 55.5,
-        "Instruction Following": 64.0
+        "Instruction Following": 64.0,
+        "Math": 63.3
       }
     },
     {
@@ -5628,12 +5628,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.8,
-        "Math": 61.9,
-        "Creative Writing": 61.3,
-        "Coding": 68.7,
         "Multi-Turn": 64.9,
+        "Coding": 68.7,
+        "Creative Writing": 61.3,
         "Longer Query": 56.4,
-        "Instruction Following": 63.4
+        "Instruction Following": 63.4,
+        "Math": 61.9
       }
     },
     {
@@ -5649,9 +5649,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 67.7,
-        "Creative Writing": 53.0,
-        "Coding": 72.6,
         "Multi-Turn": 65.6,
+        "Coding": 72.6,
+        "Creative Writing": 53.0,
         "Longer Query": 52.2,
         "Instruction Following": 60.4
       }
@@ -5669,12 +5669,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.1,
-        "Math": 62.8,
-        "Creative Writing": 63.1,
-        "Coding": 68.2,
         "Multi-Turn": 66.1,
+        "Coding": 68.2,
+        "Creative Writing": 63.1,
         "Longer Query": 51.5,
-        "Instruction Following": 63.0
+        "Instruction Following": 63.0,
+        "Math": 62.8
       }
     },
     {
@@ -5690,12 +5690,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.5,
-        "Math": 65.9,
-        "Creative Writing": 59.9,
-        "Coding": 70.8,
         "Multi-Turn": 67.6,
+        "Coding": 70.8,
+        "Creative Writing": 59.9,
         "Longer Query": 54.1,
-        "Instruction Following": 64.4
+        "Instruction Following": 64.4,
+        "Math": 65.9
       }
     },
     {
@@ -5711,12 +5711,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.0,
-        "Math": 60.5,
-        "Creative Writing": 60.4,
-        "Coding": 66.5,
         "Multi-Turn": 63.5,
+        "Coding": 66.5,
+        "Creative Writing": 60.4,
         "Longer Query": 52.7,
-        "Instruction Following": 61.2
+        "Instruction Following": 61.2,
+        "Math": 60.5
       }
     },
     {
@@ -5732,12 +5732,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.4,
-        "Math": 63.6,
-        "Creative Writing": 61.4,
-        "Coding": 68.5,
         "Multi-Turn": 65.3,
+        "Coding": 68.5,
+        "Creative Writing": 61.4,
         "Longer Query": 52.4,
-        "Instruction Following": 61.6
+        "Instruction Following": 61.6,
+        "Math": 63.6
       }
     },
     {
@@ -5753,12 +5753,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 63.2,
-        "Math": 61.4,
-        "Creative Writing": 66.1,
-        "Coding": 64.9,
         "Multi-Turn": 63.9,
+        "Coding": 64.9,
+        "Creative Writing": 66.1,
         "Longer Query": 50.5,
-        "Instruction Following": 62.3
+        "Instruction Following": 62.3,
+        "Math": 61.4
       }
     },
     {
@@ -5774,12 +5774,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.8,
-        "Math": 59.9,
-        "Creative Writing": 61.9,
-        "Coding": 71.1,
         "Multi-Turn": 64.1,
+        "Coding": 71.1,
+        "Creative Writing": 61.9,
         "Longer Query": 58.1,
-        "Instruction Following": 63.6
+        "Instruction Following": 63.6,
+        "Math": 59.9
       }
     },
     {
@@ -5795,12 +5795,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.3,
-        "Math": 60.7,
-        "Creative Writing": 61.6,
-        "Coding": 66.5,
         "Multi-Turn": 65.2,
+        "Coding": 66.5,
+        "Creative Writing": 61.6,
         "Longer Query": 50.9,
-        "Instruction Following": 60.8
+        "Instruction Following": 60.8,
+        "Math": 60.7
       }
     },
     {
@@ -5816,12 +5816,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.2,
-        "Math": 61.7,
-        "Creative Writing": 60.5,
-        "Coding": 66.6,
         "Multi-Turn": 64.6,
+        "Coding": 66.6,
+        "Creative Writing": 60.5,
         "Longer Query": 58.4,
-        "Instruction Following": 61.2
+        "Instruction Following": 61.2,
+        "Math": 61.7
       }
     },
     {
@@ -5837,12 +5837,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.0,
-        "Math": 61.1,
-        "Creative Writing": 64.5,
-        "Coding": 66.3,
         "Multi-Turn": 63.8,
+        "Coding": 66.3,
+        "Creative Writing": 64.5,
         "Longer Query": 56.7,
-        "Instruction Following": 62.3
+        "Instruction Following": 62.3,
+        "Math": 61.1
       }
     },
     {
@@ -5858,12 +5858,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 63.6,
-        "Math": 61.4,
-        "Creative Writing": 64.0,
-        "Coding": 66.5,
         "Multi-Turn": 63.7,
+        "Coding": 66.5,
+        "Creative Writing": 64.0,
         "Longer Query": 50.6,
-        "Instruction Following": 61.8
+        "Instruction Following": 61.8,
+        "Math": 61.4
       }
     },
     {
@@ -5879,12 +5879,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.9,
-        "Math": 61.3,
-        "Creative Writing": 59.7,
-        "Coding": 70.2,
         "Multi-Turn": 62.9,
+        "Coding": 70.2,
+        "Creative Writing": 59.7,
         "Longer Query": 53.8,
-        "Instruction Following": 61.7
+        "Instruction Following": 61.7,
+        "Math": 61.3
       }
     },
     {
@@ -5900,12 +5900,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.1,
-        "Math": 66.0,
-        "Creative Writing": 58.3,
-        "Coding": 69.0,
         "Multi-Turn": 61.8,
+        "Coding": 69.0,
+        "Creative Writing": 58.3,
         "Longer Query": 53.4,
-        "Instruction Following": 61.4
+        "Instruction Following": 61.4,
+        "Math": 66.0
       }
     },
     {
@@ -5921,12 +5921,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 66.0,
-        "Math": 62.9,
-        "Creative Writing": 57.6,
-        "Coding": 69.2,
         "Multi-Turn": 64.3,
+        "Coding": 69.2,
+        "Creative Writing": 57.6,
         "Longer Query": 55.2,
-        "Instruction Following": 62.4
+        "Instruction Following": 62.4,
+        "Math": 62.9
       }
     },
     {
@@ -5942,12 +5942,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.2,
-        "Math": 60.0,
-        "Creative Writing": 60.5,
-        "Coding": 67.4,
         "Multi-Turn": 62.5,
+        "Coding": 67.4,
+        "Creative Writing": 60.5,
         "Longer Query": 51.2,
-        "Instruction Following": 61.6
+        "Instruction Following": 61.6,
+        "Math": 60.0
       }
     },
     {
@@ -5963,12 +5963,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.3,
-        "Math": 59.9,
-        "Creative Writing": 60.4,
-        "Coding": 67.3,
         "Multi-Turn": 62.8,
+        "Coding": 67.3,
+        "Creative Writing": 60.4,
         "Longer Query": 51.8,
-        "Instruction Following": 61.7
+        "Instruction Following": 61.7,
+        "Math": 59.9
       }
     },
     {
@@ -5984,12 +5984,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.6,
-        "Math": 55.7,
-        "Creative Writing": 59.9,
-        "Coding": 66.3,
         "Multi-Turn": 62.5,
+        "Coding": 66.3,
+        "Creative Writing": 59.9,
         "Longer Query": 46.9,
-        "Instruction Following": 58.8
+        "Instruction Following": 58.8,
+        "Math": 55.7
       }
     },
     {
@@ -6005,12 +6005,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.4,
-        "Math": 61.0,
-        "Creative Writing": 60.7,
-        "Coding": 64.9,
         "Multi-Turn": 62.4,
+        "Coding": 64.9,
+        "Creative Writing": 60.7,
         "Longer Query": 47.6,
-        "Instruction Following": 60.6
+        "Instruction Following": 60.6,
+        "Math": 61.0
       }
     },
     {
@@ -6026,12 +6026,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 64.3,
-        "Math": 60.9,
-        "Creative Writing": 61.2,
-        "Coding": 71.0,
         "Multi-Turn": 62.1,
+        "Coding": 71.0,
+        "Creative Writing": 61.2,
         "Longer Query": 55.0,
-        "Instruction Following": 62.0
+        "Instruction Following": 62.0,
+        "Math": 60.9
       }
     },
     {
@@ -6047,12 +6047,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.1,
-        "Math": 60.8,
-        "Creative Writing": 59.1,
-        "Coding": 64.3,
         "Multi-Turn": 61.7,
+        "Coding": 64.3,
+        "Creative Writing": 59.1,
         "Longer Query": 48.9,
-        "Instruction Following": 59.9
+        "Instruction Following": 59.9,
+        "Math": 60.8
       }
     },
     {
@@ -6068,12 +6068,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.9,
-        "Math": 61.5,
-        "Creative Writing": 59.5,
-        "Coding": 66.0,
         "Multi-Turn": 64.7,
+        "Coding": 66.0,
+        "Creative Writing": 59.5,
         "Longer Query": 51.4,
-        "Instruction Following": 61.6
+        "Instruction Following": 61.6,
+        "Math": 61.5
       }
     },
     {
@@ -6089,12 +6089,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.4,
-        "Math": 58.6,
-        "Creative Writing": 59.1,
-        "Coding": 65.5,
         "Multi-Turn": 62.4,
+        "Coding": 65.5,
+        "Creative Writing": 59.1,
         "Longer Query": 48.4,
-        "Instruction Following": 59.4
+        "Instruction Following": 59.4,
+        "Math": 58.6
       }
     },
     {
@@ -6110,12 +6110,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.9,
-        "Math": 58.5,
-        "Creative Writing": 56.4,
-        "Coding": 66.7,
         "Multi-Turn": 61.1,
+        "Coding": 66.7,
+        "Creative Writing": 56.4,
         "Longer Query": 50.7,
-        "Instruction Following": 59.9
+        "Instruction Following": 59.9,
+        "Math": 58.5
       }
     },
     {
@@ -6131,12 +6131,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.8,
-        "Math": 57.2,
-        "Creative Writing": 59.0,
-        "Coding": 62.7,
         "Multi-Turn": 61.8,
+        "Coding": 62.7,
+        "Creative Writing": 59.0,
         "Longer Query": 45.6,
-        "Instruction Following": 59.6
+        "Instruction Following": 59.6,
+        "Math": 57.2
       }
     },
     {
@@ -6152,12 +6152,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 63.6,
-        "Math": 57.4,
-        "Creative Writing": 59.1,
-        "Coding": 68.5,
         "Multi-Turn": 63.5,
+        "Coding": 68.5,
+        "Creative Writing": 59.1,
         "Longer Query": 51.7,
-        "Instruction Following": 60.6
+        "Instruction Following": 60.6,
+        "Math": 57.4
       }
     },
     {
@@ -6173,12 +6173,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 65.5,
-        "Math": 58.4,
-        "Creative Writing": 60.9,
-        "Coding": 72.3,
         "Multi-Turn": 64.6,
+        "Coding": 72.3,
+        "Creative Writing": 60.9,
         "Longer Query": 57.4,
-        "Instruction Following": 62.3
+        "Instruction Following": 62.3,
+        "Math": 58.4
       }
     },
     {
@@ -6194,12 +6194,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 58.7,
-        "Math": 54.3,
-        "Creative Writing": 59.7,
-        "Coding": 62.1,
         "Multi-Turn": 58.8,
+        "Coding": 62.1,
+        "Creative Writing": 59.7,
         "Longer Query": 45.0,
-        "Instruction Following": 56.8
+        "Instruction Following": 56.8,
+        "Math": 54.3
       }
     },
     {
@@ -6215,12 +6215,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 62.4,
-        "Math": 59.1,
-        "Creative Writing": 56.2,
-        "Coding": 64.3,
         "Multi-Turn": 60.8,
+        "Coding": 64.3,
+        "Creative Writing": 56.2,
         "Longer Query": 48.7,
-        "Instruction Following": 58.2
+        "Instruction Following": 58.2,
+        "Math": 59.1
       }
     },
     {
@@ -6236,12 +6236,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.8,
-        "Math": 55.3,
-        "Creative Writing": 57.8,
-        "Coding": 62.8,
         "Multi-Turn": 58.9,
+        "Coding": 62.8,
+        "Creative Writing": 57.8,
         "Longer Query": 50.2,
-        "Instruction Following": 56.8
+        "Instruction Following": 56.8,
+        "Math": 55.3
       }
     },
     {
@@ -6257,12 +6257,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.5,
-        "Math": 54.2,
-        "Creative Writing": 56.3,
-        "Coding": 61.8,
         "Multi-Turn": 58.0,
+        "Coding": 61.8,
+        "Creative Writing": 56.3,
         "Longer Query": 42.6,
-        "Instruction Following": 56.9
+        "Instruction Following": 56.9,
+        "Math": 54.2
       }
     },
     {
@@ -6278,12 +6278,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 61.4,
-        "Math": 56.9,
-        "Creative Writing": 54.1,
-        "Coding": 63.9,
         "Multi-Turn": 57.6,
+        "Coding": 63.9,
+        "Creative Writing": 54.1,
         "Longer Query": 49.2,
-        "Instruction Following": 57.1
+        "Instruction Following": 57.1,
+        "Math": 56.9
       }
     },
     {
@@ -6299,12 +6299,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 57.2,
-        "Math": 52.9,
-        "Creative Writing": 60.2,
-        "Coding": 60.0,
         "Multi-Turn": 58.5,
+        "Coding": 60.0,
+        "Creative Writing": 60.2,
         "Longer Query": 46.7,
-        "Instruction Following": 56.0
+        "Instruction Following": 56.0,
+        "Math": 52.9
       }
     },
     {
@@ -6320,12 +6320,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 63.6,
-        "Math": 58.4,
-        "Creative Writing": 51.2,
-        "Coding": 67.3,
         "Multi-Turn": 58.3,
+        "Coding": 67.3,
+        "Creative Writing": 51.2,
         "Longer Query": 50.0,
-        "Instruction Following": 58.3
+        "Instruction Following": 58.3,
+        "Math": 58.4
       }
     },
     {
@@ -6341,12 +6341,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 55.6,
-        "Math": 49.5,
-        "Creative Writing": 59.4,
-        "Coding": 57.3,
         "Multi-Turn": 57.1,
+        "Coding": 57.3,
+        "Creative Writing": 59.4,
         "Longer Query": 46.6,
-        "Instruction Following": 54.8
+        "Instruction Following": 54.8,
+        "Math": 49.5
       }
     },
     {
@@ -6362,12 +6362,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.8,
-        "Math": 55.0,
-        "Creative Writing": 54.3,
-        "Coding": 63.1,
         "Multi-Turn": 55.4,
+        "Coding": 63.1,
+        "Creative Writing": 54.3,
         "Longer Query": 47.2,
-        "Instruction Following": 55.9
+        "Instruction Following": 55.9,
+        "Math": 55.0
       }
     },
     {
@@ -6383,12 +6383,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 57.8,
-        "Math": 55.5,
-        "Creative Writing": 56.6,
-        "Coding": 61.3,
         "Multi-Turn": 58.8,
+        "Coding": 61.3,
+        "Creative Writing": 56.6,
         "Longer Query": 42.4,
-        "Instruction Following": 55.4
+        "Instruction Following": 55.4,
+        "Math": 55.5
       }
     },
     {
@@ -6404,12 +6404,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.9,
-        "Math": 47.4,
-        "Creative Writing": 60.0,
-        "Coding": 57.7,
         "Multi-Turn": 58.0,
+        "Coding": 57.7,
+        "Creative Writing": 60.0,
         "Longer Query": 45.9,
-        "Instruction Following": 54.1
+        "Instruction Following": 54.1,
+        "Math": 47.4
       }
     },
     {
@@ -6425,12 +6425,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 58.8,
-        "Math": 53.8,
-        "Creative Writing": 54.5,
-        "Coding": 61.9,
         "Multi-Turn": 57.8,
+        "Coding": 61.9,
+        "Creative Writing": 54.5,
         "Longer Query": 42.7,
-        "Instruction Following": 55.6
+        "Instruction Following": 55.6,
+        "Math": 53.8
       }
     },
     {
@@ -6446,12 +6446,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 58.5,
-        "Math": 52.2,
-        "Creative Writing": 57.1,
-        "Coding": 60.7,
         "Multi-Turn": 53.8,
+        "Coding": 60.7,
+        "Creative Writing": 57.1,
         "Longer Query": 44.7,
-        "Instruction Following": 55.1
+        "Instruction Following": 55.1,
+        "Math": 52.2
       }
     },
     {
@@ -6467,12 +6467,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 57.6,
-        "Math": 53.5,
-        "Creative Writing": 55.1,
-        "Coding": 59.8,
         "Multi-Turn": 57.2,
+        "Coding": 59.8,
+        "Creative Writing": 55.1,
         "Longer Query": 45.7,
-        "Instruction Following": 55.7
+        "Instruction Following": 55.7,
+        "Math": 53.5
       }
     },
     {
@@ -6488,12 +6488,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.5,
-        "Math": 51.2,
-        "Creative Writing": 54.7,
-        "Coding": 58.3,
         "Multi-Turn": 54.4,
+        "Coding": 58.3,
+        "Creative Writing": 54.7,
         "Longer Query": 46.2,
-        "Instruction Following": 54.7
+        "Instruction Following": 54.7,
+        "Math": 51.2
       }
     },
     {
@@ -6509,12 +6509,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.7,
-        "Math": 53.8,
-        "Creative Writing": 56.1,
-        "Coding": 59.4,
         "Multi-Turn": 58.4,
+        "Coding": 59.4,
+        "Creative Writing": 56.1,
         "Longer Query": 37.2,
-        "Instruction Following": 54.5
+        "Instruction Following": 54.5,
+        "Math": 53.8
       }
     },
     {
@@ -6530,12 +6530,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 57.0,
-        "Math": 53.1,
-        "Creative Writing": 52.9,
-        "Coding": 61.3,
         "Multi-Turn": 58.8,
+        "Coding": 61.3,
+        "Creative Writing": 52.9,
         "Longer Query": 43.4,
-        "Instruction Following": 55.2
+        "Instruction Following": 55.2,
+        "Math": 53.1
       }
     },
     {
@@ -6551,12 +6551,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 55.1,
-        "Math": 50.6,
-        "Creative Writing": 55.1,
-        "Coding": 57.6,
         "Multi-Turn": 54.2,
+        "Coding": 57.6,
+        "Creative Writing": 55.1,
         "Longer Query": 40.2,
-        "Instruction Following": 53.3
+        "Instruction Following": 53.3,
+        "Math": 50.6
       }
     },
     {
@@ -6572,12 +6572,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 58.3,
-        "Math": 52.3,
-        "Creative Writing": 54.6,
-        "Coding": 59.9,
         "Multi-Turn": 58.2,
+        "Coding": 59.9,
+        "Creative Writing": 54.6,
         "Longer Query": 40.6,
-        "Instruction Following": 53.4
+        "Instruction Following": 53.4,
+        "Math": 52.3
       }
     },
     {
@@ -6593,12 +6593,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.8,
-        "Math": 57.7,
-        "Creative Writing": 52.3,
-        "Coding": 62.3,
         "Multi-Turn": 56.3,
+        "Coding": 62.3,
+        "Creative Writing": 52.3,
         "Longer Query": 44.4,
-        "Instruction Following": 55.4
+        "Instruction Following": 55.4,
+        "Math": 57.7
       }
     },
     {
@@ -6614,12 +6614,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.3,
-        "Math": 52.1,
-        "Creative Writing": 51.0,
-        "Coding": 60.7,
         "Multi-Turn": 52.9,
+        "Coding": 60.7,
+        "Creative Writing": 51.0,
         "Longer Query": 42.5,
-        "Instruction Following": 51.9
+        "Instruction Following": 51.9,
+        "Math": 52.1
       }
     },
     {
@@ -6635,12 +6635,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.9,
-        "Math": 48.9,
-        "Creative Writing": 55.5,
-        "Coding": 55.7,
         "Multi-Turn": 54.8,
+        "Coding": 55.7,
+        "Creative Writing": 55.5,
         "Longer Query": 41.0,
-        "Instruction Following": 52.4
+        "Instruction Following": 52.4,
+        "Math": 48.9
       }
     },
     {
@@ -6656,12 +6656,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 57.4,
-        "Math": 55.5,
-        "Creative Writing": 53.4,
-        "Coding": 59.7,
         "Multi-Turn": 56.3,
+        "Coding": 59.7,
+        "Creative Writing": 53.4,
         "Longer Query": 39.9,
-        "Instruction Following": 55.4
+        "Instruction Following": 55.4,
+        "Math": 55.5
       }
     },
     {
@@ -6677,12 +6677,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.3,
-        "Math": 46.2,
-        "Creative Writing": 54.9,
-        "Coding": 55.5,
         "Multi-Turn": 54.6,
+        "Coding": 55.5,
+        "Creative Writing": 54.9,
         "Longer Query": 41.8,
-        "Instruction Following": 52.6
+        "Instruction Following": 52.6,
+        "Math": 46.2
       }
     },
     {
@@ -6698,12 +6698,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.2,
-        "Math": 56.2,
-        "Creative Writing": 52.2,
-        "Coding": 58.2,
         "Multi-Turn": 55.0,
+        "Coding": 58.2,
+        "Creative Writing": 52.2,
         "Longer Query": 40.3,
-        "Instruction Following": 52.8
+        "Instruction Following": 52.8,
+        "Math": 56.2
       }
     },
     {
@@ -6719,12 +6719,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 59.6,
-        "Math": 56.2,
-        "Creative Writing": 50.1,
-        "Coding": 62.2,
         "Multi-Turn": 52.5,
+        "Coding": 62.2,
+        "Creative Writing": 50.1,
         "Longer Query": 45.7,
-        "Instruction Following": 55.5
+        "Instruction Following": 55.5,
+        "Math": 56.2
       }
     },
     {
@@ -6740,12 +6740,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 54.2,
-        "Math": 49.6,
-        "Creative Writing": 49.0,
-        "Coding": 58.6,
         "Multi-Turn": 54.4,
+        "Coding": 58.6,
+        "Creative Writing": 49.0,
         "Longer Query": 39.9,
-        "Instruction Following": 51.7
+        "Instruction Following": 51.7,
+        "Math": 49.6
       }
     },
     {
@@ -6761,12 +6761,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 54.2,
-        "Math": 50.5,
-        "Creative Writing": 52.3,
-        "Coding": 56.8,
         "Multi-Turn": 50.0,
+        "Coding": 56.8,
+        "Creative Writing": 52.3,
         "Longer Query": 38.3,
-        "Instruction Following": 51.9
+        "Instruction Following": 51.9,
+        "Math": 50.5
       }
     },
     {
@@ -6782,12 +6782,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 58.2,
-        "Math": 57.1,
-        "Creative Writing": 44.0,
-        "Coding": 64.5,
         "Multi-Turn": 52.8,
+        "Coding": 64.5,
+        "Creative Writing": 44.0,
         "Longer Query": 44.7,
-        "Instruction Following": 52.7
+        "Instruction Following": 52.7,
+        "Math": 57.1
       }
     },
     {
@@ -6803,12 +6803,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 56.3,
-        "Math": 49.6,
-        "Creative Writing": 51.4,
-        "Coding": 58.9,
         "Multi-Turn": 51.5,
+        "Coding": 58.9,
+        "Creative Writing": 51.4,
         "Longer Query": 43.5,
-        "Instruction Following": 50.1
+        "Instruction Following": 50.1,
+        "Math": 49.6
       }
     },
     {
@@ -6824,12 +6824,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.0,
-        "Math": 44.9,
-        "Creative Writing": 50.7,
-        "Coding": 55.3,
         "Multi-Turn": 51.1,
+        "Coding": 55.3,
+        "Creative Writing": 50.7,
         "Longer Query": 41.2,
-        "Instruction Following": 50.9
+        "Instruction Following": 50.9,
+        "Math": 44.9
       }
     },
     {
@@ -6845,12 +6845,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.3,
-        "Math": 45.6,
-        "Creative Writing": 50.0,
-        "Coding": 56.3,
         "Multi-Turn": 50.4,
+        "Coding": 56.3,
+        "Creative Writing": 50.0,
         "Longer Query": 34.3,
-        "Instruction Following": 48.4
+        "Instruction Following": 48.4,
+        "Math": 45.6
       }
     },
     {
@@ -6866,12 +6866,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 54.3,
-        "Math": 48.3,
-        "Creative Writing": 48.6,
-        "Coding": 58.1,
         "Multi-Turn": 52.2,
+        "Coding": 58.1,
+        "Creative Writing": 48.6,
         "Longer Query": 38.5,
-        "Instruction Following": 49.8
+        "Instruction Following": 49.8,
+        "Math": 48.3
       }
     },
     {
@@ -6887,12 +6887,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 54.3,
-        "Math": 53.7,
-        "Creative Writing": 53.6,
-        "Coding": 57.3,
         "Multi-Turn": 53.7,
+        "Coding": 57.3,
+        "Creative Writing": 53.6,
         "Longer Query": 39.5,
-        "Instruction Following": 53.8
+        "Instruction Following": 53.8,
+        "Math": 53.7
       }
     },
     {
@@ -6908,12 +6908,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 52.0,
-        "Math": 46.7,
-        "Creative Writing": 50.5,
-        "Coding": 54.2,
         "Multi-Turn": 50.7,
+        "Coding": 54.2,
+        "Creative Writing": 50.5,
         "Longer Query": 40.1,
-        "Instruction Following": 49.3
+        "Instruction Following": 49.3,
+        "Math": 46.7
       }
     },
     {
@@ -6929,12 +6929,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.4,
-        "Math": 51.2,
-        "Creative Writing": 49.5,
-        "Coding": 56.8,
         "Multi-Turn": 52.2,
+        "Coding": 56.8,
+        "Creative Writing": 49.5,
         "Longer Query": 37.1,
-        "Instruction Following": 51.2
+        "Instruction Following": 51.2,
+        "Math": 51.2
       }
     },
     {
@@ -6950,12 +6950,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 53.5,
-        "Math": 49.2,
-        "Creative Writing": 47.7,
-        "Coding": 56.9,
         "Multi-Turn": 50.7,
+        "Coding": 56.9,
+        "Creative Writing": 47.7,
         "Longer Query": 34.4,
-        "Instruction Following": 49.7
+        "Instruction Following": 49.7,
+        "Math": 49.2
       }
     },
     {
@@ -6971,12 +6971,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 52.5,
-        "Math": 48.7,
-        "Creative Writing": 46.0,
-        "Coding": 55.2,
         "Multi-Turn": 49.9,
+        "Coding": 55.2,
+        "Creative Writing": 46.0,
         "Longer Query": 32.1,
-        "Instruction Following": 47.2
+        "Instruction Following": 47.2,
+        "Math": 48.7
       }
     },
     {
@@ -6992,12 +6992,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 49.7,
-        "Math": 46.7,
-        "Creative Writing": 45.4,
-        "Coding": 54.7,
         "Multi-Turn": 49.7,
+        "Coding": 54.7,
+        "Creative Writing": 45.4,
         "Longer Query": 31.4,
-        "Instruction Following": 46.0
+        "Instruction Following": 46.0,
+        "Math": 46.7
       }
     },
     {
@@ -7013,12 +7013,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 51.0,
-        "Math": 46.1,
-        "Creative Writing": 46.3,
-        "Coding": 54.8,
         "Multi-Turn": 50.7,
+        "Coding": 54.8,
+        "Creative Writing": 46.3,
         "Longer Query": 34.3,
-        "Instruction Following": 47.5
+        "Instruction Following": 47.5,
+        "Math": 46.1
       }
     },
     {
@@ -7034,12 +7034,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 49.3,
-        "Math": 44.3,
-        "Creative Writing": 48.0,
-        "Coding": 53.2,
         "Multi-Turn": 49.8,
+        "Coding": 53.2,
+        "Creative Writing": 48.0,
         "Longer Query": 29.4,
-        "Instruction Following": 45.7
+        "Instruction Following": 45.7,
+        "Math": 44.3
       }
     },
     {
@@ -7055,12 +7055,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 51.2,
-        "Math": 48.4,
-        "Creative Writing": 49.1,
-        "Coding": 54.4,
         "Multi-Turn": 49.2,
+        "Coding": 54.4,
+        "Creative Writing": 49.1,
         "Longer Query": 33.8,
-        "Instruction Following": 48.9
+        "Instruction Following": 48.9,
+        "Math": 48.4
       }
     },
     {
@@ -7076,12 +7076,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 49.7,
-        "Math": 45.0,
-        "Creative Writing": 44.5,
-        "Coding": 53.5,
         "Multi-Turn": 48.5,
+        "Coding": 53.5,
+        "Creative Writing": 44.5,
         "Longer Query": 31.6,
-        "Instruction Following": 44.9
+        "Instruction Following": 44.9,
+        "Math": 45.0
       }
     },
     {
@@ -7097,12 +7097,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 47.0,
-        "Math": 39.9,
-        "Creative Writing": 48.6,
-        "Coding": 50.5,
         "Multi-Turn": 49.2,
+        "Coding": 50.5,
+        "Creative Writing": 48.6,
         "Longer Query": 34.4,
-        "Instruction Following": 45.3
+        "Instruction Following": 45.3,
+        "Math": 39.9
       }
     },
     {
@@ -7118,12 +7118,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 51.3,
-        "Math": 49.0,
-        "Creative Writing": 46.9,
-        "Coding": 54.8,
         "Multi-Turn": 47.1,
+        "Coding": 54.8,
+        "Creative Writing": 46.9,
         "Longer Query": 32.1,
-        "Instruction Following": 48.3
+        "Instruction Following": 48.3,
+        "Math": 49.0
       }
     },
     {
@@ -7139,12 +7139,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 52.8,
-        "Math": 53.2,
-        "Creative Writing": 45.8,
-        "Coding": 53.6,
         "Multi-Turn": 48.4,
+        "Coding": 53.6,
+        "Creative Writing": 45.8,
         "Longer Query": 36.0,
-        "Instruction Following": 49.4
+        "Instruction Following": 49.4,
+        "Math": 53.2
       }
     },
     {
@@ -7160,12 +7160,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 52.3,
-        "Math": 48.4,
-        "Creative Writing": 44.3,
-        "Coding": 54.1,
         "Multi-Turn": 47.8,
+        "Coding": 54.1,
+        "Creative Writing": 44.3,
         "Longer Query": 33.0,
-        "Instruction Following": 46.7
+        "Instruction Following": 46.7,
+        "Math": 48.4
       }
     },
     {
@@ -7181,12 +7181,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 46.7,
-        "Math": 42.0,
-        "Creative Writing": 47.6,
-        "Coding": 48.8,
         "Multi-Turn": 45.7,
+        "Coding": 48.8,
+        "Creative Writing": 47.6,
         "Longer Query": 29.8,
-        "Instruction Following": 44.4
+        "Instruction Following": 44.4,
+        "Math": 42.0
       }
     },
     {
@@ -7202,12 +7202,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 50.7,
-        "Math": 44.4,
-        "Creative Writing": 45.2,
-        "Coding": 57.2,
         "Multi-Turn": 44.5,
+        "Coding": 57.2,
+        "Creative Writing": 45.2,
         "Longer Query": 35.2,
-        "Instruction Following": 46.1
+        "Instruction Following": 46.1,
+        "Math": 44.4
       }
     },
     {
@@ -7223,12 +7223,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 46.3,
-        "Math": 41.6,
-        "Creative Writing": 45.4,
-        "Coding": 47.8,
         "Multi-Turn": 46.4,
+        "Coding": 47.8,
+        "Creative Writing": 45.4,
         "Longer Query": 30.1,
-        "Instruction Following": 43.9
+        "Instruction Following": 43.9,
+        "Math": 41.6
       }
     },
     {
@@ -7244,12 +7244,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 47.1,
-        "Math": 43.9,
-        "Creative Writing": 43.1,
-        "Coding": 50.7,
         "Multi-Turn": 43.4,
+        "Coding": 50.7,
+        "Creative Writing": 43.1,
         "Longer Query": 25.6,
-        "Instruction Following": 44.4
+        "Instruction Following": 44.4,
+        "Math": 43.9
       }
     },
     {
@@ -7265,12 +7265,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 48.4,
-        "Math": 47.5,
-        "Creative Writing": 42.2,
-        "Coding": 50.8,
         "Multi-Turn": 42.0,
+        "Coding": 50.8,
+        "Creative Writing": 42.2,
         "Longer Query": 28.2,
-        "Instruction Following": 43.8
+        "Instruction Following": 43.8,
+        "Math": 47.5
       }
     },
     {
@@ -7286,12 +7286,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 48.9,
-        "Math": 44.9,
-        "Creative Writing": 39.0,
-        "Coding": 53.6,
         "Multi-Turn": 48.3,
+        "Coding": 53.6,
+        "Creative Writing": 39.0,
         "Longer Query": 32.5,
-        "Instruction Following": 44.1
+        "Instruction Following": 44.1,
+        "Math": 44.9
       }
     },
     {
@@ -7307,12 +7307,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 47.5,
-        "Math": 40.6,
-        "Creative Writing": 40.7,
-        "Coding": 52.2,
         "Multi-Turn": 44.8,
+        "Coding": 52.2,
+        "Creative Writing": 40.7,
         "Longer Query": 25.5,
-        "Instruction Following": 41.5
+        "Instruction Following": 41.5,
+        "Math": 40.6
       }
     },
     {
@@ -7328,12 +7328,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 47.0,
-        "Math": 43.8,
-        "Creative Writing": 42.5,
-        "Coding": 50.4,
         "Multi-Turn": 45.3,
+        "Coding": 50.4,
+        "Creative Writing": 42.5,
         "Longer Query": 25.3,
-        "Instruction Following": 43.3
+        "Instruction Following": 43.3,
+        "Math": 43.8
       }
     },
     {
@@ -7349,11 +7349,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 44.5,
-        "Math": 41.2,
-        "Creative Writing": 41.8,
-        "Coding": 48.3,
         "Multi-Turn": 48.3,
-        "Instruction Following": 43.4
+        "Coding": 48.3,
+        "Creative Writing": 41.8,
+        "Instruction Following": 43.4,
+        "Math": 41.2
       }
     },
     {
@@ -7369,12 +7369,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 45.6,
-        "Math": 39.0,
-        "Creative Writing": 42.4,
-        "Coding": 48.7,
         "Multi-Turn": 45.0,
+        "Coding": 48.7,
+        "Creative Writing": 42.4,
         "Longer Query": 23.8,
-        "Instruction Following": 40.9
+        "Instruction Following": 40.9,
+        "Math": 39.0
       }
     },
     {
@@ -7390,12 +7390,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 46.8,
-        "Math": 40.7,
-        "Creative Writing": 40.0,
-        "Coding": 51.7,
         "Multi-Turn": 44.7,
+        "Coding": 51.7,
+        "Creative Writing": 40.0,
         "Longer Query": 26.9,
-        "Instruction Following": 42.3
+        "Instruction Following": 42.3,
+        "Math": 40.7
       }
     },
     {
@@ -7411,12 +7411,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 49.8,
-        "Math": 45.5,
-        "Creative Writing": 43.4,
-        "Coding": 53.0,
         "Multi-Turn": 43.4,
+        "Coding": 53.0,
+        "Creative Writing": 43.4,
         "Longer Query": 34.0,
-        "Instruction Following": 44.2
+        "Instruction Following": 44.2,
+        "Math": 45.5
       }
     },
     {
@@ -7432,12 +7432,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 46.2,
-        "Math": 43.0,
-        "Creative Writing": 40.3,
-        "Coding": 51.5,
         "Multi-Turn": 45.5,
+        "Coding": 51.5,
+        "Creative Writing": 40.3,
         "Longer Query": 28.3,
-        "Instruction Following": 44.5
+        "Instruction Following": 44.5,
+        "Math": 43.0
       }
     },
     {
@@ -7453,12 +7453,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 45.8,
-        "Math": 38.1,
-        "Creative Writing": 41.9,
-        "Coding": 49.2,
         "Multi-Turn": 41.7,
+        "Coding": 49.2,
+        "Creative Writing": 41.9,
         "Longer Query": 25.8,
-        "Instruction Following": 43.4
+        "Instruction Following": 43.4,
+        "Math": 38.1
       }
     },
     {
@@ -7474,12 +7474,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 42.7,
-        "Math": 39.4,
-        "Creative Writing": 47.9,
-        "Coding": 45.2,
         "Multi-Turn": 44.5,
+        "Coding": 45.2,
+        "Creative Writing": 47.9,
         "Longer Query": 24.3,
-        "Instruction Following": 41.2
+        "Instruction Following": 41.2,
+        "Math": 39.4
       }
     },
     {
@@ -7495,12 +7495,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 46.8,
-        "Math": 43.5,
-        "Creative Writing": 41.9,
-        "Coding": 51.0,
         "Multi-Turn": 44.8,
+        "Coding": 51.0,
+        "Creative Writing": 41.9,
         "Longer Query": 26.7,
-        "Instruction Following": 43.6
+        "Instruction Following": 43.6,
+        "Math": 43.5
       }
     },
     {
@@ -7516,12 +7516,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.9,
-        "Math": 35.9,
-        "Creative Writing": 37.9,
-        "Coding": 45.0,
         "Multi-Turn": 42.1,
+        "Coding": 45.0,
+        "Creative Writing": 37.9,
         "Longer Query": 18.4,
-        "Instruction Following": 38.2
+        "Instruction Following": 38.2,
+        "Math": 35.9
       }
     },
     {
@@ -7537,12 +7537,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 39.6,
-        "Math": 31.5,
-        "Creative Writing": 41.5,
-        "Coding": 45.1,
         "Multi-Turn": 41.2,
+        "Coding": 45.1,
+        "Creative Writing": 41.5,
         "Longer Query": 15.7,
-        "Instruction Following": 36.3
+        "Instruction Following": 36.3,
+        "Math": 31.5
       }
     },
     {
@@ -7558,12 +7558,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 45.3,
-        "Math": 44.3,
-        "Creative Writing": 39.0,
-        "Coding": 47.5,
         "Multi-Turn": 39.7,
+        "Coding": 47.5,
+        "Creative Writing": 39.0,
         "Longer Query": 22.7,
-        "Instruction Following": 40.3
+        "Instruction Following": 40.3,
+        "Math": 44.3
       }
     },
     {
@@ -7579,12 +7579,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 44.6,
-        "Math": 40.8,
-        "Creative Writing": 40.5,
-        "Coding": 47.1,
         "Multi-Turn": 44.1,
+        "Coding": 47.1,
+        "Creative Writing": 40.5,
         "Longer Query": 24.9,
-        "Instruction Following": 40.6
+        "Instruction Following": 40.6,
+        "Math": 40.8
       }
     },
     {
@@ -7600,12 +7600,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 42.2,
-        "Math": 34.5,
-        "Creative Writing": 41.2,
-        "Coding": 47.1,
         "Multi-Turn": 41.7,
+        "Coding": 47.1,
+        "Creative Writing": 41.2,
         "Longer Query": 21.6,
-        "Instruction Following": 38.1
+        "Instruction Following": 38.1,
+        "Math": 34.5
       }
     },
     {
@@ -7621,12 +7621,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 43.4,
-        "Math": 38.0,
-        "Creative Writing": 40.3,
-        "Coding": 48.8,
         "Multi-Turn": 42.4,
+        "Coding": 48.8,
+        "Creative Writing": 40.3,
         "Longer Query": 22.4,
-        "Instruction Following": 39.0
+        "Instruction Following": 39.0,
+        "Math": 38.0
       }
     },
     {
@@ -7642,12 +7642,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.2,
-        "Math": 32.9,
-        "Creative Writing": 44.6,
-        "Coding": 44.9,
         "Multi-Turn": 41.1,
+        "Coding": 44.9,
+        "Creative Writing": 44.6,
         "Longer Query": 12.9,
-        "Instruction Following": 37.5
+        "Instruction Following": 37.5,
+        "Math": 32.9
       }
     },
     {
@@ -7663,12 +7663,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.5,
-        "Math": 38.2,
-        "Creative Writing": 36.9,
-        "Coding": 46.9,
         "Multi-Turn": 41.3,
+        "Coding": 46.9,
+        "Creative Writing": 36.9,
         "Longer Query": 23.5,
-        "Instruction Following": 39.3
+        "Instruction Following": 39.3,
+        "Math": 38.2
       }
     },
     {
@@ -7684,12 +7684,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.8,
-        "Math": 38.3,
-        "Creative Writing": 38.7,
-        "Coding": 46.2,
         "Multi-Turn": 40.1,
+        "Coding": 46.2,
+        "Creative Writing": 38.7,
         "Longer Query": 7.9,
-        "Instruction Following": 37.6
+        "Instruction Following": 37.6,
+        "Math": 38.3
       }
     },
     {
@@ -7705,12 +7705,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 38.7,
-        "Math": 33.1,
-        "Creative Writing": 40.0,
-        "Coding": 38.8,
         "Multi-Turn": 38.4,
+        "Coding": 38.8,
+        "Creative Writing": 40.0,
         "Longer Query": 7.7,
-        "Instruction Following": 36.9
+        "Instruction Following": 36.9,
+        "Math": 33.1
       }
     },
     {
@@ -7726,12 +7726,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.0,
-        "Math": 33.0,
-        "Creative Writing": 44.7,
-        "Coding": 44.4,
         "Multi-Turn": 41.7,
+        "Coding": 44.4,
+        "Creative Writing": 44.7,
         "Longer Query": 23.6,
-        "Instruction Following": 38.1
+        "Instruction Following": 38.1,
+        "Math": 33.0
       }
     },
     {
@@ -7747,12 +7747,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 44.2,
-        "Math": 43.2,
-        "Creative Writing": 37.3,
-        "Coding": 48.8,
         "Multi-Turn": 39.0,
+        "Coding": 48.8,
+        "Creative Writing": 37.3,
         "Longer Query": 28.5,
-        "Instruction Following": 40.5
+        "Instruction Following": 40.5,
+        "Math": 43.2
       }
     },
     {
@@ -7768,12 +7768,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 45.0,
-        "Math": 42.9,
-        "Creative Writing": 32.5,
-        "Coding": 49.2,
         "Multi-Turn": 40.8,
+        "Coding": 49.2,
+        "Creative Writing": 32.5,
         "Longer Query": 19.7,
-        "Instruction Following": 41.1
+        "Instruction Following": 41.1,
+        "Math": 42.9
       }
     },
     {
@@ -7789,12 +7789,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.6,
-        "Math": 38.1,
-        "Creative Writing": 35.8,
-        "Coding": 45.5,
         "Multi-Turn": 36.2,
+        "Coding": 45.5,
+        "Creative Writing": 35.8,
         "Longer Query": 17.4,
-        "Instruction Following": 36.4
+        "Instruction Following": 36.4,
+        "Math": 38.1
       }
     },
     {
@@ -7810,12 +7810,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.8,
-        "Math": 36.8,
-        "Creative Writing": 40.9,
-        "Coding": 43.3,
         "Multi-Turn": 39.2,
+        "Coding": 43.3,
+        "Creative Writing": 40.9,
         "Longer Query": 17.1,
-        "Instruction Following": 38.2
+        "Instruction Following": 38.2,
+        "Math": 36.8
       }
     },
     {
@@ -7831,12 +7831,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.2,
-        "Math": 35.0,
-        "Creative Writing": 36.9,
-        "Coding": 45.3,
         "Multi-Turn": 39.0,
+        "Coding": 45.3,
+        "Creative Writing": 36.9,
         "Longer Query": 18.1,
-        "Instruction Following": 36.8
+        "Instruction Following": 36.8,
+        "Math": 35.0
       }
     },
     {
@@ -7852,12 +7852,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 39.3,
-        "Math": 32.1,
-        "Creative Writing": 34.1,
-        "Coding": 43.1,
         "Multi-Turn": 37.5,
+        "Coding": 43.1,
+        "Creative Writing": 34.1,
         "Longer Query": 18.8,
-        "Instruction Following": 34.9
+        "Instruction Following": 34.9,
+        "Math": 32.1
       }
     },
     {
@@ -7873,12 +7873,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.0,
-        "Math": 34.2,
-        "Creative Writing": 32.4,
-        "Coding": 48.2,
         "Multi-Turn": 38.8,
+        "Coding": 48.2,
+        "Creative Writing": 32.4,
         "Longer Query": 23.2,
-        "Instruction Following": 36.6
+        "Instruction Following": 36.6,
+        "Math": 34.2
       }
     },
     {
@@ -7894,11 +7894,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 40.6,
-        "Math": 32.0,
-        "Creative Writing": 39.8,
-        "Coding": 43.6,
         "Multi-Turn": 36.9,
-        "Instruction Following": 35.0
+        "Coding": 43.6,
+        "Creative Writing": 39.8,
+        "Instruction Following": 35.0,
+        "Math": 32.0
       }
     },
     {
@@ -7914,10 +7914,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 39.7,
-        "Math": 33.8,
-        "Creative Writing": 39.4,
         "Multi-Turn": 33.9,
-        "Instruction Following": 35.9
+        "Creative Writing": 39.4,
+        "Instruction Following": 35.9,
+        "Math": 33.8
       }
     },
     {
@@ -7933,12 +7933,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 43.7,
-        "Math": 44.5,
-        "Creative Writing": 33.8,
-        "Coding": 46.6,
         "Multi-Turn": 37.3,
+        "Coding": 46.6,
+        "Creative Writing": 33.8,
         "Longer Query": 15.0,
-        "Instruction Following": 36.5
+        "Instruction Following": 36.5,
+        "Math": 44.5
       }
     },
     {
@@ -7954,12 +7954,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 42.0,
-        "Math": 39.5,
-        "Creative Writing": 34.0,
-        "Coding": 46.3,
         "Multi-Turn": 37.8,
+        "Coding": 46.3,
+        "Creative Writing": 34.0,
         "Longer Query": 19.8,
-        "Instruction Following": 36.2
+        "Instruction Following": 36.2,
+        "Math": 39.5
       }
     },
     {
@@ -7975,12 +7975,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 35.2,
-        "Math": 25.4,
-        "Creative Writing": 40.0,
-        "Coding": 40.0,
         "Multi-Turn": 37.1,
+        "Coding": 40.0,
+        "Creative Writing": 40.0,
         "Longer Query": 17.0,
-        "Instruction Following": 35.3
+        "Instruction Following": 35.3,
+        "Math": 25.4
       }
     },
     {
@@ -7996,12 +7996,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 41.8,
-        "Math": 38.7,
-        "Creative Writing": 32.8,
-        "Coding": 46.5,
         "Multi-Turn": 33.6,
+        "Coding": 46.5,
+        "Creative Writing": 32.8,
         "Longer Query": 15.4,
-        "Instruction Following": 35.9
+        "Instruction Following": 35.9,
+        "Math": 38.7
       }
     },
     {
@@ -8017,12 +8017,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 36.3,
-        "Math": 28.7,
-        "Creative Writing": 41.6,
-        "Coding": 41.1,
         "Multi-Turn": 36.0,
+        "Coding": 41.1,
+        "Creative Writing": 41.6,
         "Longer Query": 15.0,
-        "Instruction Following": 33.0
+        "Instruction Following": 33.0,
+        "Math": 28.7
       }
     },
     {
@@ -8038,11 +8038,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 39.3,
-        "Math": 29.5,
-        "Creative Writing": 37.8,
-        "Coding": 40.5,
         "Multi-Turn": 38.0,
-        "Instruction Following": 36.0
+        "Coding": 40.5,
+        "Creative Writing": 37.8,
+        "Instruction Following": 36.0,
+        "Math": 29.5
       }
     },
     {
@@ -8058,12 +8058,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 37.0,
-        "Math": 30.9,
-        "Creative Writing": 32.1,
-        "Coding": 41.2,
         "Multi-Turn": 33.3,
+        "Coding": 41.2,
+        "Creative Writing": 32.1,
         "Longer Query": 10.3,
-        "Instruction Following": 32.6
+        "Instruction Following": 32.6,
+        "Math": 30.9
       }
     },
     {
@@ -8079,9 +8079,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 36.0,
-        "Creative Writing": 37.1,
-        "Coding": 42.0,
         "Multi-Turn": 33.5,
+        "Coding": 42.0,
+        "Creative Writing": 37.1,
         "Instruction Following": 33.4
       }
     },
@@ -8098,12 +8098,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 35.9,
-        "Math": 27.3,
-        "Creative Writing": 35.6,
-        "Coding": 40.6,
         "Multi-Turn": 35.1,
+        "Coding": 40.6,
+        "Creative Writing": 35.6,
         "Longer Query": 16.0,
-        "Instruction Following": 33.5
+        "Instruction Following": 33.5,
+        "Math": 27.3
       }
     },
     {
@@ -8135,12 +8135,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 38.1,
-        "Math": 32.3,
-        "Creative Writing": 31.0,
-        "Coding": 41.5,
         "Multi-Turn": 27.0,
+        "Coding": 41.5,
+        "Creative Writing": 31.0,
         "Longer Query": 11.7,
-        "Instruction Following": 31.1
+        "Instruction Following": 31.1,
+        "Math": 32.3
       }
     },
     {
@@ -8156,12 +8156,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 38.4,
-        "Math": 35.1,
-        "Creative Writing": 32.2,
-        "Coding": 44.0,
         "Multi-Turn": 35.0,
+        "Coding": 44.0,
+        "Creative Writing": 32.2,
         "Longer Query": 16.4,
-        "Instruction Following": 33.0
+        "Instruction Following": 33.0,
+        "Math": 35.1
       }
     },
     {
@@ -8177,8 +8177,8 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 33.9,
-        "Creative Writing": 39.7,
         "Multi-Turn": 33.0,
+        "Creative Writing": 39.7,
         "Instruction Following": 35.0
       }
     },
@@ -8195,12 +8195,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 34.2,
-        "Math": 28.9,
-        "Creative Writing": 32.3,
-        "Coding": 36.2,
         "Multi-Turn": 34.9,
+        "Coding": 36.2,
+        "Creative Writing": 32.3,
         "Longer Query": 7.9,
-        "Instruction Following": 29.7
+        "Instruction Following": 29.7,
+        "Math": 28.9
       }
     },
     {
@@ -8216,11 +8216,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 33.7,
-        "Math": 27.6,
-        "Creative Writing": 38.6,
-        "Coding": 35.5,
         "Multi-Turn": 32.1,
-        "Instruction Following": 27.7
+        "Coding": 35.5,
+        "Creative Writing": 38.6,
+        "Instruction Following": 27.7,
+        "Math": 27.6
       }
     },
     {
@@ -8236,12 +8236,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 36.4,
-        "Math": 32.5,
-        "Creative Writing": 31.5,
-        "Coding": 44.1,
         "Multi-Turn": 34.1,
+        "Coding": 44.1,
+        "Creative Writing": 31.5,
         "Longer Query": 12.8,
-        "Instruction Following": 33.0
+        "Instruction Following": 33.0,
+        "Math": 32.5
       }
     },
     {
@@ -8257,12 +8257,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 36.5,
-        "Math": 35.5,
-        "Creative Writing": 31.1,
-        "Coding": 40.5,
         "Multi-Turn": 30.1,
+        "Coding": 40.5,
+        "Creative Writing": 31.1,
         "Longer Query": 7.3,
-        "Instruction Following": 31.9
+        "Instruction Following": 31.9,
+        "Math": 35.5
       }
     },
     {
@@ -8278,12 +8278,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 39.5,
-        "Math": 37.8,
-        "Creative Writing": 32.0,
-        "Coding": 41.4,
         "Multi-Turn": 30.6,
+        "Coding": 41.4,
+        "Creative Writing": 32.0,
         "Longer Query": 17.5,
-        "Instruction Following": 32.7
+        "Instruction Following": 32.7,
+        "Math": 37.8
       }
     },
     {
@@ -8299,12 +8299,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 32.8,
-        "Math": 27.6,
-        "Creative Writing": 31.7,
-        "Coding": 36.1,
         "Multi-Turn": 32.3,
+        "Coding": 36.1,
+        "Creative Writing": 31.7,
         "Longer Query": 5.1,
-        "Instruction Following": 30.3
+        "Instruction Following": 30.3,
+        "Math": 27.6
       }
     },
     {
@@ -8320,11 +8320,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 32.2,
-        "Math": 25.5,
-        "Creative Writing": 26.4,
-        "Coding": 37.8,
         "Multi-Turn": 32.3,
-        "Instruction Following": 26.0
+        "Coding": 37.8,
+        "Creative Writing": 26.4,
+        "Instruction Following": 26.0,
+        "Math": 25.5
       }
     },
     {
@@ -8340,12 +8340,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 32.4,
-        "Math": 22.1,
-        "Creative Writing": 30.6,
-        "Coding": 37.1,
         "Multi-Turn": 29.9,
+        "Coding": 37.1,
+        "Creative Writing": 30.6,
         "Longer Query": 14.0,
-        "Instruction Following": 28.1
+        "Instruction Following": 28.1,
+        "Math": 22.1
       }
     },
     {
@@ -8361,12 +8361,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 33.7,
-        "Math": 29.9,
-        "Creative Writing": 26.6,
-        "Coding": 35.4,
         "Multi-Turn": 30.7,
+        "Coding": 35.4,
+        "Creative Writing": 26.6,
         "Longer Query": 9.7,
-        "Instruction Following": 30.2
+        "Instruction Following": 30.2,
+        "Math": 29.9
       }
     },
     {
@@ -8382,12 +8382,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 33.3,
-        "Math": 26.8,
-        "Creative Writing": 31.6,
-        "Coding": 38.1,
         "Multi-Turn": 32.4,
+        "Coding": 38.1,
+        "Creative Writing": 31.6,
         "Longer Query": 8.2,
-        "Instruction Following": 29.3
+        "Instruction Following": 29.3,
+        "Math": 26.8
       }
     },
     {
@@ -8403,12 +8403,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 33.7,
-        "Math": 29.6,
-        "Creative Writing": 27.5,
-        "Coding": 39.9,
         "Multi-Turn": 26.4,
+        "Coding": 39.9,
+        "Creative Writing": 27.5,
         "Longer Query": 8.5,
-        "Instruction Following": 27.8
+        "Instruction Following": 27.8,
+        "Math": 29.6
       }
     },
     {
@@ -8424,12 +8424,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 31.7,
-        "Math": 24.2,
-        "Creative Writing": 26.0,
-        "Coding": 37.1,
         "Multi-Turn": 24.7,
+        "Coding": 37.1,
+        "Creative Writing": 26.0,
         "Longer Query": 4.8,
-        "Instruction Following": 25.0
+        "Instruction Following": 25.0,
+        "Math": 24.2
       }
     },
     {
@@ -8445,12 +8445,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 30.2,
-        "Math": 26.6,
-        "Creative Writing": 23.6,
-        "Coding": 35.9,
         "Multi-Turn": 28.7,
+        "Coding": 35.9,
+        "Creative Writing": 23.6,
         "Longer Query": 6.0,
-        "Instruction Following": 26.1
+        "Instruction Following": 26.1,
+        "Math": 26.6
       }
     },
     {
@@ -8466,11 +8466,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 24.6,
-        "Math": 13.4,
-        "Creative Writing": 24.1,
-        "Coding": 29.8,
         "Multi-Turn": 22.1,
-        "Instruction Following": 21.5
+        "Coding": 29.8,
+        "Creative Writing": 24.1,
+        "Instruction Following": 21.5,
+        "Math": 13.4
       }
     },
     {
@@ -8486,12 +8486,12 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 27.4,
-        "Math": 21.4,
-        "Creative Writing": 23.7,
-        "Coding": 31.9,
         "Multi-Turn": 26.8,
+        "Coding": 31.9,
+        "Creative Writing": 23.7,
         "Longer Query": 0.0,
-        "Instruction Following": 22.8
+        "Instruction Following": 22.8,
+        "Math": 21.4
       }
     },
     {
@@ -8507,10 +8507,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 25.3,
-        "Math": 14.6,
-        "Creative Writing": 24.0,
         "Multi-Turn": 22.5,
-        "Instruction Following": 21.7
+        "Creative Writing": 24.0,
+        "Instruction Following": 21.7,
+        "Math": 14.6
       }
     },
     {
@@ -8526,11 +8526,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 20.4,
-        "Math": 11.5,
-        "Creative Writing": 22.1,
-        "Coding": 26.1,
         "Multi-Turn": 19.5,
-        "Instruction Following": 16.6
+        "Coding": 26.1,
+        "Creative Writing": 22.1,
+        "Instruction Following": 16.6,
+        "Math": 11.5
       }
     },
     {
@@ -8546,11 +8546,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 20.4,
-        "Math": 11.9,
-        "Creative Writing": 18.9,
-        "Coding": 27.8,
         "Multi-Turn": 18.5,
-        "Instruction Following": 13.4
+        "Coding": 27.8,
+        "Creative Writing": 18.9,
+        "Instruction Following": 13.4,
+        "Math": 11.9
       }
     },
     {
@@ -8566,11 +8566,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 23.0,
-        "Math": 10.9,
-        "Creative Writing": 19.8,
-        "Coding": 24.9,
         "Multi-Turn": 19.6,
-        "Instruction Following": 16.0
+        "Coding": 24.9,
+        "Creative Writing": 19.8,
+        "Instruction Following": 16.0,
+        "Math": 10.9
       }
     },
     {
@@ -8586,11 +8586,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 11.9,
-        "Math": 10.0,
-        "Creative Writing": 23.4,
-        "Coding": 13.2,
         "Multi-Turn": 17.4,
-        "Instruction Following": 14.5
+        "Coding": 13.2,
+        "Creative Writing": 23.4,
+        "Instruction Following": 14.5,
+        "Math": 10.0
       }
     },
     {
@@ -8606,11 +8606,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 21.0,
-        "Math": 12.4,
-        "Creative Writing": 14.3,
-        "Coding": 26.9,
         "Multi-Turn": 14.0,
-        "Instruction Following": 16.0
+        "Coding": 26.9,
+        "Creative Writing": 14.3,
+        "Instruction Following": 16.0,
+        "Math": 12.4
       }
     },
     {
@@ -8626,11 +8626,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 19.0,
-        "Math": 7.7,
-        "Creative Writing": 17.4,
-        "Coding": 24.7,
         "Multi-Turn": 15.6,
-        "Instruction Following": 14.0
+        "Coding": 24.7,
+        "Creative Writing": 17.4,
+        "Instruction Following": 14.0,
+        "Math": 7.7
       }
     },
     {
@@ -8646,11 +8646,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 10.5,
-        "Math": 3.4,
-        "Creative Writing": 14.6,
-        "Coding": 9.2,
         "Multi-Turn": 13.6,
-        "Instruction Following": 10.2
+        "Coding": 9.2,
+        "Creative Writing": 14.6,
+        "Instruction Following": 10.2,
+        "Math": 3.4
       }
     },
     {
@@ -8666,11 +8666,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 13.0,
-        "Math": 0.2,
-        "Creative Writing": 10.0,
-        "Coding": 23.1,
         "Multi-Turn": 9.7,
-        "Instruction Following": 6.6
+        "Coding": 23.1,
+        "Creative Writing": 10.0,
+        "Instruction Following": 6.6,
+        "Math": 0.2
       }
     },
     {
@@ -8686,11 +8686,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 9.2,
-        "Math": 4.7,
-        "Creative Writing": 9.4,
-        "Coding": 10.6,
         "Multi-Turn": 0.0,
-        "Instruction Following": 4.3
+        "Coding": 10.6,
+        "Creative Writing": 9.4,
+        "Instruction Following": 4.3,
+        "Math": 4.7
       }
     },
     {
@@ -8706,11 +8706,11 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Hard Prompts": 0.0,
-        "Math": 0.0,
-        "Creative Writing": 0.0,
-        "Coding": 0.0,
         "Multi-Turn": 1.5,
-        "Instruction Following": 0.0
+        "Coding": 0.0,
+        "Creative Writing": 0.0,
+        "Instruction Following": 0.0,
+        "Math": 0.0
       }
     }
   ]
