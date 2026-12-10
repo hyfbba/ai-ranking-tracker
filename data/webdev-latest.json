@@ -1,7 +1,7 @@
 {
   "board": "webdev",
   "source": "Hugging Face 官方数据集",
-  "fetchedAt": 1796845468708,
+  "fetchedAt": 1796904643097,
   "resultDate": "2026-12-08",
   "entries": [
     {
@@ -16,8 +16,8 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 90.4,
         "webdev": 100.0,
+        "webdev-html": 90.4,
         "webdev-react": 100.0
       }
     },
@@ -33,10 +33,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 90.5,
         "webdev": 100.0,
-        "webdev-react": 98.2,
-        "image_to_webdev": 100.0
+        "image_to_webdev": 100.0,
+        "webdev-html": 90.5,
+        "webdev-react": 98.2
       }
     },
     {
@@ -51,10 +51,10 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 86.9,
         "webdev": 93.9,
-        "webdev-react": 92.0,
-        "image_to_webdev": 95.6
+        "image_to_webdev": 95.6,
+        "webdev-html": 86.9,
+        "webdev-react": 92.0
       }
     },
     {
@@ -69,8 +69,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 100.0,
         "webdev": 93.6,
+        "webdev-html": 100.0,
         "webdev-react": 85.7
       }
     },
@@ -86,10 +86,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 93.4,
         "webdev": 92.9,
-        "webdev-react": 85.7,
-        "image_to_webdev": 90.2
+        "image_to_webdev": 90.2,
+        "webdev-html": 93.4,
+        "webdev-react": 85.7
       }
     },
     {
@@ -104,8 +104,8 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 86.7,
         "webdev": 92.1,
+        "webdev-html": 86.7,
         "webdev-react": 88.3
       }
     },
@@ -121,8 +121,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 87.5,
         "webdev": 92.0,
+        "webdev-html": 87.5,
         "webdev-react": 86.7
       }
     },
@@ -138,8 +138,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 97.5,
         "webdev": 91.3,
+        "webdev-html": 97.5,
         "webdev-react": 84.1
       }
     },
@@ -155,10 +155,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 93.2,
         "webdev": 90.6,
-        "webdev-react": 83.1,
-        "image_to_webdev": 86.3
+        "image_to_webdev": 86.3,
+        "webdev-html": 93.2,
+        "webdev-react": 83.1
       }
     },
     {
@@ -173,10 +173,10 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 87.1,
         "webdev": 90.1,
-        "webdev-react": 85.5,
-        "image_to_webdev": 81.6
+        "image_to_webdev": 81.6,
+        "webdev-html": 87.1,
+        "webdev-react": 85.5
       }
     },
     {
@@ -191,10 +191,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 78.6,
         "webdev": 89.8,
-        "webdev-react": 87.3,
-        "image_to_webdev": 91.6
+        "image_to_webdev": 91.6,
+        "webdev-html": 78.6,
+        "webdev-react": 87.3
       }
     },
     {
@@ -209,8 +209,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 82.7,
         "webdev": 87.3,
+        "webdev-html": 82.7,
         "webdev-react": 81.2
       }
     },
@@ -226,8 +226,8 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 80.1,
         "webdev": 84.3,
+        "webdev-html": 80.1,
         "webdev-react": 79.0
       }
     },
@@ -243,10 +243,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 78.2,
         "webdev": 83.1,
-        "webdev-react": 77.3,
-        "image_to_webdev": 79.0
+        "image_to_webdev": 79.0,
+        "webdev-html": 78.2,
+        "webdev-react": 77.3
       }
     },
     {
@@ -261,10 +261,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 84.7,
         "webdev": 82.9,
-        "webdev-react": 73.8,
-        "image_to_webdev": 83.2
+        "image_to_webdev": 83.2,
+        "webdev-html": 84.7,
+        "webdev-react": 73.8
       }
     },
     {
@@ -279,8 +279,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 76.3,
         "webdev": 82.6,
+        "webdev-html": 76.3,
         "webdev-react": 80.8
       }
     },
@@ -296,8 +296,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 80.6,
         "webdev": 81.9,
+        "webdev-html": 80.6,
         "webdev-react": 75.1
       }
     },
@@ -313,10 +313,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 77.4,
         "webdev": 81.6,
-        "webdev-react": 74.8,
-        "image_to_webdev": 72.5
+        "image_to_webdev": 72.5,
+        "webdev-html": 77.4,
+        "webdev-react": 74.8
       }
     },
     {
@@ -331,10 +331,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 78.9,
         "webdev": 80.7,
-        "webdev-react": 72.2,
-        "image_to_webdev": 78.5
+        "image_to_webdev": 78.5,
+        "webdev-html": 78.9,
+        "webdev-react": 72.2
       }
     },
     {
@@ -349,10 +349,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 71.1,
         "webdev": 80.3,
-        "webdev-react": 72.7,
-        "image_to_webdev": 69.0
+        "image_to_webdev": 69.0,
+        "webdev-html": 71.1,
+        "webdev-react": 72.7
       }
     },
     {
@@ -367,10 +367,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 74.0,
         "webdev": 80.1,
-        "webdev-react": 74.1,
-        "image_to_webdev": 73.9
+        "image_to_webdev": 73.9,
+        "webdev-html": 74.0,
+        "webdev-react": 74.1
       }
     },
     {
@@ -385,10 +385,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 73.0,
         "webdev": 78.8,
-        "webdev-react": 71.8,
-        "image_to_webdev": 62.9
+        "image_to_webdev": 62.9,
+        "webdev-html": 73.0,
+        "webdev-react": 71.8
       }
     },
     {
@@ -403,10 +403,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 78.4,
         "webdev": 78.7,
-        "webdev-react": 71.9,
-        "image_to_webdev": 67.8
+        "image_to_webdev": 67.8,
+        "webdev-html": 78.4,
+        "webdev-react": 71.9
       }
     },
     {
@@ -421,10 +421,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 75.8,
         "webdev": 78.2,
-        "webdev-react": 71.0,
-        "image_to_webdev": 70.0
+        "image_to_webdev": 70.0,
+        "webdev-html": 75.8,
+        "webdev-react": 71.0
       }
     },
     {
@@ -439,10 +439,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 74.0,
         "webdev": 77.6,
-        "webdev-react": 70.9,
-        "image_to_webdev": 72.9
+        "image_to_webdev": 72.9,
+        "webdev-html": 74.0,
+        "webdev-react": 70.9
       }
     },
     {
@@ -457,8 +457,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 72.9,
         "webdev": 76.7,
+        "webdev-html": 72.9,
         "webdev-react": 69.3
       }
     },
@@ -474,8 +474,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 80.4,
         "webdev": 76.4,
+        "webdev-html": 80.4,
         "webdev-react": 67.1
       }
     },
@@ -491,10 +491,10 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 71.4,
         "webdev": 76.1,
-        "webdev-react": 70.2,
-        "image_to_webdev": 64.1
+        "image_to_webdev": 64.1,
+        "webdev-html": 71.4,
+        "webdev-react": 70.2
       }
     },
     {
@@ -509,10 +509,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 70.9,
         "webdev": 76.1,
-        "webdev-react": 69.1,
-        "image_to_webdev": 62.6
+        "image_to_webdev": 62.6,
+        "webdev-html": 70.9,
+        "webdev-react": 69.1
       }
     },
     {
@@ -527,10 +527,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 72.4,
         "webdev": 75.6,
-        "webdev-react": 68.7,
-        "image_to_webdev": 64.1
+        "image_to_webdev": 64.1,
+        "webdev-html": 72.4,
+        "webdev-react": 68.7
       }
     },
     {
@@ -545,8 +545,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 70.5,
         "webdev": 75.0,
+        "webdev-html": 70.5,
         "webdev-react": 69.0
       }
     },
@@ -562,10 +562,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 70.9,
         "webdev": 74.2,
-        "webdev-react": 67.1,
-        "image_to_webdev": 65.1
+        "image_to_webdev": 65.1,
+        "webdev-html": 70.9,
+        "webdev-react": 67.1
       }
     },
     {
@@ -580,10 +580,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 74.2,
         "webdev": 74.1,
-        "webdev-react": 66.2,
-        "image_to_webdev": 70.0
+        "image_to_webdev": 70.0,
+        "webdev-html": 74.2,
+        "webdev-react": 66.2
       }
     },
     {
@@ -598,8 +598,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 67.0,
         "webdev": 74.1,
+        "webdev-html": 67.0,
         "webdev-react": 69.1
       }
     },
@@ -615,8 +615,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 67.5,
         "webdev": 73.7,
+        "webdev-html": 67.5,
         "webdev-react": 67.6
       }
     },
@@ -632,10 +632,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 67.3,
         "webdev": 73.2,
-        "webdev-react": 66.3,
-        "image_to_webdev": 67.6
+        "image_to_webdev": 67.6,
+        "webdev-html": 67.3,
+        "webdev-react": 66.3
       }
     },
     {
@@ -650,8 +650,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 65.8,
         "webdev": 73.1,
+        "webdev-html": 65.8,
         "webdev-react": 67.6
       }
     },
@@ -667,10 +667,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 69.4,
         "webdev": 72.9,
-        "webdev-react": 64.4,
-        "image_to_webdev": 67.0
+        "image_to_webdev": 67.0,
+        "webdev-html": 69.4,
+        "webdev-react": 64.4
       }
     },
     {
@@ -685,8 +685,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 59.3,
         "webdev": 72.5,
+        "webdev-html": 59.3,
         "webdev-react": 65.9
       }
     },
@@ -702,10 +702,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 65.4,
         "webdev": 72.4,
-        "webdev-react": 66.1,
-        "image_to_webdev": 62.3
+        "image_to_webdev": 62.3,
+        "webdev-html": 65.4,
+        "webdev-react": 66.1
       }
     },
     {
@@ -720,8 +720,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 63.4,
         "webdev": 71.8,
+        "webdev-html": 63.4,
         "webdev-react": 64.8
       }
     },
@@ -737,8 +737,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 69.6,
         "webdev": 71.5,
+        "webdev-html": 69.6,
         "webdev-react": 63.6
       }
     },
@@ -754,8 +754,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 63.3,
         "webdev": 69.9,
+        "webdev-html": 63.3,
         "webdev-react": 64.3
       }
     },
@@ -771,10 +771,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 63.9,
         "webdev": 69.5,
-        "webdev-react": 61.3,
-        "image_to_webdev": 60.2
+        "image_to_webdev": 60.2,
+        "webdev-html": 63.9,
+        "webdev-react": 61.3
       }
     },
     {
@@ -789,10 +789,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 66.8,
         "webdev": 69.2,
-        "webdev-react": 59.8,
-        "image_to_webdev": 65.8
+        "image_to_webdev": 65.8,
+        "webdev-html": 66.8,
+        "webdev-react": 59.8
       }
     },
     {
@@ -807,10 +807,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 68.7,
         "webdev": 68.7,
-        "webdev-react": 58.7,
-        "image_to_webdev": 63.9
+        "image_to_webdev": 63.9,
+        "webdev-html": 68.7,
+        "webdev-react": 58.7
       }
     },
     {
@@ -825,8 +825,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.8,
         "webdev": 68.6,
+        "webdev-html": 60.8,
         "webdev-react": 62.3
       }
     },
@@ -842,8 +842,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 66.3,
         "webdev": 68.5,
+        "webdev-html": 66.3,
         "webdev-react": 60.7
       }
     },
@@ -859,8 +859,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 62.2,
         "webdev": 68.4,
+        "webdev-html": 62.2,
         "webdev-react": 59.9
       }
     },
@@ -876,8 +876,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 63.0,
         "webdev": 68.3,
+        "webdev-html": 63.0,
         "webdev-react": 60.0
       }
     },
@@ -893,10 +893,10 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 66.5,
         "webdev": 67.8,
-        "webdev-react": 58.9,
-        "image_to_webdev": 59.0
+        "image_to_webdev": 59.0,
+        "webdev-html": 66.5,
+        "webdev-react": 58.9
       }
     },
     {
@@ -911,10 +911,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.9,
         "webdev": 67.2,
-        "webdev-react": 60.5,
-        "image_to_webdev": 55.3
+        "image_to_webdev": 55.3,
+        "webdev-html": 60.9,
+        "webdev-react": 60.5
       }
     },
     {
@@ -929,8 +929,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 62.5,
         "webdev": 66.7,
+        "webdev-html": 62.5,
         "webdev-react": 59.1
       }
     },
@@ -946,8 +946,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 62.8,
         "webdev": 65.9,
+        "webdev-html": 62.8,
         "webdev-react": 59.2
       }
     },
@@ -963,10 +963,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.9,
         "webdev": 65.3,
-        "webdev-react": 57.3,
-        "image_to_webdev": 55.3
+        "image_to_webdev": 55.3,
+        "webdev-html": 60.9,
+        "webdev-react": 57.3
       }
     },
     {
@@ -981,10 +981,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 61.4,
         "webdev": 65.0,
-        "webdev-react": 56.4,
-        "image_to_webdev": 61.4
+        "image_to_webdev": 61.4,
+        "webdev-html": 61.4,
+        "webdev-react": 56.4
       }
     },
     {
@@ -999,8 +999,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.1,
         "webdev": 64.8,
+        "webdev-html": 60.1,
         "webdev-react": 55.9
       }
     },
@@ -1016,10 +1016,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 63.1,
         "webdev": 64.3,
-        "webdev-react": 55.9,
-        "image_to_webdev": 57.5
+        "image_to_webdev": 57.5,
+        "webdev-html": 63.1,
+        "webdev-react": 55.9
       }
     },
     {
@@ -1034,10 +1034,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 62.3,
         "webdev": 63.6,
-        "webdev-react": 53.6,
-        "image_to_webdev": 54.1
+        "image_to_webdev": 54.1,
+        "webdev-html": 62.3,
+        "webdev-react": 53.6
       }
     },
     {
@@ -1052,10 +1052,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 59.7,
         "webdev": 62.9,
-        "webdev-react": 52.5,
-        "image_to_webdev": 52.9
+        "image_to_webdev": 52.9,
+        "webdev-html": 59.7,
+        "webdev-react": 52.5
       }
     },
     {
@@ -1070,10 +1070,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 57.9,
         "webdev": 62.7,
-        "webdev-react": 53.8,
-        "image_to_webdev": 52.9
+        "image_to_webdev": 52.9,
+        "webdev-html": 57.9,
+        "webdev-react": 53.8
       }
     },
     {
@@ -1088,10 +1088,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.7,
         "webdev": 62.4,
-        "webdev-react": 51.9,
-        "image_to_webdev": 54.0
+        "image_to_webdev": 54.0,
+        "webdev-html": 60.7,
+        "webdev-react": 51.9
       }
     },
     {
@@ -1106,8 +1106,8 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.0,
         "webdev": 61.8,
+        "webdev-html": 60.0,
         "webdev-react": 51.8
       }
     },
@@ -1123,8 +1123,8 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 52.8,
         "webdev": 60.5,
+        "webdev-html": 52.8,
         "webdev-react": 51.0
       }
     },
@@ -1140,10 +1140,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 58.1,
         "webdev": 60.3,
-        "webdev-react": 49.9,
-        "image_to_webdev": 51.0
+        "image_to_webdev": 51.0,
+        "webdev-html": 58.1,
+        "webdev-react": 49.9
       }
     },
     {
@@ -1158,10 +1158,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 57.6,
         "webdev": 60.1,
-        "webdev-react": 49.9,
-        "image_to_webdev": 53.1
+        "image_to_webdev": 53.1,
+        "webdev-html": 57.6,
+        "webdev-react": 49.9
       }
     },
     {
@@ -1176,10 +1176,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 57.5,
         "webdev": 60.0,
-        "webdev-react": 49.5,
-        "image_to_webdev": 48.7
+        "image_to_webdev": 48.7,
+        "webdev-html": 57.5,
+        "webdev-react": 49.5
       }
     },
     {
@@ -1194,10 +1194,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 53.6,
         "webdev": 59.6,
-        "webdev-react": 50.0,
-        "image_to_webdev": 45.7
+        "image_to_webdev": 45.7,
+        "webdev-html": 53.6,
+        "webdev-react": 50.0
       }
     },
     {
@@ -1212,8 +1212,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 56.6,
         "webdev": 59.4,
+        "webdev-html": 56.6,
         "webdev-react": 50.1
       }
     },
@@ -1229,10 +1229,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 60.1,
         "webdev": 59.0,
-        "webdev-react": 49.0,
-        "image_to_webdev": 51.4
+        "image_to_webdev": 51.4,
+        "webdev-html": 60.1,
+        "webdev-react": 49.0
       }
     },
     {
@@ -1247,10 +1247,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 53.0,
         "webdev": 58.6,
-        "webdev-react": 48.9,
-        "image_to_webdev": 49.3
+        "image_to_webdev": 49.3,
+        "webdev-html": 53.0,
+        "webdev-react": 48.9
       }
     },
     {
@@ -1265,8 +1265,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 56.1,
         "webdev": 58.4,
+        "webdev-html": 56.1,
         "webdev-react": 48.9
       }
     },
@@ -1282,8 +1282,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 54.0,
         "webdev": 58.4,
+        "webdev-html": 54.0,
         "webdev-react": 49.3
       }
     },
@@ -1299,10 +1299,10 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 57.5,
         "webdev": 57.3,
-        "webdev-react": 47.6,
-        "image_to_webdev": 46.0
+        "image_to_webdev": 46.0,
+        "webdev-html": 57.5,
+        "webdev-react": 47.6
       }
     },
     {
@@ -1317,8 +1317,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 56.0,
         "webdev": 56.5,
+        "webdev-html": 56.0,
         "webdev-react": 45.3
       }
     },
@@ -1334,8 +1334,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 49.5,
         "webdev": 55.6,
+        "webdev-html": 49.5,
         "webdev-react": 47.5
       }
     },
@@ -1351,10 +1351,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 59.1,
         "webdev": 55.6,
-        "webdev-react": 45.2,
-        "image_to_webdev": 48.9
+        "image_to_webdev": 48.9,
+        "webdev-html": 59.1,
+        "webdev-react": 45.2
       }
     },
     {
@@ -1369,10 +1369,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 49.5,
         "webdev": 55.2,
-        "webdev-react": 45.5,
-        "image_to_webdev": 39.5
+        "image_to_webdev": 39.5,
+        "webdev-html": 49.5,
+        "webdev-react": 45.5
       }
     },
     {
@@ -1387,8 +1387,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 53.5,
         "webdev": 54.9,
+        "webdev-html": 53.5,
         "webdev-react": 44.7
       }
     },
@@ -1404,8 +1404,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 50.7,
         "webdev": 54.5,
+        "webdev-html": 50.7,
         "webdev-react": 44.0
       }
     },
@@ -1421,10 +1421,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 48.6,
         "webdev": 54.0,
-        "webdev-react": 45.1,
-        "image_to_webdev": 47.1
+        "image_to_webdev": 47.1,
+        "webdev-html": 48.6,
+        "webdev-react": 45.1
       }
     },
     {
@@ -1439,8 +1439,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 52.3,
         "webdev": 53.1,
+        "webdev-html": 52.3,
         "webdev-react": 42.4
       }
     },
@@ -1456,8 +1456,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 50.8,
         "webdev": 52.4,
+        "webdev-html": 50.8,
         "webdev-react": 42.0
       }
     },
@@ -1473,10 +1473,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 49.9,
         "webdev": 52.2,
-        "webdev-react": 42.1,
-        "image_to_webdev": 39.2
+        "image_to_webdev": 39.2,
+        "webdev-html": 49.9,
+        "webdev-react": 42.1
       }
     },
     {
@@ -1491,8 +1491,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 51.2,
         "webdev": 52.2,
+        "webdev-html": 51.2,
         "webdev-react": 41.7
       }
     },
@@ -1508,10 +1508,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 53.5,
         "webdev": 51.3,
-        "webdev-react": 40.8,
-        "image_to_webdev": 45.7
+        "image_to_webdev": 45.7,
+        "webdev-html": 53.5,
+        "webdev-react": 40.8
       }
     },
     {
@@ -1526,8 +1526,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 46.1,
         "webdev": 50.4,
+        "webdev-html": 46.1,
         "webdev-react": 40.5
       }
     },
@@ -1543,10 +1543,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 53.2,
         "webdev": 50.1,
-        "webdev-react": 39.9,
-        "image_to_webdev": 40.7
+        "image_to_webdev": 40.7,
+        "webdev-html": 53.2,
+        "webdev-react": 39.9
       }
     },
     {
@@ -1561,8 +1561,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 51.8,
         "webdev": 49.5,
+        "webdev-html": 51.8,
         "webdev-react": 38.5
       }
     },
@@ -1578,10 +1578,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 51.0,
         "webdev": 49.4,
-        "webdev-react": 34.4,
-        "image_to_webdev": 32.5
+        "image_to_webdev": 32.5,
+        "webdev-html": 51.0,
+        "webdev-react": 34.4
       }
     },
     {
@@ -1596,10 +1596,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 47.5,
         "webdev": 49.3,
-        "webdev-react": 38.6,
-        "image_to_webdev": 34.7
+        "image_to_webdev": 34.7,
+        "webdev-html": 47.5,
+        "webdev-react": 38.6
       }
     },
     {
@@ -1614,8 +1614,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 45.4,
         "webdev": 49.0,
+        "webdev-html": 45.4,
         "webdev-react": 38.0
       }
     },
@@ -1631,8 +1631,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 45.4,
         "webdev": 48.8,
+        "webdev-html": 45.4,
         "webdev-react": 40.7
       }
     },
@@ -1648,10 +1648,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 45.2,
         "webdev": 48.8,
-        "webdev-react": 38.7,
-        "image_to_webdev": 32.2
+        "image_to_webdev": 32.2,
+        "webdev-html": 45.2,
+        "webdev-react": 38.7
       }
     },
     {
@@ -1666,8 +1666,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 47.7,
         "webdev": 48.7,
+        "webdev-html": 47.7,
         "webdev-react": 37.7
       }
     },
@@ -1683,8 +1683,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 48.1,
         "webdev": 48.6,
+        "webdev-html": 48.1,
         "webdev-react": 38.0
       }
     },
@@ -1700,8 +1700,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 46.8,
         "webdev": 48.5,
+        "webdev-html": 46.8,
         "webdev-react": 38.3
       }
     },
@@ -1718,8 +1718,8 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "webdev": 48.5,
-        "webdev-react": 36.3,
-        "image_to_webdev": 34.4
+        "image_to_webdev": 34.4,
+        "webdev-react": 36.3
       }
     },
     {
@@ -1734,8 +1734,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 44.2,
         "webdev": 48.0,
+        "webdev-html": 44.2,
         "webdev-react": 37.7
       }
     },
@@ -1751,8 +1751,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 45.4,
-        "webdev": 46.5
+        "webdev": 46.5,
+        "webdev-html": 45.4
       }
     },
     {
@@ -1767,8 +1767,8 @@
       "effort": "Medium",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 45.0,
-        "webdev": 46.2
+        "webdev": 46.2,
+        "webdev-html": 45.0
       }
     },
     {
@@ -1783,8 +1783,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 42.0,
         "webdev": 45.8,
+        "webdev-html": 42.0,
         "webdev-react": 35.4
       }
     },
@@ -1800,10 +1800,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.0,
         "webdev": 44.9,
-        "webdev-react": 34.4,
-        "image_to_webdev": 26.3
+        "image_to_webdev": 26.3,
+        "webdev-html": 41.0,
+        "webdev-react": 34.4
       }
     },
     {
@@ -1818,10 +1818,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 44.6,
         "webdev": 44.7,
-        "webdev-react": 34.0,
-        "image_to_webdev": 33.1
+        "image_to_webdev": 33.1,
+        "webdev-html": 44.6,
+        "webdev-react": 34.0
       }
     },
     {
@@ -1836,10 +1836,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 43.0,
         "webdev": 44.6,
-        "webdev-react": 33.7,
-        "image_to_webdev": 26.1
+        "image_to_webdev": 26.1,
+        "webdev-html": 43.0,
+        "webdev-react": 33.7
       }
     },
     {
@@ -1854,10 +1854,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 42.0,
         "webdev": 44.3,
-        "webdev-react": 34.4,
-        "image_to_webdev": 21.9
+        "image_to_webdev": 21.9,
+        "webdev-html": 42.0,
+        "webdev-react": 34.4
       }
     },
     {
@@ -1872,10 +1872,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 42.8,
         "webdev": 43.9,
-        "webdev-react": 33.1,
-        "image_to_webdev": 31.9
+        "image_to_webdev": 31.9,
+        "webdev-html": 42.8,
+        "webdev-react": 33.1
       }
     },
     {
@@ -1890,10 +1890,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 44.8,
         "webdev": 43.7,
-        "webdev-react": 33.1,
-        "image_to_webdev": 32.5
+        "image_to_webdev": 32.5,
+        "webdev-html": 44.8,
+        "webdev-react": 33.1
       }
     },
     {
@@ -1908,8 +1908,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.7,
         "webdev": 43.6,
+        "webdev-html": 41.7,
         "webdev-react": 33.1
       }
     },
@@ -1925,8 +1925,8 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 44.1,
         "webdev": 43.6,
+        "webdev-html": 44.1,
         "webdev-react": 33.0
       }
     },
@@ -1942,10 +1942,10 @@
       "effort": "Medium",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 42.4,
         "webdev": 43.5,
-        "webdev-react": 22.2,
-        "image_to_webdev": 28.1
+        "image_to_webdev": 28.1,
+        "webdev-html": 42.4,
+        "webdev-react": 22.2
       }
     },
     {
@@ -1960,8 +1960,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.4,
         "webdev": 43.0,
+        "webdev-html": 41.4,
         "webdev-react": 32.9
       }
     },
@@ -1977,8 +1977,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.5,
-        "webdev": 42.6
+        "webdev": 42.6,
+        "webdev-html": 41.5
       }
     },
     {
@@ -1993,8 +1993,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 43.5,
         "webdev": 42.0,
+        "webdev-html": 43.5,
         "webdev-react": 31.2
       }
     },
@@ -2010,8 +2010,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 40.1,
         "webdev": 41.9,
+        "webdev-html": 40.1,
         "webdev-react": 32.5
       }
     },
@@ -2027,10 +2027,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.0,
         "webdev": 41.8,
-        "webdev-react": 31.3,
-        "image_to_webdev": 30.5
+        "image_to_webdev": 30.5,
+        "webdev-html": 41.0,
+        "webdev-react": 31.3
       }
     },
     {
@@ -2045,8 +2045,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 41.3,
         "webdev": 41.7,
+        "webdev-html": 41.3,
         "webdev-react": 30.0
       }
     },
@@ -2062,8 +2062,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 37.9,
         "webdev": 40.7,
+        "webdev-html": 37.9,
         "webdev-react": 30.6
       }
     },
@@ -2079,8 +2079,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 39.0,
         "webdev": 40.0,
+        "webdev-html": 39.0,
         "webdev-react": 29.8
       }
     },
@@ -2096,8 +2096,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 38.0,
         "webdev": 39.7,
+        "webdev-html": 38.0,
         "webdev-react": 29.4
       }
     },
@@ -2113,8 +2113,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 37.7,
         "webdev": 38.8,
+        "webdev-html": 37.7,
         "webdev-react": 28.0
       }
     },
@@ -2130,8 +2130,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 35.5,
         "webdev": 38.6,
+        "webdev-html": 35.5,
         "webdev-react": 28.3
       }
     },
@@ -2147,8 +2147,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 35.9,
         "webdev": 38.3,
+        "webdev-html": 35.9,
         "webdev-react": 28.1
       }
     },
@@ -2164,8 +2164,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 36.8,
         "webdev": 38.3,
+        "webdev-html": 36.8,
         "webdev-react": 28.0
       }
     },
@@ -2181,10 +2181,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 37.1,
         "webdev": 38.2,
-        "webdev-react": 28.4,
-        "image_to_webdev": 19.1
+        "image_to_webdev": 19.1,
+        "webdev-html": 37.1,
+        "webdev-react": 28.4
       }
     },
     {
@@ -2199,8 +2199,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 39.7,
         "webdev": 38.2,
+        "webdev-html": 39.7,
         "webdev-react": 27.4
       }
     },
@@ -2216,8 +2216,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 36.8,
         "webdev": 37.5,
+        "webdev-html": 36.8,
         "webdev-react": 27.4
       }
     },
@@ -2233,8 +2233,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 33.2,
         "webdev": 37.2,
+        "webdev-html": 33.2,
         "webdev-react": 26.7
       }
     },
@@ -2250,8 +2250,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 35.2,
-        "webdev": 36.1
+        "webdev": 36.1,
+        "webdev-html": 35.2
       }
     },
     {
@@ -2266,8 +2266,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 35.0,
         "webdev": 35.7,
+        "webdev-html": 35.0,
         "webdev-react": 25.2
       }
     },
@@ -2283,8 +2283,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 34.7,
-        "webdev": 35.5
+        "webdev": 35.5,
+        "webdev-html": 34.7
       }
     },
     {
@@ -2299,8 +2299,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 35.6,
         "webdev": 34.7,
+        "webdev-html": 35.6,
         "webdev-react": 22.9
       }
     },
@@ -2316,8 +2316,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 30.9,
         "webdev": 34.5,
+        "webdev-html": 30.9,
         "webdev-react": 24.8
       }
     },
@@ -2333,8 +2333,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 29.3,
         "webdev": 33.9,
+        "webdev-html": 29.3,
         "webdev-react": 25.8
       }
     },
@@ -2350,8 +2350,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 31.9,
         "webdev": 33.4,
+        "webdev-html": 31.9,
         "webdev-react": 23.1
       }
     },
@@ -2367,8 +2367,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 26.7,
         "webdev": 30.8,
+        "webdev-html": 26.7,
         "webdev-react": 20.6
       }
     },
@@ -2384,8 +2384,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 29.7,
-        "webdev": 30.3
+        "webdev": 30.3,
+        "webdev-html": 29.7
       }
     },
     {
@@ -2400,8 +2400,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 34.4,
         "webdev": 29.2,
+        "webdev-html": 34.4,
         "webdev-react": 11.4
       }
     },
@@ -2417,8 +2417,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 26.8,
         "webdev": 27.0,
+        "webdev-html": 26.8,
         "webdev-react": 15.5
       }
     },
@@ -2434,8 +2434,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 26.1,
-        "webdev": 26.6
+        "webdev": 26.6,
+        "webdev-html": 26.1
       }
     },
     {
@@ -2450,8 +2450,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 29.9,
         "webdev": 25.4,
+        "webdev-html": 29.9,
         "webdev-react": 14.7
       }
     },
@@ -2467,8 +2467,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 24.2,
-        "webdev": 24.6
+        "webdev": 24.6,
+        "webdev-html": 24.2
       }
     },
     {
@@ -2483,10 +2483,10 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 25.6,
         "webdev": 24.5,
-        "webdev-react": 13.7,
-        "image_to_webdev": 11.2
+        "image_to_webdev": 11.2,
+        "webdev-html": 25.6,
+        "webdev-react": 13.7
       }
     },
     {
@@ -2501,8 +2501,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 29.6,
         "webdev": 24.1,
+        "webdev-html": 29.6,
         "webdev-react": 12.6
       }
     },
@@ -2518,8 +2518,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 22.5,
-        "webdev": 22.9
+        "webdev": 22.9,
+        "webdev-html": 22.5
       }
     },
     {
@@ -2534,8 +2534,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 27.5,
         "webdev": 22.8,
+        "webdev-html": 27.5,
         "webdev-react": 11.6
       }
     },
@@ -2551,8 +2551,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 22.6,
         "webdev": 22.6,
+        "webdev-html": 22.6,
         "webdev-react": 10.5
       }
     },
@@ -2568,8 +2568,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 19.6,
         "webdev": 22.0,
+        "webdev-html": 19.6,
         "webdev-react": 12.0
       }
     },
@@ -2585,9 +2585,9 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 20.9,
         "webdev": 21.4,
-        "image_to_webdev": 16.1
+        "image_to_webdev": 16.1,
+        "webdev-html": 20.9
       }
     },
     {
@@ -2602,9 +2602,9 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 20.2,
         "webdev": 20.6,
-        "image_to_webdev": 0.0
+        "image_to_webdev": 0.0,
+        "webdev-html": 20.2
       }
     },
     {
@@ -2619,8 +2619,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 18.9,
-        "webdev": 19.1
+        "webdev": 19.1,
+        "webdev-html": 18.9
       }
     },
     {
@@ -2635,8 +2635,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 17.9,
         "webdev": 16.3,
+        "webdev-html": 17.9,
         "webdev-react": 0.0
       }
     },
@@ -2652,8 +2652,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 16.8,
         "webdev": 16.1,
+        "webdev-html": 16.8,
         "webdev-react": 5.2
       }
     },
@@ -2669,8 +2669,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 15.6,
         "webdev": 12.9,
+        "webdev-html": 15.6,
         "webdev-react": 2.1
       }
     },
@@ -2686,8 +2686,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 12.1,
-        "webdev": 12.4
+        "webdev": 12.4,
+        "webdev-html": 12.1
       }
     },
     {
@@ -2702,8 +2702,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 11.2,
-        "webdev": 11.4
+        "webdev": 11.4,
+        "webdev-html": 11.2
       }
     },
     {
@@ -2718,8 +2718,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev-html": 0.0,
-        "webdev": 0.0
+        "webdev": 0.0,
+        "webdev-html": 0.0
       }
     }
   ]
