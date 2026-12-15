@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1797292689779,
+  "fetchedAt": 1797359408348,
   "resultDate": "2026-12-12",
   "entries": [
     {
@@ -19,7 +19,7 @@
       "name": "New",
       "vendor": "OpenAI",
       "score": 1385.5,
-      "index": 81.4,
+      "index": 83.4,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -29,7 +29,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1361.2,
-      "index": 78.8,
+      "index": 78.7,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -79,7 +79,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1276.3,
-      "index": 75.1,
+      "index": 75.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -139,7 +139,7 @@
       "name": "Gemini 4 Argon",
       "vendor": "Google",
       "score": 1227.3,
-      "index": 73.1,
+      "index": 73.0,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-argon"
@@ -289,7 +289,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1121.9,
-      "index": 63.4,
+      "index": 63.3,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -309,7 +309,7 @@
       "name": "Muse Wonder",
       "vendor": "Meta",
       "score": 1117.2,
-      "index": 68.9,
+      "index": 68.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-wonder"
@@ -319,7 +319,7 @@
       "name": "Claude Sonnet 5",
       "vendor": "Anthropic",
       "score": 1114.2,
-      "index": 62.8,
+      "index": 62.7,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-sonnet-5"
@@ -329,7 +329,7 @@
       "name": "Muse Spark 1.3",
       "vendor": "Meta",
       "score": 1112.3,
-      "index": 67.6,
+      "index": 67.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-spark-1-3"
@@ -359,7 +359,7 @@
       "name": "Grok 4.6",
       "vendor": "xAI",
       "score": 1103.1,
-      "index": 64.5,
+      "index": 64.4,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-6"
@@ -409,7 +409,7 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "score": 1097.1,
-      "index": 66.1,
+      "index": 66.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/deepseek-v4-1-flash-1017"
@@ -489,7 +489,7 @@
       "name": "DeepSeek V4 Pro",
       "vendor": "DeepSeek",
       "score": 1071.9,
-      "index": 59.6,
+      "index": 59.5,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/deepseek-v4-pro"
@@ -549,7 +549,7 @@
       "name": "Step 5 Preview",
       "vendor": "StepFun",
       "score": 1041.7,
-      "index": 61.0,
+      "index": 60.9,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/step-5-preview"
@@ -579,7 +579,7 @@
       "name": "Qwen3.8 27B",
       "vendor": "Alibaba",
       "score": 1034.8,
-      "index": 59.0,
+      "index": 58.9,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/qwen3-8-27b"
