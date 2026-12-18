@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1797543509013,
+  "fetchedAt": 1797563921991,
   "resultDate": "2026-12-15",
   "entries": [
     {
@@ -19,7 +19,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1361.4,
-      "index": 78.6,
+      "index": 78.7,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -29,7 +29,7 @@
       "name": "New",
       "vendor": "OpenAI",
       "score": 1339.8,
-      "index": 81.5,
+      "index": 81.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -39,7 +39,7 @@
       "name": "Gemini 4 Neon",
       "vendor": "Google",
       "score": 1330.8,
-      "index": 79.9,
+      "index": 80.0,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gemini-4-neon"
@@ -239,7 +239,7 @@
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
       "score": 1156.2,
-      "index": 69.9,
+      "index": 69.8,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/qwen4-max"
@@ -249,7 +249,7 @@
       "name": "Kimi K3.1 Pro",
       "vendor": "Moonshot AI",
       "score": 1154.9,
-      "index": 69.3,
+      "index": 69.2,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/kimi-k3-1-pro"
@@ -299,7 +299,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1118.5,
-      "index": 62.5,
+      "index": 62.4,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -399,7 +399,7 @@
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",
       "score": 1096.2,
-      "index": 60.4,
+      "index": 60.3,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-luna"
