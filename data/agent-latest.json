@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1797784350563,
+  "fetchedAt": 1797800184145,
   "resultDate": "2026-12-18",
   "entries": [
     {
@@ -69,7 +69,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1288.6,
-      "index": 74.2,
+      "index": 74.3,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -149,7 +149,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1233.0,
-      "index": 72.5,
+      "index": 72.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -159,7 +159,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1229.8,
-      "index": 67.4,
+      "index": 67.3,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -469,7 +469,7 @@
       "name": "MiMo-V2.6-Flash",
       "vendor": "Xiaomi",
       "score": 1090.5,
-      "index": 59.6,
+      "index": 59.5,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/mimo-v2-6-flash"
