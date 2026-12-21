@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1797822944118,
+  "fetchedAt": 1797861124532,
   "resultDate": "2026-12-18",
   "entries": [
     {
@@ -349,7 +349,7 @@
       "name": "Gemini 3.8 Flash",
       "vendor": "Google",
       "score": 1107.0,
-      "index": 65.5,
+      "index": 65.6,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-3-8-flash"
@@ -559,7 +559,7 @@
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",
       "score": 1049.7,
-      "index": 55.3,
+      "index": 55.4,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-luna"
@@ -579,7 +579,7 @@
       "name": "Gemini 3.7 Flash",
       "vendor": "Google",
       "score": 1048.4,
-      "index": 65.6,
+      "index": 65.7,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-3-7-flash"
