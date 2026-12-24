@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798117130028,
+  "fetchedAt": 1798150911003,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -199,7 +199,7 @@
       "name": "GPT-6.2 Sol",
       "vendor": "OpenAI",
       "score": 1222.1,
-      "index": 74.3,
+      "index": 74.2,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-2-sol"
@@ -259,7 +259,7 @@
       "name": "GPT-6 Sol",
       "vendor": "OpenAI",
       "score": 1175.6,
-      "index": 67.6,
+      "index": 67.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-sol"
@@ -319,7 +319,7 @@
       "name": "GPT-5.6 Sol",
       "vendor": "OpenAI",
       "score": 1147.4,
-      "index": 65.8,
+      "index": 65.9,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gpt-5-6-sol"
@@ -439,7 +439,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1101.4,
-      "index": 60.9,
+      "index": 60.8,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -559,7 +559,7 @@
       "name": "GLM 5.3 Flash",
       "vendor": "Zhipu AI",
       "score": 1068.0,
-      "index": 64.0,
+      "index": 64.2,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/glm-5-3-flash"
