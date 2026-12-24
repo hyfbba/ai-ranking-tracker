@@ -1,2895 +1,2917 @@
 {
   "board": "webdev",
   "source": "Hugging Face 官方数据集",
-  "fetchedAt": 1798064776608,
-  "resultDate": "2026-12-21",
+  "fetchedAt": 1798085648096,
+  "resultDate": "2026-12-23",
   "entries": [
     {
       "rank": 1,
       "name": "GPT-6.3 Astra",
       "vendor": "openai",
-      "score": 1939.5,
-      "scoreLower": 1921.2645973200829,
-      "scoreUpper": 1957.6442306227927,
-      "battles": 2222,
+      "score": 1938.4,
+      "scoreLower": 1920.2410759534314,
+      "scoreUpper": 1956.553936101387,
+      "battles": 2226,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 100.0,
+        "webdev-react": 100.0,
         "webdev-html": 100.0,
-        "webdev-react": 100.0
+        "webdev": 100.0
       }
     },
     {
       "rank": 2,
-      "name": "Claude Opus 5.5",
+      "name": "Claude Opus 5.6",
       "vendor": "anthropic",
-      "score": 1819.8,
-      "scoreLower": 1810.3709337518535,
-      "scoreUpper": 1829.3045673832712,
-      "battles": 6691,
+      "score": 1852.9,
+      "scoreLower": 1832.2345583077054,
+      "scoreUpper": 1873.5825314280246,
+      "battles": 1374,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 100.0,
-        "webdev": 86.2,
-        "webdev-html": 74.7,
-        "webdev-react": 87.6
+        "webdev-react": 91.2,
+        "webdev-html": 85.4,
+        "webdev": 90.1
       }
     },
     {
       "rank": 3,
-      "name": "Claude Fable 5.2",
+      "name": "Claude Opus 5.5",
       "vendor": "anthropic",
-      "score": 1817.2,
-      "scoreLower": 1805.2452579066326,
-      "scoreUpper": 1829.1924968508783,
-      "battles": 3651,
-      "license": "Proprietary",
-      "effort": "xHigh",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 85.9,
-        "webdev-html": 75.0,
-        "webdev-react": 88.3
-      }
-    },
-    {
-      "rank": 4,
-      "name": "GPT-6.2 Astra",
-      "vendor": "openai",
-      "score": 1780.2,
-      "scoreLower": 1769.7084800319694,
-      "scoreUpper": 1790.6882302128747,
-      "battles": 4526,
+      "score": 1819.5,
+      "scoreLower": 1810.095349491257,
+      "scoreUpper": 1828.9199622116107,
+      "battles": 6724,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 81.6,
-        "webdev-html": 83.7,
-        "webdev-react": 77.3
+        "webdev-react": 87.8,
+        "webdev-html": 74.5,
+        "image_to_webdev": 100.0,
+        "webdev": 86.2
+      }
+    },
+    {
+      "rank": 4,
+      "name": "Claude Fable 5.2",
+      "vendor": "anthropic",
+      "score": 1815.1,
+      "scoreLower": 1803.2704513103035,
+      "scoreUpper": 1826.906571467176,
+      "battles": 3696,
+      "license": "Proprietary",
+      "effort": "xHigh",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 88.3,
+        "webdev-html": 74.8,
+        "webdev": 85.7
       }
     },
     {
       "rank": 5,
       "name": "Kimi K3.2 Flash",
       "vendor": "moonshot",
-      "score": 1775.8,
-      "scoreLower": 1756.6597538332248,
-      "scoreUpper": 1794.9610925263214,
-      "battles": 1323,
+      "score": 1779.8,
+      "scoreLower": 1761.0693365462162,
+      "scoreUpper": 1798.504359799415,
+      "battles": 1421,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 81.1,
+        "webdev-react": 81.7,
         "webdev-html": 68.2,
-        "webdev-react": 80.9
+        "webdev": 81.7
       }
     },
     {
       "rank": 6,
-      "name": "Claude Sonnet 5.5",
-      "vendor": "anthropic",
-      "score": 1771.3,
-      "scoreLower": 1763.1210902688845,
-      "scoreUpper": 1779.4710700866872,
-      "battles": 8836,
+      "name": "GPT-6.2 Astra",
+      "vendor": "openai",
+      "score": 1779.4,
+      "scoreLower": 1768.8851481552556,
+      "scoreUpper": 1789.8614566980832,
+      "battles": 4516,
       "license": "Proprietary",
-      "effort": "xHigh",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 95.6,
-        "webdev": 80.6,
-        "webdev-html": 71.5,
-        "webdev-react": 81.6
+        "webdev-react": 77.5,
+        "webdev-html": 83.7,
+        "image_to_webdev": 96.2,
+        "webdev": 81.6
       }
     },
     {
       "rank": 7,
-      "name": "GPT-6 Astra",
-      "vendor": "openai",
-      "score": 1766.4,
-      "scoreLower": 1758.9689462543415,
-      "scoreUpper": 1773.825238817783,
-      "battles": 11390,
+      "name": "Claude Sonnet 5.5",
+      "vendor": "anthropic",
+      "score": 1770.9,
+      "scoreLower": 1762.7599980548807,
+      "scoreUpper": 1779.0612393825695,
+      "battles": 8872,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 90.2,
-        "webdev": 80.0,
-        "webdev-html": 77.1,
-        "webdev-react": 76.2
+        "webdev-react": 81.8,
+        "webdev-html": 71.5,
+        "image_to_webdev": 95.3,
+        "webdev": 80.6
       }
     },
     {
       "rank": 8,
-      "name": "Gemini 4 Neon",
-      "vendor": "google",
-      "score": 1761.3,
-      "scoreLower": 1751.7121647023941,
-      "scoreUpper": 1770.792677261747,
-      "battles": 5098,
+      "name": "GPT-6 Astra",
+      "vendor": "openai",
+      "score": 1765.9,
+      "scoreLower": 1758.4961190546865,
+      "scoreUpper": 1773.36152230903,
+      "battles": 11357,
       "license": "Proprietary",
-      "effort": "xHigh",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 79.4,
-        "webdev-html": 70.9,
-        "webdev-react": 78.5
+        "webdev-react": 76.4,
+        "webdev-html": 77.0,
+        "image_to_webdev": 89.4,
+        "webdev": 80.1
       }
     },
     {
       "rank": 9,
-      "name": "Gemini 4 Carbon",
+      "name": "Gemini 4 Neon",
       "vendor": "google",
-      "score": 1759.2,
-      "scoreLower": 1749.5342453329076,
-      "scoreUpper": 1768.8642335816867,
-      "battles": 5470,
-      "license": "Proprietary",
-      "effort": "High",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 79.2,
-        "webdev-html": 71.5,
-        "webdev-react": 77.3
-      }
-    },
-    {
-      "rank": 10,
-      "name": "Gemini Helium",
-      "vendor": "google",
-      "score": 1756.2,
-      "scoreLower": 1742.368340105652,
-      "scoreUpper": 1770.0117699541588,
-      "battles": 3109,
+      "score": 1761.7,
+      "scoreLower": 1752.1986951174613,
+      "scoreUpper": 1771.1778152522002,
+      "battles": 5166,
       "license": "Proprietary",
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 78.8,
-        "webdev-html": 76.9,
-        "webdev-react": 75.9
+        "webdev-react": 78.8,
+        "webdev-html": 71.1,
+        "webdev": 79.6
+      }
+    },
+    {
+      "rank": 10,
+      "name": "Gemini 4 Carbon",
+      "vendor": "google",
+      "score": 1758.4,
+      "scoreLower": 1748.8373078270333,
+      "scoreUpper": 1767.9740034315546,
+      "battles": 5538,
+      "license": "Proprietary",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 77.5,
+        "webdev-html": 71.3,
+        "webdev": 79.2
       }
     },
     {
       "rank": 11,
-      "name": "GPT-6.2 Sol",
-      "vendor": "openai",
-      "score": 1755.7,
-      "scoreLower": 1745.3617751850716,
-      "scoreUpper": 1766.122431049138,
-      "battles": 4552,
+      "name": "Gemini Helium",
+      "vendor": "google",
+      "score": 1755.9,
+      "scoreLower": 1742.131861276794,
+      "scoreUpper": 1769.7192109169391,
+      "battles": 3114,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 78.8,
-        "webdev-html": 80.8,
-        "webdev-react": 75.1
+        "webdev-react": 76.1,
+        "webdev-html": 76.7,
+        "webdev": 78.9
       }
     },
     {
       "rank": 12,
-      "name": "GPT-6.1 Sol",
+      "name": "GPT-6.2 Sol",
       "vendor": "openai",
-      "score": 1750.0,
-      "scoreLower": 1741.8854748486724,
-      "scoreUpper": 1758.2096051671747,
-      "battles": 8443,
+      "score": 1755.6,
+      "scoreLower": 1745.2751613237983,
+      "scoreUpper": 1765.9920040507527,
+      "battles": 4559,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 86.3,
-        "webdev": 78.1,
-        "webdev-html": 76.8,
-        "webdev-react": 74.2
+        "webdev-react": 75.4,
+        "webdev-html": 80.7,
+        "image_to_webdev": 89.5,
+        "webdev": 78.9
       }
     },
     {
       "rank": 13,
-      "name": "MAI-Code-2.1",
-      "vendor": "microsoft-ai",
-      "score": 1745.3,
-      "scoreLower": 1724.9034177229096,
-      "scoreUpper": 1765.790705477094,
-      "battles": 1017,
+      "name": "GPT-6.1 Sol",
+      "vendor": "openai",
+      "score": 1750.1,
+      "scoreLower": 1741.904353779039,
+      "scoreUpper": 1758.2304797251254,
+      "battles": 8429,
       "license": "Proprietary",
-      "effort": null,
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 77.6,
-        "webdev-html": 67.7,
-        "webdev-react": 74.3
+        "webdev-react": 74.5,
+        "webdev-html": 76.7,
+        "image_to_webdev": 86.2,
+        "webdev": 78.2
       }
     },
     {
       "rank": 14,
       "name": "Claude Fable 5.1",
       "vendor": "anthropic",
-      "score": 1743.7,
-      "scoreLower": 1736.6120442599863,
-      "scoreUpper": 1750.693306488859,
-      "battles": 12381,
+      "score": 1742.3,
+      "scoreLower": 1735.2577970197572,
+      "scoreUpper": 1749.2769821745032,
+      "battles": 12397,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 91.6,
-        "webdev": 77.4,
-        "webdev-html": 65.0,
-        "webdev-react": 77.7
+        "webdev-react": 77.8,
+        "webdev-html": 64.9,
+        "image_to_webdev": 90.4,
+        "webdev": 77.3
       }
     },
     {
       "rank": 15,
-      "name": "Qwen4-Max",
-      "vendor": "alibaba",
-      "score": 1736.6,
-      "scoreLower": 1724.9083645161554,
-      "scoreUpper": 1748.2707600954877,
-      "battles": 3177,
-      "license": "Proprietary",
-      "effort": "xHigh",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 81.6,
-        "webdev": 76.6,
-        "webdev-html": 70.9,
-        "webdev-react": 74.8
-      }
-    },
-    {
-      "rank": 16,
-      "name": "MiniMax-M4",
-      "vendor": "minimax",
-      "score": 1732.2,
-      "scoreLower": 1720.2580516085427,
-      "scoreUpper": 1744.2225345601878,
-      "battles": 3000,
+      "name": "MAI-Code-2.1",
+      "vendor": "microsoft-ai",
+      "score": 1741.6,
+      "scoreLower": 1722.062209519957,
+      "scoreUpper": 1761.1439313826313,
+      "battles": 1089,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 76.1,
-        "webdev-html": 69.1,
-        "webdev-react": 75.3
+        "webdev-react": 74.5,
+        "webdev-html": 66.9,
+        "webdev": 77.2
       }
     },
     {
-      "rank": 17,
-      "name": "Muse Wonder Full",
-      "vendor": "meta",
-      "score": 1722.4,
-      "scoreLower": 1707.9561449650969,
-      "scoreUpper": 1736.9403449918163,
-      "battles": 2024,
-      "license": "Proprietary",
-      "effort": "Max",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 74.9,
-        "webdev-html": 68.2,
-        "webdev-react": 71.9
-      }
-    },
-    {
-      "rank": 18,
-      "name": "DeepSeek-V4.1-Flash-20261214",
-      "vendor": "deepseek",
-      "score": 1705.3,
-      "scoreLower": 1694.0822068968514,
-      "scoreUpper": 1716.5438465267093,
-      "battles": 4743,
-      "license": "MIT",
-      "effort": "Max",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 72.9,
-        "webdev-html": 68.0,
-        "webdev-react": 71.9
-      }
-    },
-    {
-      "rank": 19,
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "google",
-      "score": 1697.8,
-      "scoreLower": 1687.9962372014643,
-      "scoreUpper": 1707.51824899432,
-      "battles": 4667,
+      "rank": 16,
+      "name": "Qwen4-Max",
+      "vendor": "alibaba",
+      "score": 1735.9,
+      "scoreLower": 1724.3136848751274,
+      "scoreUpper": 1747.3948561382836,
+      "battles": 3251,
       "license": "Proprietary",
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 72.1,
-        "webdev-html": 66.1,
-        "webdev-react": 69.8
+        "webdev-react": 74.9,
+        "webdev-html": 70.8,
+        "image_to_webdev": 82.0,
+        "webdev": 76.6
+      }
+    },
+    {
+      "rank": 17,
+      "name": "MiniMax-M4",
+      "vendor": "minimax",
+      "score": 1731.7,
+      "scoreLower": 1719.8426414833293,
+      "scoreUpper": 1743.5092676010113,
+      "battles": 3070,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 75.3,
+        "webdev-html": 69.4,
+        "image_to_webdev": 85.7,
+        "webdev": 76.1
+      }
+    },
+    {
+      "rank": 18,
+      "name": "Muse Wonder Full",
+      "vendor": "meta",
+      "score": 1722.2,
+      "scoreLower": 1707.7396025806806,
+      "scoreUpper": 1736.7448325108867,
+      "battles": 2021,
+      "license": "Proprietary",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 72.2,
+        "webdev-html": 68.2,
+        "webdev": 75.0
+      }
+    },
+    {
+      "rank": 19,
+      "name": "DeepSeek-V4.1-Flash-20261214",
+      "vendor": "deepseek",
+      "score": 1700.8,
+      "scoreLower": 1690.5031270872882,
+      "scoreUpper": 1711.1961794222334,
+      "battles": 5538,
+      "license": "MIT",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 71.6,
+        "webdev-html": 67.1,
+        "webdev": 72.5
       }
     },
     {
       "rank": 20,
-      "name": "GPT-6.1 Terra",
-      "vendor": "openai",
-      "score": 1694.4,
-      "scoreLower": 1686.1881490839387,
-      "scoreUpper": 1702.6163228667524,
-      "battles": 7557,
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "google",
+      "score": 1696.7,
+      "scoreLower": 1686.9677437084997,
+      "scoreUpper": 1706.3684841285663,
+      "battles": 4712,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 83.2,
-        "webdev": 71.7,
-        "webdev-html": 69.9,
-        "webdev-react": 65.7
+        "webdev-react": 70.0,
+        "webdev-html": 66.1,
+        "webdev": 72.0
       }
     },
     {
       "rank": 21,
-      "name": "GLM-5.4",
-      "vendor": "zai",
-      "score": 1692.3,
-      "scoreLower": 1681.8716895338093,
-      "scoreUpper": 1702.647110539307,
-      "battles": 3804,
+      "name": "GPT-6.1 Terra",
+      "vendor": "openai",
+      "score": 1693.9,
+      "scoreLower": 1685.6749953711565,
+      "scoreUpper": 1702.0989632962323,
+      "battles": 7547,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 71.4,
-        "webdev-html": 62.9,
-        "webdev-react": 71.5
+        "webdev-react": 66.0,
+        "webdev-html": 69.8,
+        "image_to_webdev": 81.5,
+        "webdev": 71.7
       }
     },
     {
       "rank": 22,
       "name": "Claude Opus 5",
       "vendor": "anthropic",
-      "score": 1692.1,
-      "scoreLower": 1685.9685468937091,
-      "scoreUpper": 1698.1509466872808,
-      "battles": 19340,
+      "score": 1691.9,
+      "scoreLower": 1685.7837271615008,
+      "scoreUpper": 1697.9753387646156,
+      "battles": 19297,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 79.0,
-        "webdev": 71.4,
+        "webdev-react": 68.8,
         "webdev-html": 64.5,
-        "webdev-react": 68.5
+        "image_to_webdev": 78.4,
+        "webdev": 71.5
       }
     },
     {
       "rank": 23,
-      "name": "Gemini 4 Argon",
-      "vendor": "google",
-      "score": 1684.2,
-      "scoreLower": 1676.2688840124092,
-      "scoreUpper": 1692.1963099328605,
-      "battles": 7984,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "GLM-5.4",
+      "vendor": "zai",
+      "score": 1691.7,
+      "scoreLower": 1681.4288383718208,
+      "scoreUpper": 1702.0478138995527,
+      "battles": 3872,
+      "license": "GLM-5.4 License",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 70.5,
-        "webdev-html": 66.6,
-        "webdev-react": 66.8
+        "webdev-react": 71.7,
+        "webdev-html": 63.0,
+        "image_to_webdev": 73.6,
+        "webdev": 71.5
       }
     },
     {
       "rank": 24,
-      "name": "Kimi K3.1 Pro",
-      "vendor": "moonshot",
-      "score": 1681.1,
-      "scoreLower": 1673.171315376088,
-      "scoreUpper": 1689.0539967232826,
-      "battles": 8094,
-      "license": "Kimi K3.1 Pro License",
-      "effort": "Max",
+      "name": "Gemini 4 Argon",
+      "vendor": "google",
+      "score": 1684.1,
+      "scoreLower": 1676.169563483813,
+      "scoreUpper": 1692.0987730508282,
+      "battles": 7960,
+      "license": "Proprietary",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 72.5,
-        "webdev": 70.2,
-        "webdev-html": 63.4,
-        "webdev-react": 66.4
+        "webdev-react": 67.1,
+        "webdev-html": 66.6,
+        "webdev": 70.6
       }
     },
     {
       "rank": 25,
-      "name": "GPT-6 Sol",
-      "vendor": "openai",
-      "score": 1673.1,
-      "scoreLower": 1665.9298527557535,
-      "scoreUpper": 1680.2532548423478,
-      "battles": 10424,
-      "license": "Proprietary",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "moonshot",
+      "score": 1681.6,
+      "scoreLower": 1673.6422080969323,
+      "scoreUpper": 1689.4856582340144,
+      "battles": 8149,
+      "license": "Kimi K3.1 Pro License",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 78.5,
-        "webdev": 69.2,
-        "webdev-html": 64.8,
-        "webdev-react": 64.1
+        "webdev-react": 66.8,
+        "webdev-html": 63.4,
+        "image_to_webdev": 72.6,
+        "webdev": 70.3
       }
     },
     {
       "rank": 26,
-      "name": "Seed-2.2-turbo",
-      "vendor": "bytedance",
-      "score": 1672.5,
-      "scoreLower": 1657.9960493169542,
-      "scoreUpper": 1686.9474066873208,
-      "battles": 1848,
+      "name": "GPT-6 Sol",
+      "vendor": "openai",
+      "score": 1673.8,
+      "scoreLower": 1666.6025445863802,
+      "scoreUpper": 1680.9437437826473,
+      "battles": 10368,
       "license": "Proprietary",
-      "effort": null,
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 69.2,
-        "webdev-html": 59.2,
-        "webdev-react": 65.4
+        "webdev-react": 64.6,
+        "webdev-html": 64.7,
+        "image_to_webdev": 78.3,
+        "webdev": 69.4
       }
     },
     {
       "rank": 27,
-      "name": "Qwen3.8-Max",
-      "vendor": "alibaba",
-      "score": 1670.8,
-      "scoreLower": 1658.6190719397932,
-      "scoreUpper": 1682.9325094983515,
-      "battles": 3333,
+      "name": "Seed-2.2-turbo",
+      "vendor": "bytedance",
+      "score": 1671.2,
+      "scoreLower": 1656.9376931913516,
+      "scoreUpper": 1685.4646519722273,
+      "battles": 1905,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 69.0,
-        "webdev": 69.0,
-        "webdev-html": 58.5,
-        "webdev-react": 64.5
+        "webdev-react": 65.5,
+        "webdev-html": 58.9,
+        "webdev": 69.1
       }
     },
     {
       "rank": 28,
-      "name": "Qwen3.8-Max (0902)",
+      "name": "Qwen3.8-Max",
       "vendor": "alibaba",
-      "score": 1667.8,
-      "scoreLower": 1662.7222501921947,
-      "scoreUpper": 1672.8759983061163,
-      "battles": 34938,
+      "score": 1670.7,
+      "scoreLower": 1658.537651902302,
+      "scoreUpper": 1682.8484859844375,
+      "battles": 3334,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 73.9,
-        "webdev": 68.6,
-        "webdev-html": 61.2,
-        "webdev-react": 65.0
+        "webdev-react": 64.8,
+        "webdev-html": 58.5,
+        "image_to_webdev": 68.4,
+        "webdev": 69.0
       }
     },
     {
       "rank": 29,
-      "name": "Kimi K3",
-      "vendor": "moonshot",
-      "score": 1659.4,
-      "scoreLower": 1653.9842092278432,
-      "scoreUpper": 1664.7526155827954,
-      "battles": 25248,
-      "license": "Kimi K3 license",
-      "effort": "Max",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 62.9,
-        "webdev": 67.6,
-        "webdev-html": 60.4,
-        "webdev-react": 63.7
-      }
-    },
-    {
-      "rank": 30,
-      "name": "DeepSeek-V4.1-Flash-20261017",
-      "vendor": "deepseek",
-      "score": 1656.7,
-      "scoreLower": 1651.2130618938659,
-      "scoreUpper": 1662.285560885466,
-      "battles": 25690,
-      "license": "MIT",
-      "effort": "Max",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 67.8,
-        "webdev": 67.3,
-        "webdev-html": 64.0,
-        "webdev-react": 63.5
-      }
-    },
-    {
-      "rank": 31,
-      "name": "Mistral 5 Flash (max)",
-      "vendor": "mistral",
-      "score": 1656.4,
-      "scoreLower": 1642.0230612217943,
-      "scoreUpper": 1670.8567535499728,
-      "battles": 2188,
-      "license": "Mistral Ecosystem Open-Weight 5",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 67.3,
-        "webdev-html": 61.4,
-        "webdev-react": 64.3
-      }
-    },
-    {
-      "rank": 32,
-      "name": "Hy4",
-      "vendor": "tencent",
-      "score": 1652.0,
-      "scoreLower": 1643.3902094232399,
-      "scoreUpper": 1660.6580247596976,
-      "battles": 6176,
+      "name": "Qwen3.8-Max (0902)",
+      "vendor": "alibaba",
+      "score": 1667.3,
+      "scoreLower": 1662.2303488792045,
+      "scoreUpper": 1672.2717831684445,
+      "battles": 35485,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 70.0,
-        "webdev": 66.8,
-        "webdev-html": 61.4,
-        "webdev-react": 62.7
+        "webdev-react": 65.3,
+        "webdev-html": 61.2,
+        "image_to_webdev": 73.4,
+        "webdev": 68.6
+      }
+    },
+    {
+      "rank": 30,
+      "name": "Kimi K3",
+      "vendor": "moonshot",
+      "score": 1659.4,
+      "scoreLower": 1654.0776678638035,
+      "scoreUpper": 1664.820452062222,
+      "battles": 25287,
+      "license": "Kimi K3 license",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 64.1,
+        "webdev-html": 60.3,
+        "image_to_webdev": 62.7,
+        "webdev": 67.7
+      }
+    },
+    {
+      "rank": 31,
+      "name": "DeepSeek-V4.1-Flash-20261017",
+      "vendor": "deepseek",
+      "score": 1656.9,
+      "scoreLower": 1651.3137636203746,
+      "scoreUpper": 1662.3870034719394,
+      "battles": 25621,
+      "license": "MIT",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 63.9,
+        "webdev-html": 64.0,
+        "image_to_webdev": 66.1,
+        "webdev": 67.4
+      }
+    },
+    {
+      "rank": 32,
+      "name": "Mistral 5 Flash (max)",
+      "vendor": "mistral",
+      "score": 1656.7,
+      "scoreLower": 1642.5035518916866,
+      "scoreUpper": 1670.875292568806,
+      "battles": 2290,
+      "license": "Mistral Ecosystem Open-Weight 5",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 64.7,
+        "webdev-html": 61.2,
+        "webdev": 67.4
       }
     },
     {
       "rank": 33,
       "name": "Muse Ember 1.1",
       "vendor": "meta",
-      "score": 1651.9,
-      "scoreLower": 1640.7374478454058,
-      "scoreUpper": 1663.0670493769976,
-      "battles": 3320,
+      "score": 1652.5,
+      "scoreLower": 1641.3452582334726,
+      "scoreUpper": 1663.571966888956,
+      "battles": 3378,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 66.8,
-        "webdev-html": 63.9,
-        "webdev-react": 61.8
+        "webdev-react": 62.3,
+        "webdev-html": 63.7,
+        "webdev": 66.9
       }
     },
     {
       "rank": 34,
-      "name": "Muse Spark 1.3",
-      "vendor": "meta",
-      "score": 1651.0,
-      "scoreLower": 1644.7997584719656,
-      "scoreUpper": 1657.2193749800372,
-      "battles": 15783,
+      "name": "Hy4",
+      "vendor": "tencent",
+      "score": 1651.9,
+      "scoreLower": 1643.3269049293017,
+      "scoreUpper": 1660.5436592356955,
+      "battles": 6232,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 72.9,
-        "webdev": 66.7,
-        "webdev-html": 61.1,
-        "webdev-react": 62.7
+        "webdev-react": 63.1,
+        "webdev-html": 61.2,
+        "image_to_webdev": 69.3,
+        "webdev": 66.9
       }
     },
     {
       "rank": 35,
-      "name": "Muse Wonder",
+      "name": "Muse Spark 1.3",
       "vendor": "meta",
-      "score": 1643.1,
-      "scoreLower": 1635.5220317824887,
-      "scoreUpper": 1650.61970266254,
-      "battles": 8936,
+      "score": 1650.9,
+      "scoreLower": 1644.7189612679795,
+      "scoreUpper": 1657.1014343481233,
+      "battles": 15806,
       "license": "Proprietary",
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 65.8,
-        "webdev-html": 60.1,
-        "webdev-react": 61.4
+        "webdev-react": 63.1,
+        "webdev-html": 61.1,
+        "image_to_webdev": 72.1,
+        "webdev": 66.7
       }
     },
     {
       "rank": 36,
-      "name": "Inkling 2 Small",
-      "vendor": "thinky",
-      "score": 1639.3,
-      "scoreLower": 1621.667530479,
-      "scoreUpper": 1656.8787993416913,
-      "battles": 1223,
-      "license": "Apache 2.0",
-      "effort": null,
+      "name": "Muse Wonder",
+      "vendor": "meta",
+      "score": 1644.1,
+      "scoreLower": 1636.599989991601,
+      "scoreUpper": 1651.6650881130404,
+      "battles": 9007,
+      "license": "Proprietary",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 62.6,
-        "webdev": 65.3,
-        "webdev-html": 58.7,
-        "webdev-react": 61.1
+        "webdev-react": 62.0,
+        "webdev-html": 59.9,
+        "webdev": 66.0
       }
     },
     {
       "rank": 37,
       "name": "Grok 4.7",
       "vendor": "xai",
-      "score": 1639.3,
-      "scoreLower": 1632.3334019576687,
-      "scoreUpper": 1646.197631239767,
-      "battles": 11356,
+      "score": 1640.7,
+      "scoreLower": 1633.8122688683407,
+      "scoreUpper": 1647.6735491146533,
+      "battles": 11396,
       "license": "Proprietary",
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 64.1,
-        "webdev": 65.3,
+        "webdev-react": 62.8,
         "webdev-html": 58.3,
-        "webdev-react": 62.4
+        "image_to_webdev": 63.4,
+        "webdev": 65.6
       }
     },
     {
       "rank": 38,
-      "name": "MiMo-V2.6-Flash",
-      "vendor": "xiaomi",
-      "score": 1635.5,
-      "scoreLower": 1628.6360054024249,
-      "scoreUpper": 1642.3712087601475,
-      "battles": 11865,
-      "license": "MIT",
+      "name": "Inkling 2 Small",
+      "vendor": "thinky",
+      "score": 1638.7,
+      "scoreLower": 1621.0921843683113,
+      "scoreUpper": 1656.2206413484855,
+      "battles": 1224,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 64.1,
-        "webdev": 64.9,
-        "webdev-html": 59.9,
-        "webdev-react": 60.9
+        "webdev-react": 61.4,
+        "webdev-html": 58.7,
+        "image_to_webdev": 60.9,
+        "webdev": 65.3
       }
     },
     {
       "rank": 39,
-      "name": "Hy4 preview",
-      "vendor": "tencent",
-      "score": 1631.4,
-      "scoreLower": 1621.5503908892374,
-      "scoreUpper": 1641.189002538672,
-      "battles": 4539,
-      "license": "Apache 2.0",
+      "name": "MiMo-V2.6-Flash",
+      "vendor": "xiaomi",
+      "score": 1635.7,
+      "scoreLower": 1628.8255814100671,
+      "scoreUpper": 1642.5442343462196,
+      "battles": 11915,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 64.4,
-        "webdev-html": 58.2,
-        "webdev-react": 61.1
+        "webdev-react": 61.3,
+        "webdev-html": 59.9,
+        "image_to_webdev": 63.5,
+        "webdev": 65.0
       }
     },
     {
       "rank": 40,
-      "name": "Qwen3.8-Flash-Next",
-      "vendor": "alibaba",
-      "score": 1627.6,
-      "scoreLower": 1621.1567070731062,
-      "scoreUpper": 1634.0624374541803,
-      "battles": 14290,
-      "license": "qwen-community-1.0",
+      "name": "Hy4 preview",
+      "vendor": "tencent",
+      "score": 1631.0,
+      "scoreLower": 1621.1532666906332,
+      "scoreUpper": 1640.8054573975433,
+      "battles": 4527,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 64.0,
-        "webdev-html": 55.2,
-        "webdev-react": 61.6
+        "webdev-react": 61.4,
+        "webdev-html": 58.1,
+        "webdev": 64.4
       }
     },
     {
       "rank": 41,
-      "name": "Claude Fable 5",
-      "vendor": "anthropic",
-      "score": 1625.6,
-      "scoreLower": 1619.6053410513682,
-      "scoreUpper": 1631.5644618809115,
-      "battles": 16738,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "Qwen3.8-Flash-Next",
+      "vendor": "alibaba",
+      "score": 1627.6,
+      "scoreLower": 1621.1684552276051,
+      "scoreUpper": 1634.040393058645,
+      "battles": 14337,
+      "license": "qwen-community-1.0",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 70.0,
-        "webdev": 63.7,
-        "webdev-html": 61.1,
-        "webdev-react": 58.7
+        "webdev-react": 61.9,
+        "webdev-html": 55.2,
+        "webdev": 64.1
       }
     },
     {
       "rank": 42,
-      "name": "MiMo-V2.6-Pro",
-      "vendor": "xiaomi",
-      "score": 1624.2,
-      "scoreLower": 1617.5446558095005,
-      "scoreUpper": 1630.8023011014375,
-      "battles": 13255,
-      "license": "MIT",
-      "effort": null,
+      "name": "Claude Fable 5",
+      "vendor": "anthropic",
+      "score": 1625.4,
+      "scoreLower": 1619.4158150630801,
+      "scoreUpper": 1631.3789807666926,
+      "battles": 16693,
+      "license": "Proprietary",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 65.1,
-        "webdev": 63.6,
-        "webdev-html": 58.5,
-        "webdev-react": 59.4
+        "webdev-react": 59.1,
+        "webdev-html": 61.1,
+        "image_to_webdev": 69.4,
+        "webdev": 63.8
       }
     },
     {
       "rank": 43,
-      "name": "GLM-5.3",
-      "vendor": "zai",
-      "score": 1620.7,
-      "scoreLower": 1614.5419032724885,
-      "scoreUpper": 1626.8616413790733,
-      "battles": 16093,
+      "name": "MiMo-V2.6-Pro",
+      "vendor": "xiaomi",
+      "score": 1624.6,
+      "scoreLower": 1618.0412178876682,
+      "scoreUpper": 1631.230429219262,
+      "battles": 13389,
       "license": "MIT",
-      "effort": "Max",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 63.2,
-        "webdev-html": 55.8,
-        "webdev-react": 59.6
+        "webdev-react": 59.8,
+        "webdev-html": 58.4,
+        "image_to_webdev": 64.6,
+        "webdev": 63.7
       }
     },
     {
       "rank": 44,
-      "name": "Grok 4.6",
-      "vendor": "xai",
-      "score": 1618.4,
-      "scoreLower": 1611.5122510335214,
-      "scoreUpper": 1625.3419805924082,
-      "battles": 12011,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "GLM-5.3",
+      "vendor": "zai",
+      "score": 1620.0,
+      "scoreLower": 1613.8062220985867,
+      "scoreUpper": 1626.1066837007756,
+      "battles": 16099,
+      "license": "MIT",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 67.6,
-        "webdev": 62.9,
-        "webdev-html": 55.5,
-        "webdev-react": 58.8
+        "webdev-react": 59.9,
+        "webdev-html": 55.7,
+        "webdev": 63.2
       }
     },
     {
       "rank": 45,
-      "name": "Ernie 5.5 Flash Preview",
-      "vendor": "baidu",
-      "score": 1616.8,
-      "scoreLower": 1599.9018738205582,
-      "scoreUpper": 1633.765981295497,
-      "battles": 1352,
-      "license": "Apache 2.0",
-      "effort": null,
+      "name": "Grok 4.6",
+      "vendor": "xai",
+      "score": 1618.8,
+      "scoreLower": 1611.843188748332,
+      "scoreUpper": 1625.6897840940842,
+      "battles": 11965,
+      "license": "Proprietary",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 62.7,
-        "webdev-html": 49.7,
-        "webdev-react": 58.7
+        "webdev-react": 59.2,
+        "webdev-html": 55.4,
+        "image_to_webdev": 66.5,
+        "webdev": 63.0
       }
     },
     {
       "rank": 46,
-      "name": "GPT-5.6 Sol (xHigh, Codex Harness)",
-      "vendor": "openai",
-      "score": 1615.5,
-      "scoreLower": 1609.799255300787,
-      "scoreUpper": 1621.2249367910922,
-      "battles": 18662,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 67.0,
-        "webdev": 62.6,
-        "webdev-html": 57.0,
-        "webdev-react": 57.1
-      }
-    },
-    {
-      "rank": 47,
-      "name": "Ergo",
-      "vendor": "amazon",
-      "score": 1614.2,
-      "scoreLower": 1601.5365054207014,
-      "scoreUpper": 1626.8501540841503,
-      "battles": 2456,
-      "license": "Amazon Ergo Open-Weights License",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 62.4,
-        "webdev-html": 54.6,
-        "webdev-react": 59.1
-      }
-    },
-    {
-      "rank": 48,
-      "name": "GLM-5.3-Flash",
-      "vendor": "zai",
-      "score": 1612.2,
-      "scoreLower": 1606.5249829776576,
-      "scoreUpper": 1617.9077079318859,
-      "battles": 27545,
-      "license": "MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 62.3,
-        "webdev": 62.2,
-        "webdev-html": 53.8,
-        "webdev-react": 58.6
-      }
-    },
-    {
-      "rank": 49,
-      "name": "GLM-5.2",
-      "vendor": "zai",
-      "score": 1608.1,
-      "scoreLower": 1602.2137797794758,
-      "scoreUpper": 1613.9707055156282,
-      "battles": 17723,
-      "license": "MIT",
-      "effort": "Max",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 61.7,
-        "webdev-html": 52.2,
-        "webdev-react": 57.5
-      }
-    },
-    {
-      "rank": 50,
-      "name": "Mistral 5 Nano (max)",
-      "vendor": "mistral",
-      "score": 1605.6,
-      "scoreLower": 1591.0907215005118,
-      "scoreUpper": 1620.1191226217466,
-      "battles": 2203,
-      "license": "Mistral Ecosystem Open-Weight 5",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 61.4,
-        "webdev-html": 56.5,
-        "webdev-react": 58.0
-      }
-    },
-    {
-      "rank": 51,
-      "name": "U2 Flash",
-      "vendor": "unisound",
-      "score": 1603.9,
-      "scoreLower": 1587.3823598501804,
-      "scoreUpper": 1620.4636611839837,
-      "battles": 1476,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 61.2,
-        "webdev-html": 57.1,
-        "webdev-react": 56.2
-      }
-    },
-    {
-      "rank": 52,
-      "name": "Claude Haiku 5.5",
-      "vendor": "anthropic",
-      "score": 1595.1,
-      "scoreLower": 1588.5848075061454,
-      "scoreUpper": 1601.669736873644,
-      "battles": 13489,
-      "license": "Proprietary",
-      "effort": "High",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 60.2,
-        "webdev-html": 52.2,
-        "webdev-react": 57.0
-      }
-    },
-    {
-      "rank": 53,
-      "name": "Qwen3.8-27B",
-      "vendor": "alibaba",
-      "score": 1590.5,
-      "scoreLower": 1584.7911882457665,
-      "scoreUpper": 1596.301140757871,
-      "battles": 23264,
+      "name": "Ernie 5.5 Flash Preview",
+      "vendor": "baidu",
+      "score": 1617.0,
+      "scoreLower": 1600.0096605344706,
+      "scoreUpper": 1633.9487318860533,
+      "battles": 1345,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 60.2,
-        "webdev": 59.7,
-        "webdev-html": 52.6,
-        "webdev-react": 54.3
+        "webdev-react": 59.1,
+        "webdev-html": 49.7,
+        "webdev": 62.8
+      }
+    },
+    {
+      "rank": 47,
+      "name": "GPT-5.6 Sol (xHigh, Codex Harness)",
+      "vendor": "openai",
+      "score": 1615.4,
+      "scoreLower": 1609.7020117859452,
+      "scoreUpper": 1621.1391047874881,
+      "battles": 18619,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 57.4,
+        "webdev-html": 57.0,
+        "image_to_webdev": 66.3,
+        "webdev": 62.6
+      }
+    },
+    {
+      "rank": 48,
+      "name": "Ergo",
+      "vendor": "amazon",
+      "score": 1614.1,
+      "scoreLower": 1601.6424614125972,
+      "scoreUpper": 1626.5224597575925,
+      "battles": 2549,
+      "license": "Amazon Ergo Open-Weights License",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 59.4,
+        "webdev-html": 54.6,
+        "webdev": 62.5
+      }
+    },
+    {
+      "rank": 49,
+      "name": "GLM-5.3-Flash",
+      "vendor": "zai",
+      "score": 1612.3,
+      "scoreLower": 1606.632750441564,
+      "scoreUpper": 1617.996945466558,
+      "battles": 27635,
+      "license": "MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 59.0,
+        "webdev-html": 53.9,
+        "image_to_webdev": 61.9,
+        "webdev": 62.3
+      }
+    },
+    {
+      "rank": 50,
+      "name": "GLM-5.2",
+      "vendor": "zai",
+      "score": 1608.1,
+      "scoreLower": 1602.2184261587558,
+      "scoreUpper": 1613.9806571945196,
+      "battles": 17701,
+      "license": "MIT",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 57.8,
+        "webdev-html": 52.2,
+        "webdev": 61.8
+      }
+    },
+    {
+      "rank": 51,
+      "name": "Mistral 5 Nano (max)",
+      "vendor": "mistral",
+      "score": 1607.1,
+      "scoreLower": 1592.8796603868736,
+      "scoreUpper": 1621.2260414127686,
+      "battles": 2320,
+      "license": "Mistral Ecosystem Open-Weight 5",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 58.5,
+        "webdev-html": 56.7,
+        "webdev": 61.7
+      }
+    },
+    {
+      "rank": 52,
+      "name": "U2 Flash",
+      "vendor": "unisound",
+      "score": 1603.6,
+      "scoreLower": 1587.0608577443982,
+      "scoreUpper": 1620.116679802301,
+      "battles": 1475,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 56.5,
+        "webdev-html": 57.1,
+        "webdev": 61.3
+      }
+    },
+    {
+      "rank": 53,
+      "name": "Claude Haiku 5.5",
+      "vendor": "anthropic",
+      "score": 1594.8,
+      "scoreLower": 1588.3441154336801,
+      "scoreUpper": 1601.341291436057,
+      "battles": 13828,
+      "license": "Proprietary",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 57.3,
+        "webdev-html": 52.1,
+        "webdev": 60.3
       }
     },
     {
       "rank": 54,
-      "name": "Gemini 3.7 Flash",
-      "vendor": "google",
-      "score": 1589.3,
-      "scoreLower": 1582.847049958913,
-      "scoreUpper": 1595.756624244414,
-      "battles": 14381,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "Qwen3.8-27B",
+      "vendor": "alibaba",
+      "score": 1590.5,
+      "scoreLower": 1584.7683089669126,
+      "scoreUpper": 1596.2864028948434,
+      "battles": 23192,
+      "license": "Apache 2.0",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 65.8,
-        "webdev": 59.5,
-        "webdev-html": 55.1,
-        "webdev-react": 53.0
+        "webdev-react": 54.7,
+        "webdev-html": 52.6,
+        "image_to_webdev": 59.7,
+        "webdev": 59.8
       }
     },
     {
       "rank": 55,
-      "name": "Gemini 3.8 Flash",
+      "name": "Gemini 3.7 Flash",
       "vendor": "google",
-      "score": 1584.6,
-      "scoreLower": 1578.5913856728648,
-      "scoreUpper": 1590.5847499920856,
-      "battles": 17444,
+      "score": 1589.5,
+      "scoreLower": 1582.9965223878216,
+      "scoreUpper": 1595.9120994745945,
+      "battles": 14328,
       "license": "Proprietary",
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 63.9,
-        "webdev": 59.0,
-        "webdev-html": 56.5,
-        "webdev-react": 52.0
+        "webdev-react": 53.5,
+        "webdev-html": 55.1,
+        "image_to_webdev": 65.4,
+        "webdev": 59.6
       }
     },
     {
       "rank": 56,
-      "name": "Muse Ember 1.0",
-      "vendor": "meta",
-      "score": 1582.6,
-      "scoreLower": 1576.7571653683226,
-      "scoreUpper": 1588.4777343407977,
-      "battles": 19407,
+      "name": "Gemini 3.8 Flash",
+      "vendor": "google",
+      "score": 1585.2,
+      "scoreLower": 1579.218850688489,
+      "scoreUpper": 1591.192715873604,
+      "battles": 17487,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 58.8,
-        "webdev-html": 54.6,
-        "webdev-react": 53.4
+        "webdev-react": 52.5,
+        "webdev-html": 56.5,
+        "image_to_webdev": 63.1,
+        "webdev": 59.1
       }
     },
     {
       "rank": 57,
+      "name": "Muse Ember 1.0",
+      "vendor": "meta",
+      "score": 1584.0,
+      "scoreLower": 1578.20568159116,
+      "scoreUpper": 1589.723695304362,
+      "battles": 20570,
+      "license": "Proprietary",
+      "effort": "Max",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 54.0,
+        "webdev-html": 54.7,
+        "image_to_webdev": 55.6,
+        "webdev": 59.0
+      }
+    },
+    {
+      "rank": 58,
       "name": "DeepSeek-V4-Flash",
       "vendor": "deepseek",
-      "score": 1582.1,
-      "scoreLower": 1572.6621060576617,
-      "scoreUpper": 1591.5250732531676,
+      "score": 1582.0,
+      "scoreLower": 1572.5760586052556,
+      "scoreUpper": 1591.4393939658266,
       "battles": 4775,
       "license": "MIT",
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 58.7,
+        "webdev-react": 53.4,
         "webdev-html": 51.1,
-        "webdev-react": 53.0
-      }
-    },
-    {
-      "rank": 58,
-      "name": "DeepSeek-V4-Pro (High, 20260813)",
-      "vendor": "deepseek",
-      "score": 1581.6,
-      "scoreLower": 1572.0361083425464,
-      "scoreUpper": 1591.1125367602012,
-      "battles": 4573,
-      "license": "MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 58.7,
-        "webdev-html": 52.0,
-        "webdev-react": 53.2
+        "webdev": 58.8
       }
     },
     {
       "rank": 59,
-      "name": "MiniMax-M3.1-Flash",
-      "vendor": "minimax",
-      "score": 1581.3,
-      "scoreLower": 1573.5081031579325,
-      "scoreUpper": 1589.0982844918021,
-      "battles": 8198,
-      "license": "MiniMax Community License",
+      "name": "DeepSeek-V4-Pro (High, 20260813)",
+      "vendor": "deepseek",
+      "score": 1581.7,
+      "scoreLower": 1572.1429480759803,
+      "scoreUpper": 1591.225221647945,
+      "battles": 4570,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 58.6,
-        "webdev-html": 50.3,
-        "webdev-react": 55.0
+        "webdev-react": 53.6,
+        "webdev-html": 52.0,
+        "webdev": 58.7
       }
     },
     {
       "rank": 60,
-      "name": "Step 5 Preview",
-      "vendor": "stepfun",
-      "score": 1580.7,
-      "scoreLower": 1573.3852196143948,
-      "scoreUpper": 1588.0284550665988,
-      "battles": 9903,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "MiniMax-M3.1-Flash",
+      "vendor": "minimax",
+      "score": 1581.6,
+      "scoreLower": 1573.8320143991436,
+      "scoreUpper": 1589.3878234646431,
+      "battles": 8233,
+      "license": "MiniMax Community License",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 55.3,
-        "webdev": 58.6,
-        "webdev-html": 50.4,
-        "webdev-react": 54.4
+        "webdev-react": 55.4,
+        "webdev-html": 50.2,
+        "webdev": 58.7
       }
     },
     {
       "rank": 61,
-      "name": "GPT-6 Luna",
-      "vendor": "openai",
-      "score": 1580.7,
-      "scoreLower": 1575.3355058026505,
-      "scoreUpper": 1586.0522914865328,
-      "battles": 37284,
+      "name": "Step 5 Preview",
+      "vendor": "stepfun",
+      "score": 1581.3,
+      "scoreLower": 1573.9297700480088,
+      "scoreUpper": 1588.5729621579003,
+      "battles": 9906,
       "license": "Proprietary",
-      "effort": "Max",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 59.0,
-        "webdev": 58.6,
-        "webdev-html": 54.9,
-        "webdev-react": 52.8
+        "webdev-react": 54.9,
+        "webdev-html": 50.5,
+        "image_to_webdev": 55.6,
+        "webdev": 58.7
       }
     },
     {
       "rank": 62,
-      "name": "Hy4 Flash",
-      "vendor": "tencent",
-      "score": 1576.2,
-      "scoreLower": 1565.6063602701379,
-      "scoreUpper": 1586.8812878144304,
-      "battles": 3898,
-      "license": "tencent-hy-license",
-      "effort": null,
+      "name": "GPT-6 Luna",
+      "vendor": "openai",
+      "score": 1580.7,
+      "scoreLower": 1575.336513707823,
+      "scoreUpper": 1586.0442030551467,
+      "battles": 37163,
+      "license": "Proprietary",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 58.0,
-        "webdev-html": 51.5,
-        "webdev-react": 53.0
+        "webdev-react": 53.2,
+        "webdev-html": 54.8,
+        "image_to_webdev": 58.0,
+        "webdev": 58.6
       }
     },
     {
       "rank": 63,
-      "name": "Mistral Large 4",
-      "vendor": "mistral",
-      "score": 1569.1,
-      "scoreLower": 1559.2731158467323,
-      "scoreUpper": 1578.83232529533,
-      "battles": 4928,
-      "license": "Modified MIT",
+      "name": "Hy4 Flash",
+      "vendor": "tencent",
+      "score": 1577.8,
+      "scoreLower": 1567.2808422569765,
+      "scoreUpper": 1588.3768229413736,
+      "battles": 3986,
+      "license": "tencent-hy-license",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 57.2,
-        "webdev-html": 51.3,
-        "webdev-react": 52.0
+        "webdev-react": 53.8,
+        "webdev-html": 51.5,
+        "webdev": 58.3
       }
     },
     {
       "rank": 64,
-      "name": "Qwen4-35B-A3B",
-      "vendor": "alibaba",
-      "score": 1564.8,
-      "scoreLower": 1545.8936069886267,
-      "scoreUpper": 1583.612958571231,
-      "battles": 1064,
-      "license": "Apache 2.0",
+      "name": "Mistral Large 4",
+      "vendor": "mistral",
+      "score": 1571.5,
+      "scoreLower": 1561.8165810424011,
+      "scoreUpper": 1581.2107471111667,
+      "battles": 5011,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 56.7,
-        "webdev-html": 52.0,
-        "webdev-react": 52.6
+        "webdev-react": 52.8,
+        "webdev-html": 51.2,
+        "webdev": 57.6
       }
     },
     {
       "rank": 65,
-      "name": "Inkling 2 Mini",
-      "vendor": "thinky",
-      "score": 1559.5,
-      "scoreLower": 1548.323776658708,
-      "scoreUpper": 1570.5774245358753,
-      "battles": 3535,
+      "name": "Qwen4-35B-A3B",
+      "vendor": "alibaba",
+      "score": 1563.6,
+      "scoreLower": 1544.6118917535182,
+      "scoreUpper": 1582.5206417547029,
+      "battles": 1056,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 55.3,
-        "webdev": 56.1,
-        "webdev-html": 49.2,
-        "webdev-react": 51.0
+        "webdev-react": 52.9,
+        "webdev-html": 51.8,
+        "webdev": 56.6
       }
     },
     {
       "rank": 66,
-      "name": "Claude Opus 4.7",
-      "vendor": "anthropic",
-      "score": 1557.3,
-      "scoreLower": 1551.5480543361336,
-      "scoreUpper": 1563.1509168876,
-      "battles": 17446,
-      "license": "Proprietary",
-      "effort": "High",
+      "name": "Inkling 2 Mini",
+      "vendor": "thinky",
+      "score": 1559.4,
+      "scoreLower": 1548.351041662385,
+      "scoreUpper": 1570.3866709908098,
+      "battles": 3626,
+      "license": "Apache 2.0",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 61.4,
-        "webdev": 55.9,
-        "webdev-html": 50.6,
-        "webdev-react": 50.0
+        "webdev-react": 51.5,
+        "webdev-html": 49.3,
+        "image_to_webdev": 55.7,
+        "webdev": 56.2
       }
     },
     {
       "rank": 67,
-      "name": "Claude Opus 4.8",
+      "name": "Claude Opus 4.7",
       "vendor": "anthropic",
-      "score": 1555.8,
-      "scoreLower": 1550.0456412591016,
-      "scoreUpper": 1561.6479186740476,
-      "battles": 17830,
+      "score": 1557.5,
+      "scoreLower": 1551.6568083291445,
+      "scoreUpper": 1563.273172239898,
+      "battles": 17439,
       "license": "Proprietary",
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 55.7,
-        "webdev-html": 49.6,
-        "webdev-react": 49.6
+        "webdev-react": 50.4,
+        "webdev-html": 50.7,
+        "image_to_webdev": 61.0,
+        "webdev": 55.9
       }
     },
     {
       "rank": 68,
-      "name": "Grok 4.5",
-      "vendor": "xai",
-      "score": 1552.8,
-      "scoreLower": 1546.0714511678575,
-      "scoreUpper": 1559.515958753237,
-      "battles": 10677,
+      "name": "Claude Opus 4.8",
+      "vendor": "anthropic",
+      "score": 1555.6,
+      "scoreLower": 1549.815996859068,
+      "scoreUpper": 1561.4307052254353,
+      "battles": 17806,
       "license": "Proprietary",
-      "effort": null,
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 57.5,
-        "webdev": 55.3,
-        "webdev-html": 52.0,
-        "webdev-react": 49.5
+        "webdev-react": 50.0,
+        "webdev-html": 49.6,
+        "webdev": 55.7
       }
     },
     {
       "rank": 69,
-      "name": "Claude Opus 4.6",
-      "vendor": "anthropic",
-      "score": 1546.8,
-      "scoreLower": 1541.250800464196,
-      "scoreUpper": 1552.3260360070417,
-      "battles": 18898,
-      "license": "Proprietary",
-      "effort": "High",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 54.1,
-        "webdev": 54.6,
-        "webdev-html": 51.4,
-        "webdev-react": 47.5
-      }
-    },
-    {
-      "rank": 70,
-      "name": "Muse Spark 1.1",
-      "vendor": "meta",
-      "score": 1541.1,
-      "scoreLower": 1533.4008363420123,
-      "scoreUpper": 1548.8011622220597,
-      "battles": 7738,
+      "name": "Grok 4.5",
+      "vendor": "xai",
+      "score": 1552.8,
+      "scoreLower": 1546.0965658949417,
+      "scoreUpper": 1559.5554201360937,
+      "battles": 10662,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 52.9,
-        "webdev": 54.0,
-        "webdev-html": 49.2,
-        "webdev-react": 46.3
+        "webdev-react": 49.9,
+        "webdev-html": 52.0,
+        "image_to_webdev": 56.8,
+        "webdev": 55.4
+      }
+    },
+    {
+      "rank": 70,
+      "name": "Claude Opus 4.6",
+      "vendor": "anthropic",
+      "score": 1546.5,
+      "scoreLower": 1540.9227894954101,
+      "scoreUpper": 1552.0104752199495,
+      "battles": 18897,
+      "license": "Proprietary",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 47.9,
+        "webdev-html": 51.4,
+        "image_to_webdev": 53.7,
+        "webdev": 54.7
       }
     },
     {
       "rank": 71,
-      "name": "Claude Sonnet 5",
-      "vendor": "anthropic",
-      "score": 1540.2,
-      "scoreLower": 1534.3714257864408,
-      "scoreUpper": 1545.978514757211,
-      "battles": 16560,
+      "name": "Muse Spark 1.1",
+      "vendor": "meta",
+      "score": 1541.2,
+      "scoreLower": 1533.4905004741909,
+      "scoreUpper": 1548.8956359372341,
+      "battles": 7734,
       "license": "Proprietary",
-      "effort": "High",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 52.9,
-        "webdev": 53.9,
-        "webdev-html": 47.8,
-        "webdev-react": 47.6
+        "webdev-react": 46.8,
+        "webdev-html": 49.3,
+        "image_to_webdev": 52.5,
+        "webdev": 54.1
       }
     },
     {
       "rank": 72,
-      "name": "Gemini 3.6 Flash",
-      "vendor": "google",
-      "score": 1537.9,
-      "scoreLower": 1530.3505104063229,
-      "scoreUpper": 1545.5426432785016,
-      "battles": 8413,
+      "name": "Claude Sonnet 5",
+      "vendor": "anthropic",
+      "score": 1540.1,
+      "scoreLower": 1534.3185100261094,
+      "scoreUpper": 1545.936911027236,
+      "battles": 16529,
       "license": "Proprietary",
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 54.0,
-        "webdev": 53.6,
-        "webdev-html": 50.1,
-        "webdev-react": 46.0
+        "webdev-react": 48.0,
+        "webdev-html": 47.8,
+        "image_to_webdev": 52.6,
+        "webdev": 53.9
       }
     },
     {
       "rank": 73,
+      "name": "Gemini 3.6 Flash",
+      "vendor": "google",
+      "score": 1538.2,
+      "scoreLower": 1530.5672677549844,
+      "scoreUpper": 1545.7739216659988,
+      "battles": 8401,
+      "license": "Proprietary",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 46.4,
+        "webdev-html": 50.1,
+        "image_to_webdev": 53.6,
+        "webdev": 53.7
+      }
+    },
+    {
+      "rank": 74,
       "name": "Muse Spark 1.2",
       "vendor": "meta",
       "score": 1533.5,
-      "scoreLower": 1519.6218733482988,
-      "scoreUpper": 1547.3021688695549,
+      "scoreLower": 1519.6115376037512,
+      "scoreUpper": 1547.2962400101696,
       "battles": 2097,
       "license": "Proprietary",
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 53.1,
+        "webdev-react": 46.4,
         "webdev-html": 49.2,
-        "webdev-react": 45.9
-      }
-    },
-    {
-      "rank": 74,
-      "name": "Claude Sonnet 4.6",
-      "vendor": "anthropic",
-      "score": 1522.1,
-      "scoreLower": 1516.8557739208777,
-      "scoreUpper": 1527.2943732187532,
-      "battles": 22390,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 51.0,
-        "webdev": 51.8,
-        "webdev-html": 48.0,
-        "webdev-react": 44.1
+        "webdev": 53.2
       }
     },
     {
       "rank": 75,
-      "name": "Muse Spark Open",
-      "vendor": "meta",
-      "score": 1521.2,
-      "scoreLower": 1508.1483117271578,
-      "scoreUpper": 1534.2222678025655,
-      "battles": 2405,
-      "license": "muse-model-license",
-      "effort": "Max",
+      "name": "Claude Sonnet 4.6",
+      "vendor": "anthropic",
+      "score": 1522.1,
+      "scoreLower": 1516.9143818770588,
+      "scoreUpper": 1527.3646823543804,
+      "battles": 22398,
+      "license": "Proprietary",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 51.7,
-        "webdev-html": 43.1,
-        "webdev-react": 44.9
+        "webdev-react": 44.6,
+        "webdev-html": 47.9,
+        "image_to_webdev": 50.6,
+        "webdev": 51.9
       }
     },
     {
       "rank": 76,
       "name": "GPT-5.6 Terra (xHigh, Codex Harness)",
       "vendor": "openai",
-      "score": 1520.8,
-      "scoreLower": 1514.7315792770196,
-      "scoreUpper": 1526.8779790017193,
-      "battles": 15247,
+      "score": 1520.9,
+      "scoreLower": 1514.8396360404172,
+      "scoreUpper": 1526.9982285677124,
+      "battles": 15203,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 53.1,
-        "webdev": 51.6,
-        "webdev-html": 47.5,
-        "webdev-react": 44.3
+        "webdev-react": 44.7,
+        "webdev-html": 47.4,
+        "image_to_webdev": 52.7,
+        "webdev": 51.7
       }
     },
     {
       "rank": 77,
-      "name": "GPT-5.6 Luna (xHigh, Codex Harness)",
-      "vendor": "openai",
-      "score": 1519.5,
-      "scoreLower": 1513.0005127210852,
-      "scoreUpper": 1525.936119551482,
-      "battles": 12071,
-      "license": "Proprietary",
-      "effort": null,
+      "name": "Muse Spark Open",
+      "vendor": "meta",
+      "score": 1520.9,
+      "scoreLower": 1507.8620237329485,
+      "scoreUpper": 1533.9724930577795,
+      "battles": 2399,
+      "license": "muse-model-license",
+      "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 48.7,
-        "webdev": 51.5,
-        "webdev-html": 47.4,
-        "webdev-react": 43.8
+        "webdev-react": 45.3,
+        "webdev-html": 43.4,
+        "webdev": 51.7
       }
     },
     {
       "rank": 78,
-      "name": "Seed2.1 Pro Preview",
-      "vendor": "bytedance",
-      "score": 1517.4,
-      "scoreLower": 1512.0943191469132,
-      "scoreUpper": 1522.6239878068006,
-      "battles": 20344,
+      "name": "GPT-5.6 Luna (xHigh, Codex Harness)",
+      "vendor": "openai",
+      "score": 1519.7,
+      "scoreLower": 1513.2463813217566,
+      "scoreUpper": 1526.1901755686085,
+      "battles": 12042,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 45.7,
-        "webdev": 51.2,
-        "webdev-html": 44.1,
-        "webdev-react": 44.4
+        "webdev-react": 44.3,
+        "webdev-html": 47.4,
+        "image_to_webdev": 48.0,
+        "webdev": 51.6
       }
     },
     {
       "rank": 79,
-      "name": "Qwen3.7-Max (20260517)",
-      "vendor": "alibaba",
-      "score": 1516.3,
-      "scoreLower": 1508.8296404462717,
-      "scoreUpper": 1523.6807835701256,
-      "battles": 8675,
+      "name": "Seed2.1 Pro Preview",
+      "vendor": "bytedance",
+      "score": 1517.6,
+      "scoreLower": 1512.3128357606902,
+      "scoreUpper": 1522.8286547478822,
+      "battles": 20380,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 51.1,
-        "webdev-html": 46.6,
-        "webdev-react": 44.4
+        "webdev-react": 44.9,
+        "webdev-html": 44.1,
+        "image_to_webdev": 44.8,
+        "webdev": 51.3
       }
     },
     {
       "rank": 80,
-      "name": "GPT-5.5 (xHigh, Codex Harness)",
-      "vendor": "openai",
-      "score": 1512.3,
-      "scoreLower": 1506.2876407088243,
-      "scoreUpper": 1518.32219992108,
-      "battles": 15264,
+      "name": "Qwen3.7-Max (20260517)",
+      "vendor": "alibaba",
+      "score": 1516.3,
+      "scoreLower": 1508.8837549588375,
+      "scoreUpper": 1523.746948060412,
+      "battles": 8674,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 51.4,
-        "webdev": 50.7,
-        "webdev-html": 49.6,
-        "webdev-react": 43.4
+        "webdev-react": 44.9,
+        "webdev-html": 46.6,
+        "webdev": 51.2
       }
     },
     {
       "rank": 81,
-      "name": "GLM-5.1",
-      "vendor": "zai",
-      "score": 1508.6,
-      "scoreLower": 1501.8103188617906,
-      "scoreUpper": 1515.4758859564565,
-      "battles": 10443,
-      "license": "MIT",
+      "name": "GPT-5.5 (xHigh, Codex Harness)",
+      "vendor": "openai",
+      "score": 1512.4,
+      "scoreLower": 1506.3427577938564,
+      "scoreUpper": 1518.3865125949656,
+      "battles": 15273,
+      "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 50.2,
-        "webdev-html": 46.2,
-        "webdev-react": 43.4
+        "webdev-react": 43.9,
+        "webdev-html": 49.6,
+        "image_to_webdev": 51.0,
+        "webdev": 50.7
       }
     },
     {
       "rank": 82,
-      "name": "Kimi K2.6",
-      "vendor": "moonshot",
-      "score": 1508.6,
-      "scoreLower": 1501.2617583988726,
-      "scoreUpper": 1515.847849467151,
-      "battles": 9944,
-      "license": "Modified MIT",
+      "name": "GLM-5.1",
+      "vendor": "zai",
+      "score": 1508.8,
+      "scoreLower": 1501.9304254695244,
+      "scoreUpper": 1515.6099127336252,
+      "battles": 10439,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 49.3,
-        "webdev": 50.2,
-        "webdev-html": 43.7,
-        "webdev-react": 43.2
+        "webdev-react": 43.8,
+        "webdev-html": 46.2,
+        "webdev": 50.3
       }
     },
     {
       "rank": 83,
-      "name": "Hy3",
-      "vendor": "tencent",
-      "score": 1507.6,
-      "scoreLower": 1500.0866586700363,
-      "scoreUpper": 1515.0276448781249,
-      "battles": 8175,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 50.1,
-        "webdev-html": 44.6,
-        "webdev-react": 43.5
-      }
-    },
-    {
-      "rank": 84,
-      "name": "Gemini 3.5 Flash",
-      "vendor": "google",
-      "score": 1499.6,
-      "scoreLower": 1492.2498953458207,
-      "scoreUpper": 1506.908801066806,
-      "battles": 9067,
-      "license": "Proprietary",
-      "effort": "High",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 46.0,
-        "webdev": 49.2,
-        "webdev-html": 47.4,
-        "webdev-react": 42.1
-      }
-    },
-    {
-      "rank": 85,
-      "name": "Claude Opus 4.5 (High, 32K, 20251101)",
-      "vendor": "anthropic",
-      "score": 1494.0,
-      "scoreLower": 1485.6386922999823,
-      "scoreUpper": 1502.409096658231,
-      "battles": 10933,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 48.5,
-        "webdev-html": 46.2,
-        "webdev-react": 40.1
-      }
-    },
-    {
-      "rank": 86,
-      "name": "GPT-5.5 (High, Codex Harness)",
-      "vendor": "openai",
-      "score": 1487.6,
-      "scoreLower": 1481.6573035748697,
-      "scoreUpper": 1493.5871420932622,
-      "battles": 17475,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 48.9,
-        "webdev": 47.8,
-        "webdev-html": 48.7,
-        "webdev-react": 40.1
-      }
-    },
-    {
-      "rank": 87,
-      "name": "Spark-X2.6",
-      "vendor": "synlan",
-      "score": 1486.9,
-      "scoreLower": 1467.6426293343106,
-      "scoreUpper": 1506.0702176910386,
-      "battles": 1160,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 47.7,
-        "webdev-html": 41.7,
-        "webdev-react": 41.8
-      }
-    },
-    {
-      "rank": 88,
-      "name": "MiniMax-M3",
-      "vendor": "minimax",
-      "score": 1484.3,
-      "scoreLower": 1478.9119204389126,
-      "scoreUpper": 1489.7297412692467,
-      "battles": 20787,
-      "license": "MiniMax Community License",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 39.5,
-        "webdev": 47.4,
-        "webdev-html": 40.9,
-        "webdev-react": 40.3
-      }
-    },
-    {
-      "rank": 89,
-      "name": "Qwen3.6-Max-Preview",
-      "vendor": "alibaba",
-      "score": 1481.7,
-      "scoreLower": 1469.103485357999,
-      "scoreUpper": 1494.2849977394626,
-      "battles": 2664,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 47.1,
-        "webdev-html": 44.1,
-        "webdev-react": 39.5
-      }
-    },
-    {
-      "rank": 90,
-      "name": "MiMo-V2.5-Pro",
-      "vendor": "xiaomi",
-      "score": 1479.4,
-      "scoreLower": 1474.1546696032824,
-      "scoreUpper": 1484.6766147673034,
-      "battles": 21817,
-      "license": "MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 46.9,
-        "webdev-html": 41.8,
-        "webdev-react": 38.9
-      }
-    },
-    {
-      "rank": 91,
-      "name": "Kimi K2.7 Code",
+      "name": "Kimi K2.6",
       "vendor": "moonshot",
-      "score": 1474.8,
-      "scoreLower": 1465.33514249619,
-      "scoreUpper": 1484.3001981379873,
-      "battles": 4842,
+      "score": 1508.6,
+      "scoreLower": 1501.3021524579249,
+      "scoreUpper": 1515.8957114946634,
+      "battles": 9948,
       "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 47.1,
-        "webdev": 46.3,
-        "webdev-html": 40.1,
-        "webdev-react": 39.8
+        "webdev-react": 43.7,
+        "webdev-html": 43.6,
+        "image_to_webdev": 48.9,
+        "webdev": 50.3
+      }
+    },
+    {
+      "rank": 84,
+      "name": "Hy3",
+      "vendor": "tencent",
+      "score": 1507.6,
+      "scoreLower": 1500.1366053131082,
+      "scoreUpper": 1515.0921859312261,
+      "battles": 8153,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 43.9,
+        "webdev-html": 44.7,
+        "webdev": 50.2
+      }
+    },
+    {
+      "rank": 85,
+      "name": "Gemini 3.5 Flash",
+      "vendor": "google",
+      "score": 1499.5,
+      "scoreLower": 1492.1548987591345,
+      "scoreUpper": 1506.8273483218754,
+      "battles": 9063,
+      "license": "Proprietary",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 42.6,
+        "webdev-html": 47.4,
+        "image_to_webdev": 45.5,
+        "webdev": 49.2
+      }
+    },
+    {
+      "rank": 86,
+      "name": "Claude Opus 4.5 (High, 32K, 20251101)",
+      "vendor": "anthropic",
+      "score": 1494.2,
+      "scoreLower": 1485.8243090665794,
+      "scoreUpper": 1502.6213874202663,
+      "battles": 10926,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 40.5,
+        "webdev-html": 46.2,
+        "webdev": 48.6
+      }
+    },
+    {
+      "rank": 87,
+      "name": "GPT-5.5 (High, Codex Harness)",
+      "vendor": "openai",
+      "score": 1487.8,
+      "scoreLower": 1481.8249032654244,
+      "scoreUpper": 1493.7599943793607,
+      "battles": 17485,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 40.5,
+        "webdev-html": 48.7,
+        "image_to_webdev": 48.5,
+        "webdev": 47.9
+      }
+    },
+    {
+      "rank": 88,
+      "name": "Spark-X2.6",
+      "vendor": "synlan",
+      "score": 1486.6,
+      "scoreLower": 1467.4071617529144,
+      "scoreUpper": 1505.8200656983079,
+      "battles": 1161,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 42.2,
+        "webdev-html": 41.6,
+        "webdev": 47.7
+      }
+    },
+    {
+      "rank": 89,
+      "name": "MiniMax-M3",
+      "vendor": "minimax",
+      "score": 1484.2,
+      "scoreLower": 1478.7473330960993,
+      "scoreUpper": 1489.5809529016246,
+      "battles": 20736,
+      "license": "MiniMax Community License",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 40.7,
+        "webdev-html": 40.9,
+        "image_to_webdev": 39.1,
+        "webdev": 47.5
+      }
+    },
+    {
+      "rank": 90,
+      "name": "Qwen3.6-Max-Preview",
+      "vendor": "alibaba",
+      "score": 1481.5,
+      "scoreLower": 1468.9130682314526,
+      "scoreUpper": 1494.0733371797846,
+      "battles": 2673,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 39.9,
+        "webdev-html": 44.1,
+        "webdev": 47.2
+      }
+    },
+    {
+      "rank": 91,
+      "name": "MiMo-V2.5-Pro",
+      "vendor": "xiaomi",
+      "score": 1479.6,
+      "scoreLower": 1474.2863878779426,
+      "scoreUpper": 1484.8238082199832,
+      "battles": 21784,
+      "license": "MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 39.4,
+        "webdev-html": 41.8,
+        "webdev": 46.9
       }
     },
     {
       "rank": 92,
-      "name": "Claude Opus 4.5 (20251101)",
-      "vendor": "anthropic",
-      "score": 1468.8,
-      "scoreLower": 1461.4362367819444,
-      "scoreUpper": 1476.0659280785294,
-      "battles": 13278,
-      "license": "Proprietary",
+      "name": "Kimi K2.7 Code",
+      "vendor": "moonshot",
+      "score": 1474.9,
+      "scoreLower": 1465.3671365379678,
+      "scoreUpper": 1484.338119852574,
+      "battles": 4843,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 45.6,
-        "webdev-html": 43.1,
-        "webdev-react": 37.5
+        "webdev-react": 40.3,
+        "webdev-html": 40.1,
+        "image_to_webdev": 46.6,
+        "webdev": 46.4
       }
     },
     {
       "rank": 93,
-      "name": "DeepSeek-V4-Pro Preview",
-      "vendor": "deepseek",
-      "score": 1463.7,
-      "scoreLower": 1457.329952200575,
-      "scoreUpper": 1470.0805656470757,
-      "battles": 12844,
-      "license": "MIT",
-      "effort": "High",
+      "name": "Claude Opus 4.5 (20251101)",
+      "vendor": "anthropic",
+      "score": 1468.6,
+      "scoreLower": 1461.233713564559,
+      "scoreUpper": 1475.8873874952906,
+      "battles": 13270,
+      "license": "Proprietary",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 45.0,
-        "webdev-html": 41.9,
-        "webdev-react": 37.1
+        "webdev-react": 38.0,
+        "webdev-html": 43.1,
+        "webdev": 45.7
       }
     },
     {
       "rank": 94,
-      "name": "Qwen3.6-Plus",
-      "vendor": "alibaba",
-      "score": 1462.3,
-      "scoreLower": 1456.6591028483476,
-      "scoreUpper": 1467.9295761298324,
-      "battles": 18139,
-      "license": "Proprietary",
-      "effort": null,
+      "name": "DeepSeek-V4-Pro Preview",
+      "vendor": "deepseek",
+      "score": 1463.6,
+      "scoreLower": 1457.2676723448599,
+      "scoreUpper": 1470.021172483629,
+      "battles": 12857,
+      "license": "MIT",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 39.2,
-        "webdev": 44.9,
-        "webdev-html": 41.2,
-        "webdev-react": 37.3
+        "webdev-react": 37.6,
+        "webdev-html": 41.9,
+        "webdev": 45.1
       }
     },
     {
       "rank": 95,
-      "name": "GPT-5.4 (High, Codex Harness)",
-      "vendor": "openai",
-      "score": 1461.6,
-      "scoreLower": 1442.611162543893,
-      "scoreUpper": 1480.6247415003988,
-      "battles": 1326,
+      "name": "Qwen3.6-Plus",
+      "vendor": "alibaba",
+      "score": 1462.4,
+      "scoreLower": 1456.7334202759625,
+      "scoreUpper": 1468.017064091021,
+      "battles": 18130,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 44.8,
-        "webdev-html": 42.2,
-        "webdev-react": 36.9
+        "webdev-react": 37.8,
+        "webdev-html": 41.2,
+        "image_to_webdev": 38.8,
+        "webdev": 44.9
       }
     },
     {
       "rank": 96,
-      "name": "GPT-5.5 (Codex Harness)",
+      "name": "GPT-5.4 (High, Codex Harness)",
       "vendor": "openai",
-      "score": 1455.8,
-      "scoreLower": 1449.9137108198165,
-      "scoreUpper": 1461.7784570953618,
-      "battles": 15439,
+      "score": 1461.6,
+      "scoreLower": 1442.5820355927933,
+      "scoreUpper": 1480.5335486308413,
+      "battles": 1328,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 45.7,
-        "webdev": 44.1,
-        "webdev-html": 44.1,
-        "webdev-react": 36.2
+        "webdev-react": 37.4,
+        "webdev-html": 42.2,
+        "webdev": 44.8
       }
     },
     {
       "rank": 97,
-      "name": "DeepSeek-V4-Pro",
-      "vendor": "deepseek",
-      "score": 1448.7,
-      "scoreLower": 1442.3423049226167,
-      "scoreUpper": 1455.1151957617008,
-      "battles": 13663,
-      "license": "MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 43.3,
-        "webdev-html": 38.1,
-        "webdev-react": 35.8
-      }
-    },
-    {
-      "rank": 98,
-      "name": "Gemini 3.1 Pro Preview",
-      "vendor": "google",
-      "score": 1446.6,
-      "scoreLower": 1441.4318402211911,
-      "scoreUpper": 1451.6919654202775,
-      "battles": 23669,
+      "name": "GPT-5.5 (Codex Harness)",
+      "vendor": "openai",
+      "score": 1456.0,
+      "scoreLower": 1450.0497583613792,
+      "scoreUpper": 1461.923860528796,
+      "battles": 15448,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 40.7,
-        "webdev": 43.1,
-        "webdev-html": 43.9,
-        "webdev-react": 35.3
+        "webdev-react": 36.6,
+        "webdev-html": 44.2,
+        "image_to_webdev": 45.4,
+        "webdev": 44.2
+      }
+    },
+    {
+      "rank": 98,
+      "name": "DeepSeek-V4-Pro",
+      "vendor": "deepseek",
+      "score": 1448.6,
+      "scoreLower": 1442.2168708919417,
+      "scoreUpper": 1454.993631182392,
+      "battles": 13675,
+      "license": "MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 36.3,
+        "webdev-html": 38.0,
+        "webdev": 43.4
       }
     },
     {
       "rank": 99,
+      "name": "Gemini 3.1 Pro Preview",
+      "vendor": "google",
+      "score": 1446.6,
+      "scoreLower": 1441.471894376361,
+      "scoreUpper": 1451.744962246752,
+      "battles": 23682,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 35.8,
+        "webdev-html": 43.9,
+        "image_to_webdev": 40.4,
+        "webdev": 43.1
+      }
+    },
+    {
+      "rank": 100,
       "name": "GPT-5.4 (Medium, Codex Harness)",
       "vendor": "openai",
-      "score": 1441.9,
-      "scoreLower": 1423.3659114661564,
-      "scoreUpper": 1460.3476247832718,
+      "score": 1441.8,
+      "scoreLower": 1423.3428895898883,
+      "scoreUpper": 1460.3325815274925,
       "battles": 1350,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 42.5,
+        "webdev-react": 34.5,
         "webdev-html": 42.8,
-        "webdev-react": 34.0
-      }
-    },
-    {
-      "rank": 100,
-      "name": "Gemini 3 Pro",
-      "vendor": "google",
-      "score": 1441.5,
-      "scoreLower": 1432.9644392650707,
-      "scoreUpper": 1450.0596819010543,
-      "battles": 13921,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 32.5,
-        "webdev": 42.5,
-        "webdev-html": 42.1,
-        "webdev-react": 30.4
+        "webdev": 42.6
       }
     },
     {
       "rank": 101,
-      "name": "Gemini 3 Flash",
+      "name": "Gemini 3 Pro",
       "vendor": "google",
-      "score": 1440.3,
-      "scoreLower": 1431.5772431366763,
-      "scoreUpper": 1448.9990448855806,
-      "battles": 10766,
+      "score": 1441.5,
+      "scoreLower": 1432.9205082958993,
+      "scoreUpper": 1450.0384516807726,
+      "battles": 13918,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 34.7,
-        "webdev": 42.3,
-        "webdev-html": 39.1,
-        "webdev-react": 34.2
+        "webdev-react": 30.9,
+        "webdev-html": 42.1,
+        "image_to_webdev": 32.3,
+        "webdev": 42.5
       }
     },
     {
       "rank": 102,
-      "name": "MiMo-V2.5",
-      "vendor": "xiaomi",
-      "score": 1438.2,
-      "scoreLower": 1432.1416827532298,
-      "scoreUpper": 1444.3102274154758,
-      "battles": 14493,
-      "license": "MIT",
+      "name": "Gemini 3 Flash",
+      "vendor": "google",
+      "score": 1440.3,
+      "scoreLower": 1431.5744817305463,
+      "scoreUpper": 1449.017687749562,
+      "battles": 10757,
+      "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 42.1,
-        "webdev-html": 37.3,
-        "webdev-react": 33.6
+        "webdev-react": 34.7,
+        "webdev-html": 39.1,
+        "image_to_webdev": 34.5,
+        "webdev": 42.4
       }
     },
     {
       "rank": 103,
-      "name": "Beam 1.0 501B A23B",
-      "vendor": "reflection",
-      "score": 1437.9,
-      "scoreLower": 1424.160763328989,
-      "scoreUpper": 1451.6710822675914,
-      "battles": 2447,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 42.1,
-        "webdev-html": 37.3,
-        "webdev-react": 36.2
-      }
-    },
-    {
-      "rank": 104,
-      "name": "Kimi K2.5 (Thinking)",
-      "vendor": "moonshot",
-      "score": 1436.5,
-      "scoreLower": 1431.1724124010102,
-      "scoreUpper": 1441.7514511689346,
-      "battles": 19665,
-      "license": "Modified MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 32.2,
-        "webdev": 41.9,
-        "webdev-html": 37.2,
-        "webdev-react": 34.2
-      }
-    },
-    {
-      "rank": 105,
-      "name": "GLM-4.7",
-      "vendor": "zai",
-      "score": 1435.7,
-      "scoreLower": 1423.6269164673754,
-      "scoreUpper": 1447.7647040316613,
-      "battles": 3974,
+      "name": "MiMo-V2.5",
+      "vendor": "xiaomi",
+      "score": 1438.2,
+      "scoreLower": 1432.0802668124545,
+      "scoreUpper": 1444.2580482349535,
+      "battles": 14488,
       "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 41.8,
-        "webdev-html": 39.3,
-        "webdev-react": 33.3
+        "webdev-react": 34.1,
+        "webdev-html": 37.4,
+        "webdev": 42.1
+      }
+    },
+    {
+      "rank": 104,
+      "name": "Beam 1.0 501B A23B",
+      "vendor": "reflection",
+      "score": 1437.8,
+      "scoreLower": 1424.0740631066037,
+      "scoreUpper": 1451.565105714972,
+      "battles": 2445,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 36.7,
+        "webdev-html": 37.3,
+        "webdev": 42.1
+      }
+    },
+    {
+      "rank": 105,
+      "name": "Kimi K2.5 (Thinking)",
+      "vendor": "moonshot",
+      "score": 1436.4,
+      "scoreLower": 1431.0968320869497,
+      "scoreUpper": 1441.6971813768419,
+      "battles": 19664,
+      "license": "Modified MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 34.7,
+        "webdev-html": 37.3,
+        "image_to_webdev": 31.9,
+        "webdev": 41.9
       }
     },
     {
       "rank": 106,
+      "name": "GLM-4.7",
+      "vendor": "zai",
+      "score": 1435.7,
+      "scoreLower": 1423.6086753290954,
+      "scoreUpper": 1447.7736490640114,
+      "battles": 3970,
+      "license": "MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 33.8,
+        "webdev-html": 39.3,
+        "webdev": 41.9
+      }
+    },
+    {
+      "rank": 107,
       "name": "Gemini 3.5 Flash-Lite",
       "vendor": "google",
       "score": 1435.3,
-      "scoreLower": 1394.0130584747699,
-      "scoreUpper": 1476.5309490875745,
+      "scoreLower": 1394.016527039831,
+      "scoreUpper": 1476.5281519961875,
       "battles": 230,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 34.4,
-        "webdev": 41.8,
-        "webdev-react": 32.3
+        "webdev-react": 32.8,
+        "image_to_webdev": 33.8,
+        "webdev": 41.8
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "name": "GLM-5",
       "vendor": "zai",
       "score": 1435.0,
-      "scoreLower": 1426.7577269293374,
-      "scoreUpper": 1443.212212611341,
+      "scoreLower": 1426.7370271259829,
+      "scoreUpper": 1443.2047495547372,
       "battles": 7406,
       "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 41.7,
+        "webdev-react": 34.1,
         "webdev-html": 39.7,
-        "webdev-react": 33.6
-      }
-    },
-    {
-      "rank": 108,
-      "name": "MiMo-V2-Pro",
-      "vendor": "xiaomi",
-      "score": 1434.6,
-      "scoreLower": 1426.3300731996248,
-      "scoreUpper": 1442.7928296313198,
-      "battles": 7133,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 41.7,
-        "webdev-html": 38.6,
-        "webdev-react": 33.8
+        "webdev": 41.8
       }
     },
     {
       "rank": 109,
-      "name": "DeepSeek-V4-Flash Preview",
-      "vendor": "deepseek",
-      "score": 1431.0,
-      "scoreLower": 1423.9607505066392,
-      "scoreUpper": 1437.9942008883818,
-      "battles": 9900,
-      "license": "MIT",
-      "effort": "High",
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 41.3,
-        "webdev-html": 36.5,
-        "webdev-react": 33.3
-      }
-    },
-    {
-      "rank": 110,
-      "name": "GPT-5.2",
-      "vendor": "openai",
-      "score": 1419.0,
-      "scoreLower": 1396.2602664087815,
-      "scoreUpper": 1441.687645403851,
-      "battles": 1073,
+      "name": "MiMo-V2-Pro",
+      "vendor": "xiaomi",
+      "score": 1434.6,
+      "scoreLower": 1426.392471888817,
+      "scoreUpper": 1442.856196491105,
+      "battles": 7140,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 39.9,
-        "webdev-html": 37.4
+        "webdev-react": 34.3,
+        "webdev-html": 38.6,
+        "webdev": 41.7
+      }
+    },
+    {
+      "rank": 110,
+      "name": "DeepSeek-V4-Flash Preview",
+      "vendor": "deepseek",
+      "score": 1430.9,
+      "scoreLower": 1423.8571882186202,
+      "scoreUpper": 1437.898853891744,
+      "battles": 9905,
+      "license": "MIT",
+      "effort": "High",
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 33.8,
+        "webdev-html": 36.4,
+        "webdev": 41.3
       }
     },
     {
       "rank": 111,
+      "name": "GPT-5.2",
+      "vendor": "openai",
+      "score": 1419.1,
+      "scoreLower": 1396.3277410886303,
+      "scoreUpper": 1441.8912165835982,
+      "battles": 1071,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-html": 37.4,
+        "webdev": 39.9
+      }
+    },
+    {
+      "rank": 112,
       "name": "GPT-5",
       "vendor": "openai",
-      "score": 1417.7,
-      "scoreLower": 1402.1037613936132,
-      "scoreUpper": 1433.2854888578177,
+      "score": 1417.6,
+      "scoreLower": 1401.9679242789646,
+      "scoreUpper": 1433.1651634424052,
       "battles": 3073,
       "license": "Proprietary",
       "effort": "Medium",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 39.7,
-        "webdev-html": 37.1
-      }
-    },
-    {
-      "rank": 112,
-      "name": "Inkling",
-      "vendor": "thinky",
-      "score": 1414.4,
-      "scoreLower": 1408.391026366834,
-      "scoreUpper": 1420.3277763382273,
-      "battles": 16951,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 39.3,
-        "webdev-html": 34.5,
-        "webdev-react": 31.4
+        "webdev-html": 37.1,
+        "webdev": 39.8
       }
     },
     {
       "rank": 113,
-      "name": "Inkling-Small",
+      "name": "Inkling",
       "vendor": "thinky",
-      "score": 1407.3,
-      "scoreLower": 1398.0941246300667,
-      "scoreUpper": 1416.4801669858741,
-      "battles": 5170,
+      "score": 1414.6,
+      "scoreLower": 1408.6014058330184,
+      "scoreUpper": 1420.5505527014952,
+      "battles": 16913,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 26.3,
-        "webdev": 38.5,
-        "webdev-html": 33.8,
-        "webdev-react": 30.4
+        "webdev-react": 31.9,
+        "webdev-html": 34.6,
+        "webdev": 39.4
       }
     },
     {
       "rank": 114,
-      "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
-      "vendor": "nvidia",
-      "score": 1406.4,
-      "scoreLower": 1397.443923655173,
-      "scoreUpper": 1415.3423509922832,
-      "battles": 8467,
-      "license": "OpenMDW-1.1",
+      "name": "Inkling-Small",
+      "vendor": "thinky",
+      "score": 1407.4,
+      "scoreLower": 1398.2150912037025,
+      "scoreUpper": 1416.6185959255704,
+      "battles": 5161,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 21.9,
-        "webdev": 38.4,
-        "webdev-html": 34.7,
-        "webdev-react": 30.9
+        "webdev-react": 30.9,
+        "webdev-html": 33.8,
+        "image_to_webdev": 25.5,
+        "webdev": 38.6
       }
     },
     {
       "rank": 115,
+      "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
+      "vendor": "nvidia",
+      "score": 1407.1,
+      "scoreLower": 1398.1782412176572,
+      "scoreUpper": 1416.067042249481,
+      "battles": 8525,
+      "license": "OpenMDW-1.1",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 31.5,
+        "webdev-html": 34.8,
+        "image_to_webdev": 21.5,
+        "webdev": 38.6
+      }
+    },
+    {
+      "rank": 116,
       "name": "GPT-5.3-Codex (Codex Harness)",
       "vendor": "openai",
       "score": 1406.4,
-      "scoreLower": 1392.6531547790378,
-      "scoreUpper": 1420.0937395732014,
+      "scoreLower": 1392.632222293489,
+      "scoreUpper": 1420.0830488507186,
       "battles": 2621,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 33.1,
-        "webdev": 38.4,
+        "webdev-react": 30.5,
         "webdev-html": 36.8,
-        "webdev-react": 30.0
+        "image_to_webdev": 32.8,
+        "webdev": 38.5
       }
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Kimi K2.5 (Instant)",
       "vendor": "moonshot",
       "score": 1405.4,
-      "scoreLower": 1393.2706756460973,
-      "scoreUpper": 1417.5724911827913,
+      "scoreLower": 1393.199575394634,
+      "scoreUpper": 1417.5149856949556,
       "battles": 3229,
       "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 26.1,
-        "webdev": 38.3,
+        "webdev-react": 30.3,
         "webdev-html": 35.5,
-        "webdev-react": 29.8
-      }
-    },
-    {
-      "rank": 117,
-      "name": "Qwen3.5-397B-A17B",
-      "vendor": "alibaba",
-      "score": 1400.2,
-      "scoreLower": 1395.017393383818,
-      "scoreUpper": 1405.4155545716476,
-      "battles": 20686,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "image_to_webdev": 31.9,
-        "webdev": 37.7,
-        "webdev-html": 35.3,
-        "webdev-react": 29.3
+        "image_to_webdev": 25.7,
+        "webdev": 38.3
       }
     },
     {
       "rank": 118,
-      "name": "GPT-5.4",
-      "vendor": "openai",
-      "score": 1398.6,
-      "scoreLower": 1388.6893647327893,
-      "scoreUpper": 1408.4375038538374,
-      "battles": 4595,
-      "license": "Proprietary",
+      "name": "Qwen3.5-397B-A17B",
+      "vendor": "alibaba",
+      "score": 1400.3,
+      "scoreLower": 1395.082702796936,
+      "scoreUpper": 1405.4939254098326,
+      "battles": 20688,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 32.5,
-        "webdev": 37.5,
-        "webdev-html": 36.8,
-        "webdev-react": 29.2
+        "webdev-react": 29.8,
+        "webdev-html": 35.2,
+        "image_to_webdev": 31.6,
+        "webdev": 37.8
       }
     },
     {
       "rank": 119,
       "name": "MiniMax-M2.7",
       "vendor": "minimax",
-      "score": 1398.4,
-      "scoreLower": 1392.5234830481274,
-      "scoreUpper": 1404.2386031195897,
-      "battles": 15594,
+      "score": 1398.3,
+      "scoreLower": 1392.4679488478748,
+      "scoreUpper": 1404.2030464550407,
+      "battles": 15586,
       "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 37.5,
+        "webdev-react": 29.8,
         "webdev-html": 34.4,
-        "webdev-react": 29.3
+        "webdev": 37.5
       }
     },
     {
       "rank": 120,
-      "name": "GPT-5.4 mini",
+      "name": "GPT-5.4",
       "vendor": "openai",
-      "score": 1397.9,
-      "scoreLower": 1391.346566513755,
-      "scoreUpper": 1404.550402842155,
-      "battles": 11717,
+      "score": 1398.3,
+      "scoreLower": 1388.4317149229396,
+      "scoreUpper": 1408.2032165578917,
+      "battles": 4585,
       "license": "Proprietary",
-      "effort": "High",
+      "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 37.4,
-        "webdev-html": 36.4,
-        "webdev-react": 29.2
+        "webdev-react": 29.6,
+        "webdev-html": 36.8,
+        "image_to_webdev": 32.1,
+        "webdev": 37.5
       }
     },
     {
       "rank": 121,
-      "name": "GPT-5.1",
+      "name": "GPT-5.4 mini",
       "vendor": "openai",
-      "score": 1397.5,
-      "scoreLower": 1385.8502174225723,
-      "scoreUpper": 1409.0883450248189,
-      "battles": 4876,
+      "score": 1398.0,
+      "scoreLower": 1391.4318365424579,
+      "scoreUpper": 1404.645252158361,
+      "battles": 11720,
       "license": "Proprietary",
-      "effort": "Medium",
+      "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 28.1,
-        "webdev": 37.4,
-        "webdev-html": 35.0,
-        "webdev-react": 19.7
+        "webdev-react": 29.7,
+        "webdev-html": 36.4,
+        "webdev": 37.5
       }
     },
     {
       "rank": 122,
-      "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
-      "vendor": "anthropic",
-      "score": 1393.7,
-      "scoreLower": 1385.8728582076023,
-      "scoreUpper": 1401.5154816156573,
-      "battles": 13123,
+      "name": "GPT-5.1",
+      "vendor": "openai",
+      "score": 1397.4,
+      "scoreLower": 1385.8061637531368,
+      "scoreUpper": 1409.0688931619686,
+      "battles": 4874,
       "license": "Proprietary",
-      "effort": null,
+      "effort": "Medium",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 36.9,
-        "webdev-html": 34.2,
-        "webdev-react": 29.0
+        "webdev-react": 20.3,
+        "webdev-html": 35.0,
+        "image_to_webdev": 27.8,
+        "webdev": 37.4
       }
     },
     {
       "rank": 123,
-      "name": "Claude Opus 4.1 (20250805)",
+      "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
       "vendor": "anthropic",
-      "score": 1390.9,
-      "scoreLower": 1380.070387081974,
-      "scoreUpper": 1401.6975551906357,
-      "battles": 6868,
+      "score": 1393.5,
+      "scoreLower": 1385.7077554360508,
+      "scoreUpper": 1401.378922565706,
+      "battles": 13116,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 36.6,
-        "webdev-html": 34.2
+        "webdev-react": 29.5,
+        "webdev-html": 34.1,
+        "webdev": 37.0
       }
     },
     {
       "rank": 124,
-      "name": "MiniMax-M2.5",
-      "vendor": "minimax",
-      "score": 1386.3,
-      "scoreLower": 1377.857819144734,
-      "scoreUpper": 1394.691383225569,
-      "battles": 7543,
-      "license": "Modified MIT",
+      "name": "Claude Opus 4.1 (20250805)",
+      "vendor": "anthropic",
+      "score": 1391.0,
+      "scoreLower": 1380.1509834329718,
+      "scoreUpper": 1401.8280935587268,
+      "battles": 6859,
+      "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 36.1,
-        "webdev-html": 35.8,
-        "webdev-react": 27.6
+        "webdev-html": 34.2,
+        "webdev": 36.7
       }
     },
     {
       "rank": 125,
-      "name": "Claude Sonnet 4.5 (20250929)",
-      "vendor": "anthropic",
-      "score": 1385.1,
-      "scoreLower": 1377.7089743215968,
-      "scoreUpper": 1392.499670299298,
-      "battles": 15554,
-      "license": "Proprietary",
+      "name": "MiniMax-M2.5",
+      "vendor": "minimax",
+      "score": 1386.2,
+      "scoreLower": 1377.7886332397643,
+      "scoreUpper": 1394.6418322836275,
+      "battles": 7540,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 36.0,
-        "webdev-html": 33.1,
-        "webdev-react": 28.7
+        "webdev-react": 28.1,
+        "webdev-html": 35.8,
+        "webdev": 36.1
       }
     },
     {
       "rank": 126,
-      "name": "Gemini 3 Flash (Minimal)",
-      "vendor": "google",
+      "name": "Claude Sonnet 4.5 (20250929)",
+      "vendor": "anthropic",
       "score": 1384.9,
-      "scoreLower": 1379.5742645884206,
-      "scoreUpper": 1390.2136724171417,
-      "battles": 21817,
+      "scoreLower": 1377.4519211016022,
+      "scoreUpper": 1392.2734219453741,
+      "battles": 15544,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 30.5,
-        "webdev": 35.9,
-        "webdev-html": 33.8,
-        "webdev-react": 27.7
+        "webdev-react": 29.2,
+        "webdev-html": 33.0,
+        "webdev": 36.0
       }
     },
     {
       "rank": 127,
-      "name": "MiniMax-M2.1 Preview",
-      "vendor": "minimax",
-      "score": 1384.1,
-      "scoreLower": 1374.4647211631645,
-      "scoreUpper": 1393.7293655525425,
-      "battles": 7581,
-      "license": "MIT",
+      "name": "Gemini 3 Flash (Minimal)",
+      "vendor": "google",
+      "score": 1384.8,
+      "scoreLower": 1379.5154663182902,
+      "scoreUpper": 1390.1719457111608,
+      "battles": 21835,
+      "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 35.8,
-        "webdev-html": 34.1,
-        "webdev-react": 26.6
+        "webdev-react": 28.2,
+        "webdev-html": 33.8,
+        "image_to_webdev": 30.1,
+        "webdev": 36.0
       }
     },
     {
       "rank": 128,
-      "name": "Grok 4.20 Beta (Reasoning, 0309)",
-      "vendor": "xai",
-      "score": 1376.5,
-      "scoreLower": 1370.3601436543413,
-      "scoreUpper": 1382.6491265927734,
-      "battles": 15153,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 35.0,
-        "webdev-html": 31.2,
-        "webdev-react": 27.0
-      }
-    },
-    {
-      "rank": 129,
-      "name": "Gemma 4 31B",
-      "vendor": "google",
-      "score": 1371.1,
-      "scoreLower": 1365.109563437199,
-      "scoreUpper": 1377.074125661045,
-      "battles": 16413,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 34.3,
-        "webdev-html": 32.3,
-        "webdev-react": 26.3
-      }
-    },
-    {
-      "rank": 130,
-      "name": "Solar Pro 4",
-      "vendor": "upstage",
-      "score": 1369.6,
-      "scoreLower": 1359.044327225362,
-      "scoreUpper": 1380.0561670707693,
-      "battles": 4453,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 34.2,
-        "webdev-html": 31.4,
-        "webdev-react": 26.0
-      }
-    },
-    {
-      "rank": 131,
-      "name": "DeepSeek-V3.2 (Thinking)",
-      "vendor": "deepseek",
-      "score": 1362.1,
-      "scoreLower": 1352.8957061306396,
-      "scoreUpper": 1371.2525890526892,
-      "battles": 6849,
+      "name": "MiniMax-M2.1 Preview",
+      "vendor": "minimax",
+      "score": 1384.1,
+      "scoreLower": 1374.4086643838782,
+      "scoreUpper": 1393.6957745905365,
+      "battles": 7576,
       "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 33.3,
-        "webdev-html": 31.1,
-        "webdev-react": 24.7
+        "webdev-react": 27.0,
+        "webdev-html": 34.1,
+        "webdev": 35.9
+      }
+    },
+    {
+      "rank": 129,
+      "name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "vendor": "xai",
+      "score": 1376.5,
+      "scoreLower": 1370.3930138100618,
+      "scoreUpper": 1382.6970795337534,
+      "battles": 15164,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 27.5,
+        "webdev-html": 31.2,
+        "webdev": 35.0
+      }
+    },
+    {
+      "rank": 130,
+      "name": "Gemma 4 31B",
+      "vendor": "google",
+      "score": 1371.1,
+      "scoreLower": 1365.0790001241753,
+      "scoreUpper": 1377.0554521531021,
+      "battles": 16386,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 26.9,
+        "webdev-html": 32.3,
+        "webdev": 34.4
+      }
+    },
+    {
+      "rank": 131,
+      "name": "Solar Pro 4",
+      "vendor": "upstage",
+      "score": 1369.8,
+      "scoreLower": 1359.3025646537517,
+      "scoreUpper": 1380.3351912247188,
+      "battles": 4436,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 26.6,
+        "webdev-html": 31.4,
+        "webdev": 34.2
       }
     },
     {
       "rank": 132,
-      "name": "Qwen3.5-122B-A10B",
-      "vendor": "alibaba",
-      "score": 1360.4,
-      "scoreLower": 1352.6839461457557,
-      "scoreUpper": 1368.1348639032137,
-      "battles": 8158,
-      "license": "Apache 2.0",
+      "name": "DeepSeek-V3.2 (Thinking)",
+      "vendor": "deepseek",
+      "score": 1362.3,
+      "scoreLower": 1353.1475461418354,
+      "scoreUpper": 1371.5240630219955,
+      "battles": 6843,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 33.1,
-        "webdev-html": 29.2,
-        "webdev-react": 25.0
+        "webdev-react": 25.2,
+        "webdev-html": 31.1,
+        "webdev": 33.4
       }
     },
     {
       "rank": 133,
-      "name": "Qwen3.5-27B",
+      "name": "Qwen3.5-122B-A10B",
       "vendor": "alibaba",
-      "score": 1357.7,
-      "scoreLower": 1349.605393154818,
-      "scoreUpper": 1365.818256500021,
-      "battles": 7697,
+      "score": 1360.5,
+      "scoreLower": 1352.7414665685292,
+      "scoreUpper": 1368.2011634243304,
+      "battles": 8164,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 32.8,
-        "webdev-html": 32.7,
-        "webdev-react": 24.2
+        "webdev-react": 25.5,
+        "webdev-html": 29.3,
+        "webdev": 33.2
       }
     },
     {
       "rank": 134,
       "name": "Hy3 preview",
       "vendor": "tencent",
-      "score": 1357.7,
-      "scoreLower": 1340.1731703449764,
-      "scoreUpper": 1375.2448315184788,
-      "battles": 1415,
+      "score": 1357.9,
+      "scoreLower": 1340.4463635226784,
+      "scoreUpper": 1375.4423502089521,
+      "battles": 1419,
       "license": "tencent-hunyuan-community",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 32.8,
-        "webdev-html": 29.6,
-        "webdev-react": 24.7
+        "webdev-react": 25.3,
+        "webdev-html": 29.4,
+        "webdev": 32.9
       }
     },
     {
       "rank": 135,
-      "name": "Grok 4.3",
-      "vendor": "xai",
-      "score": 1357.6,
-      "scoreLower": 1351.301419222887,
-      "scoreUpper": 1363.8955327131152,
-      "battles": 14579,
-      "license": "Proprietary",
+      "name": "Qwen3.5-27B",
+      "vendor": "alibaba",
+      "score": 1357.8,
+      "scoreLower": 1349.6471977468282,
+      "scoreUpper": 1365.8647689307954,
+      "battles": 7707,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 19.1,
-        "webdev": 32.8,
-        "webdev-html": 30.7,
-        "webdev-react": 25.1
+        "webdev-react": 24.7,
+        "webdev-html": 32.8,
+        "webdev": 32.8
       }
     },
     {
       "rank": 136,
+      "name": "Grok 4.3",
+      "vendor": "xai",
+      "score": 1357.5,
+      "scoreLower": 1351.216597082339,
+      "scoreUpper": 1363.8190967096493,
+      "battles": 14572,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 25.6,
+        "webdev-html": 30.7,
+        "image_to_webdev": 18.9,
+        "webdev": 32.8
+      }
+    },
+    {
+      "rank": 137,
       "name": "Gemma 4 26B A4B",
       "vendor": "google",
       "score": 1357.4,
-      "scoreLower": 1340.3856344340406,
-      "scoreUpper": 1374.4412252137686,
+      "scoreLower": 1340.3965953568656,
+      "scoreUpper": 1374.4611428872104,
       "battles": 1481,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 32.8,
+        "webdev-react": 25.1,
         "webdev-html": 30.3,
-        "webdev-react": 24.5
+        "webdev": 32.8
       }
     },
     {
-      "rank": 137,
+      "rank": 138,
       "name": "Muse Glimmer",
       "vendor": "meta",
       "score": 1351.9,
-      "scoreLower": 1336.13236093337,
-      "scoreUpper": 1367.648723627639,
+      "scoreLower": 1336.150918214274,
+      "scoreUpper": 1367.670469931224,
       "battles": 1615,
       "license": "Apache-2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 32.1,
+        "webdev-react": 24.6,
         "webdev-html": 30.3,
-        "webdev-react": 24.1
-      }
-    },
-    {
-      "rank": 138,
-      "name": "Laguna M.1",
-      "vendor": "poolside",
-      "score": 1350.0,
-      "scoreLower": 1340.6086337515455,
-      "scoreUpper": 1359.3317181661637,
-      "battles": 5267,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 31.9,
-        "webdev-html": 27.2,
-        "webdev-react": 23.4
+        "webdev": 32.2
       }
     },
     {
       "rank": 139,
-      "name": "GLM-4.6",
-      "vendor": "zai",
-      "score": 1341.9,
-      "scoreLower": 1330.9947527459763,
-      "scoreUpper": 1352.7806574065698,
-      "battles": 6711,
-      "license": "MIT",
+      "name": "Laguna M.1",
+      "vendor": "poolside",
+      "score": 1349.9,
+      "scoreLower": 1340.4935841963702,
+      "scoreUpper": 1359.233200076386,
+      "battles": 5263,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 31.0,
-        "webdev-html": 29.0
+        "webdev-react": 23.9,
+        "webdev-html": 27.2,
+        "webdev": 31.9
       }
     },
     {
       "rank": 140,
+      "name": "GLM-4.6",
+      "vendor": "zai",
+      "score": 1341.7,
+      "scoreLower": 1330.8039484208257,
+      "scoreUpper": 1352.6282522668366,
+      "battles": 6703,
+      "license": "MIT",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-html": 29.0,
+        "webdev": 31.0
+      }
+    },
+    {
+      "rank": 141,
       "name": "GPT-5.2-Codex",
       "vendor": "openai",
-      "score": 1339.3,
-      "scoreLower": 1330.2225048236699,
-      "scoreUpper": 1348.2819524890024,
+      "score": 1339.2,
+      "scoreLower": 1330.1435704817727,
+      "scoreUpper": 1348.2180942732402,
       "battles": 6639,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 30.7,
+        "webdev-react": 22.8,
         "webdev-html": 28.8,
-        "webdev-react": 22.3
-      }
-    },
-    {
-      "rank": 141,
-      "name": "GPT-5.1-Codex",
-      "vendor": "openai",
-      "score": 1338.3,
-      "scoreLower": 1326.6538193277024,
-      "scoreUpper": 1349.9853530334872,
-      "battles": 4960,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 30.6,
-        "webdev-html": 28.6
+        "webdev": 30.7
       }
     },
     {
       "rank": 142,
-      "name": "MiMo-V2-Flash (Non-Thinking)",
-      "vendor": "xiaomi",
-      "score": 1332.1,
-      "scoreLower": 1322.2899952713701,
-      "scoreUpper": 1341.9853018892054,
-      "battles": 5621,
-      "license": "MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 29.8,
-        "webdev-html": 29.4,
-        "webdev-react": 20.3
-      }
-    },
-    {
-      "rank": 143,
-      "name": "Claude Haiku 4.5 (20251001)",
-      "vendor": "anthropic",
-      "score": 1330.1,
-      "scoreLower": 1325.1085877531546,
-      "scoreUpper": 1335.1763087337736,
-      "battles": 28567,
+      "name": "GPT-5.1-Codex",
+      "vendor": "openai",
+      "score": 1338.2,
+      "scoreLower": 1326.4686599161305,
+      "scoreUpper": 1349.8679814966272,
+      "battles": 4955,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 29.6,
-        "webdev-html": 25.5,
-        "webdev-react": 21.8
+        "webdev-html": 28.6,
+        "webdev": 30.6
       }
     },
     {
-      "rank": 144,
-      "name": "DeepSeek-V3.2",
-      "vendor": "deepseek",
-      "score": 1325.8,
-      "scoreLower": 1317.779484768118,
-      "scoreUpper": 1333.9051143807087,
-      "battles": 9281,
+      "rank": 143,
+      "name": "MiMo-V2-Flash (Non-Thinking)",
+      "vendor": "xiaomi",
+      "score": 1332.3,
+      "scoreLower": 1322.4753828369362,
+      "scoreUpper": 1342.189869871714,
+      "battles": 5615,
       "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 29.1,
-        "webdev-html": 24.2,
-        "webdev-react": 22.8
+        "webdev-react": 20.9,
+        "webdev-html": 29.3,
+        "webdev": 29.9
+      }
+    },
+    {
+      "rank": 144,
+      "name": "Claude Haiku 4.5 (20251001)",
+      "vendor": "anthropic",
+      "score": 1330.1,
+      "scoreLower": 1325.0450615061136,
+      "scoreUpper": 1335.1356578989876,
+      "battles": 28560,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 22.4,
+        "webdev-html": 25.5,
+        "webdev": 29.6
       }
     },
     {
       "rank": 145,
-      "name": "Kimi K2 Thinking Turbo",
-      "vendor": "moonshot",
-      "score": 1322.0,
-      "scoreLower": 1314.4618357196518,
-      "scoreUpper": 1329.5835283382858,
-      "battles": 12961,
-      "license": "Modified MIT",
+      "name": "DeepSeek-V3.2",
+      "vendor": "deepseek",
+      "score": 1325.9,
+      "scoreLower": 1317.8009041274458,
+      "scoreUpper": 1333.9454812595136,
+      "battles": 9272,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 28.7,
-        "webdev-html": 26.3,
-        "webdev-react": 20.4
+        "webdev-react": 23.3,
+        "webdev-html": 24.2,
+        "webdev": 29.2
       }
     },
     {
       "rank": 146,
-      "name": "Laguna XS.2",
-      "vendor": "poolside",
-      "score": 1303.5,
-      "scoreLower": 1292.7528387798375,
-      "scoreUpper": 1314.3082258002714,
-      "battles": 4123,
-      "license": "Apache 2.0",
+      "name": "Kimi K2 Thinking Turbo",
+      "vendor": "moonshot",
+      "score": 1322.1,
+      "scoreLower": 1314.541245190976,
+      "scoreUpper": 1329.6936352488426,
+      "battles": 12954,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 26.5,
-        "webdev-html": 22.1,
-        "webdev-react": 18.2
+        "webdev-react": 20.9,
+        "webdev-html": 26.3,
+        "webdev": 28.7
       }
     },
     {
       "rank": 147,
-      "name": "MiniMax-M2",
-      "vendor": "minimax",
-      "score": 1299.0,
-      "scoreLower": 1287.9308076346545,
-      "scoreUpper": 1309.9831743940313,
-      "battles": 6641,
+      "name": "Laguna XS.2",
+      "vendor": "poolside",
+      "score": 1303.8,
+      "scoreLower": 1292.9821785718996,
+      "scoreUpper": 1314.5476511702818,
+      "battles": 4121,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 26.0,
-        "webdev-html": 24.4
+        "webdev-react": 18.8,
+        "webdev-html": 22.1,
+        "webdev": 26.6
       }
     },
     {
       "rank": 148,
+      "name": "MiniMax-M2",
+      "vendor": "minimax",
+      "score": 1298.8,
+      "scoreLower": 1287.7323124509285,
+      "scoreUpper": 1309.7962470226003,
+      "battles": 6635,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-html": 24.4,
+        "webdev": 26.0
+      }
+    },
+    {
+      "rank": 149,
       "name": "MiMo-V2-Flash (Thinking)",
       "vendor": "xiaomi",
-      "score": 1291.4,
-      "scoreLower": 1274.8246065256976,
-      "scoreUpper": 1307.8791152259873,
+      "score": 1291.3,
+      "scoreLower": 1274.7448220490114,
+      "scoreUpper": 1307.8131485060605,
       "battles": 1662,
       "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 25.1,
+        "webdev-react": 10.6,
         "webdev-html": 28.3,
-        "webdev-react": 10.0
-      }
-    },
-    {
-      "rank": 149,
-      "name": "Qwen3-Coder-480B-A35B-Instruct",
-      "vendor": "alibaba",
-      "score": 1274.3,
-      "scoreLower": 1266.410356864064,
-      "scoreUpper": 1282.2404157218807,
-      "battles": 12592,
-      "license": "Apache 2.0",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 23.2,
-        "webdev-html": 22.1,
-        "webdev-react": 13.7
+        "webdev": 25.2
       }
     },
     {
       "rank": 150,
-      "name": "DeepSeek-V3.2-Exp",
-      "vendor": "deepseek",
-      "score": 1272.0,
-      "scoreLower": 1258.3952383614692,
-      "scoreUpper": 1285.6218998357892,
-      "battles": 3930,
-      "license": "MIT",
+      "name": "Qwen3-Coder-480B-A35B-Instruct",
+      "vendor": "alibaba",
+      "score": 1274.4,
+      "scoreLower": 1266.495902001619,
+      "scoreUpper": 1282.3492872204965,
+      "battles": 12586,
+      "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 22.9,
-        "webdev-html": 21.6
+        "webdev-react": 14.3,
+        "webdev-html": 22.0,
+        "webdev": 23.2
       }
     },
     {
       "rank": 151,
-      "name": "Mistral Medium 3.5",
-      "vendor": "mistral",
-      "score": 1263.2,
-      "scoreLower": 1248.2498525648507,
-      "scoreUpper": 1278.1516932407492,
-      "battles": 2257,
-      "license": "Modified MIT",
+      "name": "DeepSeek-V3.2-Exp",
+      "vendor": "deepseek",
+      "score": 1271.7,
+      "scoreLower": 1258.0726740452055,
+      "scoreUpper": 1285.3722127394933,
+      "battles": 3927,
+      "license": "MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 21.9,
-        "webdev-html": 24.8,
-        "webdev-react": 13.0
+        "webdev-html": 21.5,
+        "webdev": 22.9
       }
     },
     {
       "rank": 152,
-      "name": "KAT-Coder-Pro V1",
-      "vendor": "kwaikat",
-      "score": 1257.0,
-      "scoreLower": 1237.4758346291947,
-      "scoreUpper": 1276.506923415715,
-      "battles": 1496,
-      "license": "Proprietary",
+      "name": "Mistral Medium 3.5",
+      "vendor": "mistral",
+      "score": 1263.5,
+      "scoreLower": 1248.513138236361,
+      "scoreUpper": 1278.432593950874,
+      "battles": 2253,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 21.2,
-        "webdev-html": 19.9
+        "webdev-react": 13.6,
+        "webdev-html": 24.8,
+        "webdev": 21.9
       }
     },
     {
       "rank": 153,
-      "name": "Gemini 3.1 Flash-Lite Preview",
-      "vendor": "google",
-      "score": 1256.3,
-      "scoreLower": 1249.4179603595717,
-      "scoreUpper": 1263.2577917783256,
-      "battles": 14163,
+      "name": "KAT-Coder-Pro V1",
+      "vendor": "kwaikat",
+      "score": 1256.7,
+      "scoreLower": 1237.1333426977767,
+      "scoreUpper": 1276.3136407006195,
+      "battles": 1493,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 11.2,
-        "webdev": 21.1,
-        "webdev-html": 21.2,
-        "webdev-react": 12.0
+        "webdev-html": 19.9,
+        "webdev": 21.2
       }
     },
     {
       "rank": 154,
+      "name": "Gemini 3.1 Flash-Lite Preview",
+      "vendor": "google",
+      "score": 1256.4,
+      "scoreLower": 1249.4258844731617,
+      "scoreUpper": 1263.2784325107993,
+      "battles": 14174,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 12.6,
+        "webdev-html": 21.1,
+        "image_to_webdev": 10.9,
+        "webdev": 21.1
+      }
+    },
+    {
+      "rank": 155,
       "name": "Qwen3.5-35B-A3B",
       "vendor": "alibaba",
-      "score": 1252.7,
-      "scoreLower": 1235.1496389315412,
-      "scoreUpper": 1270.1582723026559,
+      "score": 1252.6,
+      "scoreLower": 1235.1293409742466,
+      "scoreUpper": 1270.1460722666911,
       "battles": 1607,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 20.7,
+        "webdev-react": 11.6,
         "webdev-html": 24.4,
-        "webdev-react": 11.0
+        "webdev": 20.7
       }
     },
     {
-      "rank": 155,
+      "rank": 156,
       "name": "GPT-5.1-Codex-Mini",
       "vendor": "openai",
-      "score": 1244.0,
-      "scoreLower": 1221.7312352883978,
-      "scoreUpper": 1266.2857773865614,
+      "score": 1243.9,
+      "scoreLower": 1221.607073765534,
+      "scoreUpper": 1266.174274660739,
       "battles": 1134,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 19.7,
-        "webdev-html": 18.5
+        "webdev-html": 18.5,
+        "webdev": 19.7
       }
     },
     {
-      "rank": 156,
+      "rank": 157,
       "name": "Qwen3.5-Flash",
       "vendor": "alibaba",
       "score": 1242.4,
-      "scoreLower": 1222.7343748011713,
-      "scoreUpper": 1262.129335789573,
+      "scoreLower": 1222.7282182809859,
+      "scoreUpper": 1262.1312839010636,
       "battles": 1319,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 19.5,
+        "webdev-react": 10.7,
         "webdev-html": 22.2,
-        "webdev-react": 10.1
-      }
-    },
-    {
-      "rank": 157,
-      "name": "Grok 4.1 Fast (Reasoning)",
-      "vendor": "xai",
-      "score": 1241.8,
-      "scoreLower": 1230.576985657008,
-      "scoreUpper": 1252.9860845986236,
-      "battles": 5439,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 19.4,
-        "webdev-html": 18.6,
-        "webdev-react": 9.2
+        "webdev": 19.5
       }
     },
     {
       "rank": 158,
-      "name": "Trinity Large Thinking",
-      "vendor": "arcee-ai",
-      "score": 1236.7,
-      "scoreLower": 1216.6357770493803,
-      "scoreUpper": 1256.8337094219523,
-      "battles": 1341,
-      "license": "Apache 2.0",
+      "name": "Grok 4.1 Fast (Reasoning)",
+      "vendor": "xai",
+      "score": 1241.5,
+      "scoreLower": 1230.3077937073467,
+      "scoreUpper": 1252.7571731623848,
+      "battles": 5433,
+      "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 18.8,
-        "webdev-html": 16.2,
-        "webdev-react": 10.4
+        "webdev-react": 9.8,
+        "webdev-html": 18.6,
+        "webdev": 19.4
       }
     },
     {
       "rank": 159,
-      "name": "Mistral Large 3",
-      "vendor": "mistral",
-      "score": 1233.9,
-      "scoreLower": 1208.1104085631791,
-      "scoreUpper": 1259.7756779984402,
-      "battles": 819,
+      "name": "Trinity Large Thinking",
+      "vendor": "arcee-ai",
+      "score": 1236.4,
+      "scoreLower": 1216.3119825926742,
+      "scoreUpper": 1256.5629612974303,
+      "battles": 1340,
       "license": "Apache 2.0",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "image_to_webdev": 16.1,
-        "webdev": 18.5,
-        "webdev-html": 17.3
+        "webdev-react": 11.0,
+        "webdev-html": 16.2,
+        "webdev": 18.8
       }
     },
     {
       "rank": 160,
+      "name": "Mistral Large 3",
+      "vendor": "mistral",
+      "score": 1233.7,
+      "scoreLower": 1207.6722535827248,
+      "scoreUpper": 1259.7933692307872,
+      "battles": 814,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-html": 17.3,
+        "image_to_webdev": 16.0,
+        "webdev": 18.5
+      }
+    },
+    {
+      "rank": 161,
       "name": "Gemini 2.5 Pro",
       "vendor": "google",
-      "score": 1227.1,
-      "scoreLower": 1211.1621610191892,
-      "scoreUpper": 1242.9603743685802,
+      "score": 1227.0,
+      "scoreLower": 1211.0497651654916,
+      "scoreUpper": 1242.8624720146263,
       "battles": 2699,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
+        "webdev-html": 16.6,
         "image_to_webdev": 0.0,
-        "webdev": 17.7,
-        "webdev-html": 16.7
+        "webdev": 17.7
       }
     },
     {
-      "rank": 161,
+      "rank": 162,
       "name": "Grok 4.1 (Thinking)",
       "vendor": "xai",
-      "score": 1216.5,
-      "scoreLower": 1191.5608079871276,
-      "scoreUpper": 1241.5182573661448,
+      "score": 1216.4,
+      "scoreLower": 1191.4461419223348,
+      "scoreUpper": 1241.4140061633639,
       "battles": 954,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 16.5,
-        "webdev-html": 15.7
-      }
-    },
-    {
-      "rank": 162,
-      "name": "Devstral 2",
-      "vendor": "mistral",
-      "score": 1195.6,
-      "scoreLower": 1174.7562556418434,
-      "scoreUpper": 1216.4100150134782,
-      "battles": 1174,
-      "license": "Modified MIT",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 14.1,
-        "webdev-html": 14.7,
-        "webdev-react": 0.0
+        "webdev-html": 15.6,
+        "webdev": 16.5
       }
     },
     {
       "rank": 163,
-      "name": "Granite 4.1 8B",
-      "vendor": "ibm",
-      "score": 1192.3,
-      "scoreLower": 1173.6023712411816,
-      "scoreUpper": 1210.9341554373489,
-      "battles": 1731,
-      "license": "Apache 2.0",
+      "name": "Devstral 2",
+      "vendor": "mistral",
+      "score": 1194.7,
+      "scoreLower": 1173.8383741475982,
+      "scoreUpper": 1215.6084626851143,
+      "battles": 1172,
+      "license": "Modified MIT",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 13.7,
-        "webdev-html": 13.4,
-        "webdev-react": 4.4
+        "webdev-react": 0.0,
+        "webdev-html": 14.7,
+        "webdev": 14.0
       }
     },
     {
       "rank": 164,
+      "name": "Granite 4.1 8B",
+      "vendor": "ibm",
+      "score": 1191.8,
+      "scoreLower": 1173.231559334486,
+      "scoreUpper": 1210.4290892889544,
+      "battles": 1744,
+      "license": "Apache 2.0",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-react": 5.0,
+        "webdev-html": 13.3,
+        "webdev": 13.7
+      }
+    },
+    {
+      "rank": 165,
       "name": "Mercury 2",
       "vendor": "inception-ai",
       "score": 1168.9,
-      "scoreLower": 1144.0477878139036,
-      "scoreUpper": 1193.8410198872184,
+      "scoreLower": 1144.0323047913498,
+      "scoreUpper": 1193.8331882434488,
       "battles": 935,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 11.0,
+        "webdev-react": 2.4,
         "webdev-html": 12.1,
-        "webdev-react": 1.7
+        "webdev": 11.0
       }
     },
     {
-      "rank": 165,
+      "rank": 166,
       "name": "Grok Code Fast 1",
       "vendor": "xai",
-      "score": 1166.1,
-      "scoreLower": 1137.7477865467313,
-      "scoreUpper": 1194.4138472230616,
+      "score": 1166.0,
+      "scoreLower": 1137.6475446102068,
+      "scoreUpper": 1194.324697387805,
       "battles": 776,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 10.7,
-        "webdev-html": 10.0
-      }
-    },
-    {
-      "rank": 166,
-      "name": "Grok 4 Fast (Reasoning)",
-      "vendor": "xai",
-      "score": 1159.0,
-      "scoreLower": 1131.5551928057102,
-      "scoreUpper": 1186.3612142420661,
-      "battles": 741,
-      "license": "Proprietary",
-      "effort": null,
-      "url": "https://lmarena.ai/leaderboard",
-      "subscores": {
-        "webdev": 9.8,
-        "webdev-html": 9.3
+        "webdev-html": 10.0,
+        "webdev": 10.7
       }
     },
     {
       "rank": 167,
+      "name": "Grok 4 Fast (Reasoning)",
+      "vendor": "xai",
+      "score": 1158.6,
+      "scoreLower": 1131.1414266598408,
+      "scoreUpper": 1186.0910339782176,
+      "battles": 740,
+      "license": "Proprietary",
+      "effort": null,
+      "url": "https://lmarena.ai/leaderboard",
+      "subscores": {
+        "webdev-html": 9.2,
+        "webdev": 9.8
+      }
+    },
+    {
+      "rank": 168,
       "name": "Devstral Medium (2507)",
       "vendor": "mistral",
-      "score": 1073.9,
-      "scoreLower": 1043.321974431491,
-      "scoreUpper": 1104.456151747565,
+      "score": 1073.8,
+      "scoreLower": 1043.230696437783,
+      "scoreUpper": 1104.3745067597656,
       "battles": 833,
       "license": "Proprietary",
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "webdev": 0.0,
-        "webdev-html": 0.0
+        "webdev-html": 0.0,
+        "webdev": 0.0
       }
     }
   ]
