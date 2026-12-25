@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798170960358,
+  "fetchedAt": 1798203106729,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -39,7 +39,7 @@
       "name": "New",
       "vendor": "Anthropic",
       "score": 1364.7,
-      "index": 86.8,
+      "index": 86.7,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/new"
@@ -49,7 +49,7 @@
       "name": "New",
       "vendor": "Anthropic",
       "score": 1340.9,
-      "index": 80.6,
+      "index": 80.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -109,7 +109,7 @@
       "name": "New",
       "vendor": "Google",
       "score": 1283.1,
-      "index": 75.3,
+      "index": 75.2,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/new"
@@ -179,7 +179,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1230.8,
-      "index": 66.5,
+      "index": 66.4,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -209,7 +209,7 @@
       "name": "New",
       "vendor": "Moonshot AI",
       "score": 1220.7,
-      "index": 64.9,
+      "index": 65.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -229,7 +229,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1203.4,
-      "index": 70.8,
+      "index": 70.7,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -259,7 +259,7 @@
       "name": "GPT-6 Sol",
       "vendor": "OpenAI",
       "score": 1175.6,
-      "index": 67.5,
+      "index": 67.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-sol"
@@ -299,7 +299,7 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "DeepSeek",
       "score": 1153.8,
-      "index": 64.7,
+      "index": 64.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/deepseek-v4-1-flash-1214"
@@ -369,7 +369,7 @@
       "name": "Claude Haiku 5.5",
       "vendor": "Anthropic",
       "score": 1110.7,
-      "index": 59.7,
+      "index": 59.6,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-haiku-5-5"
@@ -379,7 +379,7 @@
       "name": "MiMo-V2.6-Pro",
       "vendor": "Xiaomi",
       "score": 1108.0,
-      "index": 61.1,
+      "index": 61.2,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/mimo-v2-6-pro"
@@ -529,7 +529,7 @@
       "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1084.8,
-      "index": 59.1,
+      "index": 59.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/mistral-5-nano"
@@ -559,7 +559,7 @@
       "name": "GLM 5.3 Flash",
       "vendor": "Zhipu AI",
       "score": 1068.0,
-      "index": 64.2,
+      "index": 64.3,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/glm-5-3-flash"
