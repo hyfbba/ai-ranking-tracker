@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798203106729,
+  "fetchedAt": 1798237179872,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -39,7 +39,7 @@
       "name": "New",
       "vendor": "Anthropic",
       "score": 1364.7,
-      "index": 86.7,
+      "index": 86.8,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/new"
@@ -49,7 +49,7 @@
       "name": "New",
       "vendor": "Anthropic",
       "score": 1340.9,
-      "index": 80.5,
+      "index": 80.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -59,7 +59,7 @@
       "name": "Gemini 4 Neon",
       "vendor": "Google",
       "score": 1336.0,
-      "index": 78.5,
+      "index": 78.6,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gemini-4-neon"
@@ -109,7 +109,7 @@
       "name": "New",
       "vendor": "Google",
       "score": 1283.1,
-      "index": 75.2,
+      "index": 75.3,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/new"
@@ -149,7 +149,7 @@
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
       "score": 1246.9,
-      "index": 73.9,
+      "index": 74.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-2-astra"
@@ -229,7 +229,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1203.4,
-      "index": 70.7,
+      "index": 70.8,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -439,7 +439,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1101.4,
-      "index": 60.8,
+      "index": 60.9,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -469,7 +469,7 @@
       "name": "Claude Sonnet 5",
       "vendor": "Anthropic",
       "score": 1098.3,
-      "index": 61.6,
+      "index": 61.7,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-sonnet-5"
@@ -529,7 +529,7 @@
       "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1084.8,
-      "index": 59.0,
+      "index": 59.1,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/mistral-5-nano"
