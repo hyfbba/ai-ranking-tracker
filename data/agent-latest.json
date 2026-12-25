@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798150911003,
+  "fetchedAt": 1798170960358,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -269,7 +269,7 @@
       "name": "GPT-6.1 Terra",
       "vendor": "OpenAI",
       "score": 1166.4,
-      "index": 66.6,
+      "index": 66.5,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-1-terra"
@@ -306,13 +306,13 @@
     },
     {
       "rank": 31,
-      "name": "New",
+      "name": "Mistral 5 Flash",
       "vendor": "Mistral AI",
       "score": 1151.5,
       "index": 62.8,
       "priceUsdPerM": null,
       "effort": "max",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/mistral-5-flash"
     },
     {
       "rank": 32,
@@ -519,20 +519,20 @@
       "name": "Ergo 1.0",
       "vendor": "其他",
       "score": 1085.6,
-      "index": 61.3,
+      "index": 61.2,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/ergo-1-0"
     },
     {
       "rank": 53,
-      "name": "New",
+      "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1084.8,
       "index": 59.1,
       "priceUsdPerM": null,
       "effort": "max",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/mistral-5-nano"
     },
     {
       "rank": 54,
