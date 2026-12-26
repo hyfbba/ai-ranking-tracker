@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798237179872,
+  "fetchedAt": 1798257258741,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -106,13 +106,13 @@
     },
     {
       "rank": 11,
-      "name": "New",
+      "name": "Gemini Helium",
       "vendor": "Google",
       "score": 1283.1,
       "index": 75.3,
       "priceUsdPerM": null,
       "effort": "xhigh",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/gemini-helium"
     },
     {
       "rank": 12,
