@@ -1,7 +1,7 @@
 {
   "board": "text",
   "source": "Hugging Face 官方数据集",
-  "fetchedAt": 1798257258509,
+  "fetchedAt": 1798286978980,
   "resultDate": "2026-12-24",
   "entries": [
     {
@@ -18,10 +18,10 @@
       "subscores": {
         "Longer Query": 99.2,
         "Multi-Turn": 100.0,
-        "Instruction Following": 99.7,
-        "Creative Writing": 98.6,
         "Coding": 100.0,
+        "Creative Writing": 98.6,
         "Math": 100.0,
+        "Instruction Following": 99.7,
         "Hard Prompts": 100.0
       }
     },
@@ -39,10 +39,10 @@
       "subscores": {
         "Longer Query": 100.0,
         "Multi-Turn": 98.8,
-        "Instruction Following": 100.0,
-        "Creative Writing": 100.0,
         "Coding": 97.8,
+        "Creative Writing": 100.0,
         "Math": 94.1,
+        "Instruction Following": 100.0,
         "Hard Prompts": 98.4
       }
     },
@@ -60,10 +60,10 @@
       "subscores": {
         "Longer Query": 98.3,
         "Multi-Turn": 98.2,
-        "Instruction Following": 98.6,
-        "Creative Writing": 97.0,
         "Coding": 97.3,
+        "Creative Writing": 97.0,
         "Math": 94.9,
+        "Instruction Following": 98.6,
         "Hard Prompts": 97.2
       }
     },
@@ -81,10 +81,10 @@
       "subscores": {
         "Longer Query": 97.1,
         "Multi-Turn": 96.0,
-        "Instruction Following": 98.2,
-        "Creative Writing": 96.8,
         "Coding": 97.7,
+        "Creative Writing": 96.8,
         "Math": 94.2,
+        "Instruction Following": 98.2,
         "Hard Prompts": 97.4
       }
     },
@@ -102,10 +102,10 @@
       "subscores": {
         "Longer Query": 93.9,
         "Multi-Turn": 91.6,
-        "Instruction Following": 96.0,
-        "Creative Writing": 94.1,
         "Coding": 95.4,
+        "Creative Writing": 94.1,
         "Math": 93.5,
+        "Instruction Following": 96.0,
         "Hard Prompts": 94.8
       }
     },
@@ -123,10 +123,10 @@
       "subscores": {
         "Longer Query": 94.5,
         "Multi-Turn": 93.3,
-        "Instruction Following": 97.3,
-        "Creative Writing": 95.8,
         "Coding": 96.3,
+        "Creative Writing": 95.8,
         "Math": 91.2,
+        "Instruction Following": 97.3,
         "Hard Prompts": 95.0
       }
     },
@@ -144,10 +144,10 @@
       "subscores": {
         "Longer Query": 90.5,
         "Multi-Turn": 94.0,
-        "Instruction Following": 92.8,
-        "Creative Writing": 90.6,
         "Coding": 95.0,
+        "Creative Writing": 90.6,
         "Math": 88.9,
+        "Instruction Following": 92.8,
         "Hard Prompts": 93.8
       }
     },
@@ -165,10 +165,10 @@
       "subscores": {
         "Longer Query": 93.6,
         "Multi-Turn": 92.3,
-        "Instruction Following": 95.0,
-        "Creative Writing": 94.5,
         "Coding": 93.7,
+        "Creative Writing": 94.5,
         "Math": 93.7,
+        "Instruction Following": 95.0,
         "Hard Prompts": 94.1
       }
     },
@@ -186,10 +186,10 @@
       "subscores": {
         "Longer Query": 92.5,
         "Multi-Turn": 92.3,
-        "Instruction Following": 95.8,
-        "Creative Writing": 91.3,
         "Coding": 95.7,
+        "Creative Writing": 91.3,
         "Math": 93.7,
+        "Instruction Following": 95.8,
         "Hard Prompts": 94.7
       }
     },
@@ -207,10 +207,10 @@
       "subscores": {
         "Longer Query": 92.8,
         "Multi-Turn": 94.5,
-        "Instruction Following": 93.6,
-        "Creative Writing": 94.4,
         "Coding": 96.4,
+        "Creative Writing": 94.4,
         "Math": 90.9,
+        "Instruction Following": 93.6,
         "Hard Prompts": 94.0
       }
     },
@@ -228,10 +228,10 @@
       "subscores": {
         "Longer Query": 92.9,
         "Multi-Turn": 93.9,
-        "Instruction Following": 96.3,
-        "Creative Writing": 92.6,
         "Coding": 96.0,
+        "Creative Writing": 92.6,
         "Math": 91.8,
+        "Instruction Following": 96.3,
         "Hard Prompts": 94.7
       }
     },
@@ -249,10 +249,10 @@
       "subscores": {
         "Longer Query": 91.7,
         "Multi-Turn": 92.9,
-        "Instruction Following": 93.2,
-        "Creative Writing": 92.0,
         "Coding": 93.2,
+        "Creative Writing": 92.0,
         "Math": 92.1,
+        "Instruction Following": 93.2,
         "Hard Prompts": 93.0
       }
     },
@@ -270,10 +270,10 @@
       "subscores": {
         "Longer Query": 90.5,
         "Multi-Turn": 88.9,
-        "Instruction Following": 92.7,
-        "Creative Writing": 88.3,
         "Coding": 96.0,
+        "Creative Writing": 88.3,
         "Math": 88.9,
+        "Instruction Following": 92.7,
         "Hard Prompts": 93.1
       }
     },
@@ -291,10 +291,10 @@
       "subscores": {
         "Longer Query": 88.0,
         "Multi-Turn": 91.3,
-        "Instruction Following": 91.0,
-        "Creative Writing": 88.3,
         "Coding": 93.4,
+        "Creative Writing": 88.3,
         "Math": 87.9,
+        "Instruction Following": 91.0,
         "Hard Prompts": 91.9
       }
     },
@@ -312,10 +312,10 @@
       "subscores": {
         "Longer Query": 91.8,
         "Multi-Turn": 93.1,
-        "Instruction Following": 94.0,
-        "Creative Writing": 91.4,
         "Coding": 94.3,
+        "Creative Writing": 91.4,
         "Math": 91.7,
+        "Instruction Following": 94.0,
         "Hard Prompts": 92.7
       }
     },
@@ -333,10 +333,10 @@
       "subscores": {
         "Longer Query": 90.9,
         "Multi-Turn": 93.2,
-        "Instruction Following": 93.3,
-        "Creative Writing": 90.4,
         "Coding": 94.4,
+        "Creative Writing": 90.4,
         "Math": 89.2,
+        "Instruction Following": 93.3,
         "Hard Prompts": 92.5
       }
     },
@@ -354,10 +354,10 @@
       "subscores": {
         "Longer Query": 89.3,
         "Multi-Turn": 91.0,
-        "Instruction Following": 91.7,
-        "Creative Writing": 90.3,
         "Coding": 92.4,
+        "Creative Writing": 90.3,
         "Math": 90.4,
+        "Instruction Following": 91.7,
         "Hard Prompts": 91.6
       }
     },
@@ -375,10 +375,10 @@
       "subscores": {
         "Longer Query": 89.5,
         "Multi-Turn": 91.5,
-        "Instruction Following": 91.9,
-        "Creative Writing": 90.0,
         "Coding": 92.6,
+        "Creative Writing": 90.0,
         "Math": 90.3,
+        "Instruction Following": 91.9,
         "Hard Prompts": 91.9
       }
     },
@@ -396,10 +396,10 @@
       "subscores": {
         "Longer Query": 85.8,
         "Multi-Turn": 92.1,
-        "Instruction Following": 89.1,
-        "Creative Writing": 84.8,
         "Coding": 92.8,
+        "Creative Writing": 84.8,
         "Math": 86.2,
+        "Instruction Following": 89.1,
         "Hard Prompts": 91.0
       }
     },
@@ -417,10 +417,10 @@
       "subscores": {
         "Longer Query": 87.3,
         "Multi-Turn": 90.2,
-        "Instruction Following": 89.3,
-        "Creative Writing": 88.2,
         "Coding": 91.5,
+        "Creative Writing": 88.2,
         "Math": 90.2,
+        "Instruction Following": 89.3,
         "Hard Prompts": 90.5
       }
     },
@@ -438,10 +438,10 @@
       "subscores": {
         "Longer Query": 87.0,
         "Multi-Turn": 90.8,
-        "Instruction Following": 89.1,
-        "Creative Writing": 89.8,
         "Coding": 90.3,
+        "Creative Writing": 89.8,
         "Math": 87.5,
+        "Instruction Following": 89.1,
         "Hard Prompts": 89.9
       }
     },
@@ -459,10 +459,10 @@
       "subscores": {
         "Longer Query": 89.5,
         "Multi-Turn": 88.4,
-        "Instruction Following": 92.1,
-        "Creative Writing": 93.7,
         "Coding": 91.0,
+        "Creative Writing": 93.7,
         "Math": 88.7,
+        "Instruction Following": 92.1,
         "Hard Prompts": 90.3
       }
     },
@@ -480,10 +480,10 @@
       "subscores": {
         "Longer Query": 85.3,
         "Multi-Turn": 90.5,
-        "Instruction Following": 88.1,
-        "Creative Writing": 89.7,
         "Coding": 90.1,
+        "Creative Writing": 89.7,
         "Math": 86.1,
+        "Instruction Following": 88.1,
         "Hard Prompts": 89.4
       }
     },
@@ -501,10 +501,10 @@
       "subscores": {
         "Longer Query": 85.9,
         "Multi-Turn": 90.4,
-        "Instruction Following": 89.4,
-        "Creative Writing": 87.6,
         "Coding": 91.2,
+        "Creative Writing": 87.6,
         "Math": 89.9,
+        "Instruction Following": 89.4,
         "Hard Prompts": 90.1
       }
     },
@@ -522,10 +522,10 @@
       "subscores": {
         "Longer Query": 83.8,
         "Multi-Turn": 90.6,
-        "Instruction Following": 88.0,
-        "Creative Writing": 83.7,
         "Coding": 92.1,
+        "Creative Writing": 83.7,
         "Math": 86.8,
+        "Instruction Following": 88.0,
         "Hard Prompts": 90.2
       }
     },
@@ -543,10 +543,10 @@
       "subscores": {
         "Longer Query": 88.1,
         "Multi-Turn": 89.6,
-        "Instruction Following": 91.3,
-        "Creative Writing": 86.6,
         "Coding": 92.2,
+        "Creative Writing": 86.6,
         "Math": 89.5,
+        "Instruction Following": 91.3,
         "Hard Prompts": 91.0
       }
     },
@@ -564,10 +564,10 @@
       "subscores": {
         "Longer Query": 88.8,
         "Multi-Turn": 91.1,
-        "Instruction Following": 91.7,
-        "Creative Writing": 86.6,
         "Coding": 92.8,
+        "Creative Writing": 86.6,
         "Math": 89.2,
+        "Instruction Following": 91.7,
         "Hard Prompts": 91.1
       }
     },
@@ -585,10 +585,10 @@
       "subscores": {
         "Longer Query": 81.8,
         "Multi-Turn": 89.9,
-        "Instruction Following": 86.1,
-        "Creative Writing": 86.6,
         "Coding": 90.1,
+        "Creative Writing": 86.6,
         "Math": 83.8,
+        "Instruction Following": 86.1,
         "Hard Prompts": 88.7
       }
     },
@@ -606,10 +606,10 @@
       "subscores": {
         "Longer Query": 87.0,
         "Multi-Turn": 89.8,
-        "Instruction Following": 88.5,
-        "Creative Writing": 85.1,
         "Coding": 91.9,
+        "Creative Writing": 85.1,
         "Math": 87.2,
+        "Instruction Following": 88.5,
         "Hard Prompts": 89.5
       }
     },
@@ -627,10 +627,10 @@
       "subscores": {
         "Longer Query": 87.3,
         "Multi-Turn": 89.7,
-        "Instruction Following": 90.7,
-        "Creative Writing": 86.0,
         "Coding": 91.5,
+        "Creative Writing": 86.0,
         "Math": 87.6,
+        "Instruction Following": 90.7,
         "Hard Prompts": 90.4
       }
     },
@@ -648,10 +648,10 @@
       "subscores": {
         "Longer Query": 86.4,
         "Multi-Turn": 89.8,
-        "Instruction Following": 89.4,
-        "Creative Writing": 87.7,
         "Coding": 90.7,
+        "Creative Writing": 87.7,
         "Math": 86.0,
+        "Instruction Following": 89.4,
         "Hard Prompts": 89.8
       }
     },
@@ -669,10 +669,10 @@
       "subscores": {
         "Longer Query": 86.7,
         "Multi-Turn": 89.2,
-        "Instruction Following": 90.8,
-        "Creative Writing": 84.5,
         "Coding": 93.3,
+        "Creative Writing": 84.5,
         "Math": 90.4,
+        "Instruction Following": 90.8,
         "Hard Prompts": 90.5
       }
     },
@@ -690,10 +690,10 @@
       "subscores": {
         "Longer Query": 87.5,
         "Multi-Turn": 87.4,
-        "Instruction Following": 91.3,
-        "Creative Writing": 87.5,
         "Coding": 92.3,
+        "Creative Writing": 87.5,
         "Math": 87.6,
+        "Instruction Following": 91.3,
         "Hard Prompts": 90.2
       }
     },
@@ -711,10 +711,10 @@
       "subscores": {
         "Longer Query": 86.6,
         "Multi-Turn": 88.7,
-        "Instruction Following": 89.3,
-        "Creative Writing": 86.8,
         "Coding": 90.8,
+        "Creative Writing": 86.8,
         "Math": 87.3,
+        "Instruction Following": 89.3,
         "Hard Prompts": 89.5
       }
     },
@@ -732,10 +732,10 @@
       "subscores": {
         "Longer Query": 85.6,
         "Multi-Turn": 90.4,
-        "Instruction Following": 89.6,
-        "Creative Writing": 83.9,
         "Coding": 91.9,
+        "Creative Writing": 83.9,
         "Math": 87.8,
+        "Instruction Following": 89.6,
         "Hard Prompts": 90.0
       }
     },
@@ -753,9 +753,9 @@
       "subscores": {
         "Longer Query": 84.8,
         "Multi-Turn": 87.3,
-        "Instruction Following": 89.8,
-        "Creative Writing": 88.7,
         "Coding": 90.5,
+        "Creative Writing": 88.7,
+        "Instruction Following": 89.8,
         "Hard Prompts": 88.6
       }
     },
@@ -773,10 +773,10 @@
       "subscores": {
         "Longer Query": 83.8,
         "Multi-Turn": 89.0,
-        "Instruction Following": 88.6,
-        "Creative Writing": 84.3,
         "Coding": 90.8,
+        "Creative Writing": 84.3,
         "Math": 87.1,
+        "Instruction Following": 88.6,
         "Hard Prompts": 89.5
       }
     },
@@ -794,10 +794,10 @@
       "subscores": {
         "Longer Query": 82.0,
         "Multi-Turn": 89.0,
-        "Instruction Following": 85.3,
-        "Creative Writing": 86.4,
         "Coding": 87.7,
+        "Creative Writing": 86.4,
         "Math": 85.8,
+        "Instruction Following": 85.3,
         "Hard Prompts": 87.6
       }
     },
@@ -815,10 +815,10 @@
       "subscores": {
         "Longer Query": 84.0,
         "Multi-Turn": 89.1,
-        "Instruction Following": 86.9,
-        "Creative Writing": 82.6,
         "Coding": 93.1,
+        "Creative Writing": 82.6,
         "Math": 81.3,
+        "Instruction Following": 86.9,
         "Hard Prompts": 88.9
       }
     },
@@ -836,10 +836,10 @@
       "subscores": {
         "Longer Query": 86.9,
         "Multi-Turn": 89.6,
-        "Instruction Following": 90.4,
-        "Creative Writing": 83.9,
         "Coding": 92.2,
+        "Creative Writing": 83.9,
         "Math": 86.8,
+        "Instruction Following": 90.4,
         "Hard Prompts": 90.0
       }
     },
@@ -857,10 +857,10 @@
       "subscores": {
         "Longer Query": 84.6,
         "Multi-Turn": 89.1,
-        "Instruction Following": 87.3,
-        "Creative Writing": 86.0,
         "Coding": 90.6,
+        "Creative Writing": 86.0,
         "Math": 85.7,
+        "Instruction Following": 87.3,
         "Hard Prompts": 88.5
       }
     },
@@ -878,10 +878,10 @@
       "subscores": {
         "Longer Query": 87.5,
         "Multi-Turn": 89.6,
-        "Instruction Following": 90.6,
-        "Creative Writing": 86.3,
         "Coding": 91.2,
+        "Creative Writing": 86.3,
         "Math": 87.3,
+        "Instruction Following": 90.6,
         "Hard Prompts": 89.7
       }
     },
@@ -899,9 +899,9 @@
       "subscores": {
         "Longer Query": 84.6,
         "Multi-Turn": 86.6,
-        "Instruction Following": 90.1,
-        "Creative Writing": 84.8,
         "Coding": 91.2,
+        "Creative Writing": 84.8,
+        "Instruction Following": 90.1,
         "Hard Prompts": 88.8
       }
     },
@@ -919,9 +919,9 @@
       "subscores": {
         "Longer Query": 84.5,
         "Multi-Turn": 85.3,
-        "Instruction Following": 88.3,
-        "Creative Writing": 88.5,
         "Coding": 88.3,
+        "Creative Writing": 88.5,
+        "Instruction Following": 88.3,
         "Hard Prompts": 87.0
       }
     },
@@ -939,10 +939,10 @@
       "subscores": {
         "Longer Query": 86.6,
         "Multi-Turn": 88.0,
-        "Instruction Following": 90.4,
-        "Creative Writing": 83.6,
         "Coding": 92.6,
+        "Creative Writing": 83.6,
         "Math": 84.2,
+        "Instruction Following": 90.4,
         "Hard Prompts": 89.9
       }
     },
@@ -960,10 +960,10 @@
       "subscores": {
         "Longer Query": 81.7,
         "Multi-Turn": 86.7,
-        "Instruction Following": 85.3,
-        "Creative Writing": 86.1,
         "Coding": 86.8,
+        "Creative Writing": 86.1,
         "Math": 82.7,
+        "Instruction Following": 85.3,
         "Hard Prompts": 86.4
       }
     },
@@ -981,10 +981,10 @@
       "subscores": {
         "Longer Query": 86.7,
         "Multi-Turn": 87.9,
-        "Instruction Following": 91.2,
-        "Creative Writing": 85.7,
         "Coding": 91.7,
+        "Creative Writing": 85.7,
         "Math": 85.3,
+        "Instruction Following": 91.2,
         "Hard Prompts": 89.7
       }
     },
@@ -1002,10 +1002,10 @@
       "subscores": {
         "Longer Query": 84.6,
         "Multi-Turn": 87.4,
-        "Instruction Following": 89.6,
-        "Creative Writing": 84.6,
         "Coding": 91.2,
+        "Creative Writing": 84.6,
         "Math": 86.9,
+        "Instruction Following": 89.6,
         "Hard Prompts": 88.5
       }
     },
@@ -1023,10 +1023,10 @@
       "subscores": {
         "Longer Query": 84.9,
         "Multi-Turn": 86.9,
-        "Instruction Following": 87.2,
-        "Creative Writing": 83.4,
         "Coding": 91.0,
+        "Creative Writing": 83.4,
         "Math": 85.9,
+        "Instruction Following": 87.2,
         "Hard Prompts": 88.3
       }
     },
@@ -1044,10 +1044,10 @@
       "subscores": {
         "Longer Query": 82.4,
         "Multi-Turn": 87.6,
-        "Instruction Following": 85.6,
-        "Creative Writing": 84.0,
         "Coding": 89.0,
+        "Creative Writing": 84.0,
         "Math": 84.8,
+        "Instruction Following": 85.6,
         "Hard Prompts": 86.9
       }
     },
@@ -1065,10 +1065,10 @@
       "subscores": {
         "Longer Query": 83.2,
         "Multi-Turn": 88.5,
-        "Instruction Following": 86.6,
-        "Creative Writing": 85.1,
         "Coding": 88.8,
+        "Creative Writing": 85.1,
         "Math": 81.6,
+        "Instruction Following": 86.6,
         "Hard Prompts": 87.2
       }
     },
@@ -1086,10 +1086,10 @@
       "subscores": {
         "Longer Query": 79.7,
         "Multi-Turn": 87.1,
-        "Instruction Following": 83.2,
-        "Creative Writing": 83.3,
         "Coding": 87.6,
+        "Creative Writing": 83.3,
         "Math": 83.1,
+        "Instruction Following": 83.2,
         "Hard Prompts": 86.0
       }
     },
@@ -1107,10 +1107,10 @@
       "subscores": {
         "Longer Query": 82.0,
         "Multi-Turn": 86.0,
-        "Instruction Following": 86.6,
-        "Creative Writing": 78.7,
         "Coding": 92.1,
+        "Creative Writing": 78.7,
         "Math": 85.6,
+        "Instruction Following": 86.6,
         "Hard Prompts": 88.3
       }
     },
@@ -1128,10 +1128,10 @@
       "subscores": {
         "Longer Query": 78.8,
         "Multi-Turn": 86.7,
-        "Instruction Following": 83.2,
-        "Creative Writing": 83.8,
         "Coding": 87.5,
+        "Creative Writing": 83.8,
         "Math": 81.4,
+        "Instruction Following": 83.2,
         "Hard Prompts": 85.7
       }
     },
@@ -1149,10 +1149,10 @@
       "subscores": {
         "Longer Query": 86.6,
         "Multi-Turn": 88.4,
-        "Instruction Following": 90.0,
-        "Creative Writing": 84.6,
         "Coding": 92.0,
+        "Creative Writing": 84.6,
         "Math": 83.8,
+        "Instruction Following": 90.0,
         "Hard Prompts": 88.9
       }
     },
@@ -1170,10 +1170,10 @@
       "subscores": {
         "Longer Query": 82.4,
         "Multi-Turn": 87.0,
-        "Instruction Following": 87.7,
-        "Creative Writing": 80.9,
         "Coding": 90.5,
+        "Creative Writing": 80.9,
         "Math": 84.3,
+        "Instruction Following": 87.7,
         "Hard Prompts": 88.2
       }
     },
@@ -1191,10 +1191,10 @@
       "subscores": {
         "Longer Query": 80.7,
         "Multi-Turn": 85.6,
-        "Instruction Following": 84.0,
-        "Creative Writing": 74.7,
         "Coding": 90.4,
+        "Creative Writing": 74.7,
         "Math": 81.0,
+        "Instruction Following": 84.0,
         "Hard Prompts": 87.0
       }
     },
@@ -1212,10 +1212,10 @@
       "subscores": {
         "Longer Query": 78.2,
         "Multi-Turn": 85.3,
-        "Instruction Following": 82.4,
-        "Creative Writing": 80.0,
         "Coding": 89.0,
+        "Creative Writing": 80.0,
         "Math": 81.1,
+        "Instruction Following": 82.4,
         "Hard Prompts": 86.3
       }
     },
@@ -1233,10 +1233,10 @@
       "subscores": {
         "Longer Query": 86.4,
         "Multi-Turn": 87.7,
-        "Instruction Following": 90.7,
-        "Creative Writing": 84.8,
         "Coding": 92.6,
+        "Creative Writing": 84.8,
         "Math": 84.5,
+        "Instruction Following": 90.7,
         "Hard Prompts": 88.6
       }
     },
@@ -1254,10 +1254,10 @@
       "subscores": {
         "Longer Query": 83.9,
         "Multi-Turn": 86.9,
-        "Instruction Following": 86.5,
-        "Creative Writing": 84.4,
         "Coding": 89.4,
+        "Creative Writing": 84.4,
         "Math": 83.5,
+        "Instruction Following": 86.5,
         "Hard Prompts": 87.2
       }
     },
@@ -1275,10 +1275,10 @@
       "subscores": {
         "Longer Query": 83.0,
         "Multi-Turn": 86.7,
-        "Instruction Following": 88.5,
-        "Creative Writing": 81.6,
         "Coding": 91.4,
+        "Creative Writing": 81.6,
         "Math": 86.4,
+        "Instruction Following": 88.5,
         "Hard Prompts": 87.8
       }
     },
@@ -1296,10 +1296,10 @@
       "subscores": {
         "Longer Query": 83.1,
         "Multi-Turn": 86.9,
-        "Instruction Following": 85.6,
-        "Creative Writing": 83.6,
         "Coding": 88.9,
+        "Creative Writing": 83.6,
         "Math": 84.2,
+        "Instruction Following": 85.6,
         "Hard Prompts": 86.6
       }
     },
@@ -1317,10 +1317,10 @@
       "subscores": {
         "Longer Query": 81.1,
         "Multi-Turn": 87.1,
-        "Instruction Following": 84.2,
-        "Creative Writing": 83.9,
         "Coding": 87.9,
+        "Creative Writing": 83.9,
         "Math": 81.1,
+        "Instruction Following": 84.2,
         "Hard Prompts": 86.0
       }
     },
@@ -1338,10 +1338,10 @@
       "subscores": {
         "Longer Query": 79.6,
         "Multi-Turn": 81.5,
-        "Instruction Following": 82.8,
-        "Creative Writing": 79.2,
         "Coding": 88.6,
+        "Creative Writing": 79.2,
         "Math": 83.4,
+        "Instruction Following": 82.8,
         "Hard Prompts": 86.1
       }
     },
@@ -1359,10 +1359,10 @@
       "subscores": {
         "Longer Query": 81.2,
         "Multi-Turn": 85.8,
-        "Instruction Following": 85.2,
-        "Creative Writing": 84.4,
         "Coding": 86.9,
+        "Creative Writing": 84.4,
         "Math": 83.2,
+        "Instruction Following": 85.2,
         "Hard Prompts": 86.1
       }
     },
@@ -1380,10 +1380,10 @@
       "subscores": {
         "Longer Query": 83.0,
         "Multi-Turn": 86.8,
-        "Instruction Following": 86.8,
-        "Creative Writing": 84.1,
         "Coding": 88.5,
+        "Creative Writing": 84.1,
         "Math": 80.6,
+        "Instruction Following": 86.8,
         "Hard Prompts": 86.6
       }
     },
@@ -1401,10 +1401,10 @@
       "subscores": {
         "Longer Query": 78.0,
         "Multi-Turn": 86.5,
-        "Instruction Following": 82.5,
-        "Creative Writing": 84.1,
         "Coding": 86.2,
+        "Creative Writing": 84.1,
         "Math": 80.4,
+        "Instruction Following": 82.5,
         "Hard Prompts": 84.8
       }
     },
@@ -1422,10 +1422,10 @@
       "subscores": {
         "Longer Query": 80.7,
         "Multi-Turn": 85.7,
-        "Instruction Following": 84.5,
-        "Creative Writing": 81.8,
         "Coding": 89.2,
+        "Creative Writing": 81.8,
         "Math": 85.2,
+        "Instruction Following": 84.5,
         "Hard Prompts": 86.2
       }
     },
@@ -1443,10 +1443,10 @@
       "subscores": {
         "Longer Query": 77.0,
         "Multi-Turn": 84.3,
-        "Instruction Following": 82.3,
-        "Creative Writing": 82.5,
         "Coding": 87.0,
+        "Creative Writing": 82.5,
         "Math": 80.9,
+        "Instruction Following": 82.3,
         "Hard Prompts": 85.2
       }
     },
@@ -1464,10 +1464,10 @@
       "subscores": {
         "Longer Query": 84.0,
         "Multi-Turn": 86.0,
-        "Instruction Following": 88.0,
-        "Creative Writing": 82.4,
         "Coding": 91.8,
+        "Creative Writing": 82.4,
         "Math": 84.3,
+        "Instruction Following": 88.0,
         "Hard Prompts": 87.8
       }
     },
@@ -1485,10 +1485,10 @@
       "subscores": {
         "Longer Query": 81.1,
         "Multi-Turn": 86.7,
-        "Instruction Following": 85.0,
-        "Creative Writing": 81.1,
         "Coding": 87.6,
+        "Creative Writing": 81.1,
         "Math": 84.5,
+        "Instruction Following": 85.0,
         "Hard Prompts": 85.6
       }
     },
@@ -1506,10 +1506,10 @@
       "subscores": {
         "Longer Query": 79.6,
         "Multi-Turn": 85.3,
-        "Instruction Following": 84.3,
-        "Creative Writing": 78.4,
         "Coding": 88.5,
+        "Creative Writing": 78.4,
         "Math": 87.1,
+        "Instruction Following": 84.3,
         "Hard Prompts": 86.0
       }
     },
@@ -1527,10 +1527,10 @@
       "subscores": {
         "Longer Query": 81.2,
         "Multi-Turn": 85.1,
-        "Instruction Following": 85.2,
-        "Creative Writing": 76.4,
         "Coding": 90.1,
+        "Creative Writing": 76.4,
         "Math": 83.8,
+        "Instruction Following": 85.2,
         "Hard Prompts": 86.8
       }
     },
@@ -1548,10 +1548,10 @@
       "subscores": {
         "Longer Query": 82.2,
         "Multi-Turn": 85.0,
-        "Instruction Following": 86.3,
-        "Creative Writing": 81.1,
         "Coding": 90.0,
+        "Creative Writing": 81.1,
         "Math": 85.1,
+        "Instruction Following": 86.3,
         "Hard Prompts": 87.3
       }
     },
@@ -1569,10 +1569,10 @@
       "subscores": {
         "Longer Query": 75.1,
         "Multi-Turn": 81.4,
-        "Instruction Following": 80.8,
-        "Creative Writing": 81.8,
         "Coding": 83.9,
+        "Creative Writing": 81.8,
         "Math": 77.5,
+        "Instruction Following": 80.8,
         "Hard Prompts": 84.4
       }
     },
@@ -1590,10 +1590,10 @@
       "subscores": {
         "Longer Query": 81.3,
         "Multi-Turn": 86.3,
-        "Instruction Following": 86.1,
-        "Creative Writing": 82.5,
         "Coding": 86.9,
+        "Creative Writing": 82.5,
         "Math": 82.3,
+        "Instruction Following": 86.1,
         "Hard Prompts": 86.6
       }
     },
@@ -1611,10 +1611,10 @@
       "subscores": {
         "Longer Query": 78.3,
         "Multi-Turn": 87.0,
-        "Instruction Following": 82.5,
-        "Creative Writing": 83.6,
         "Coding": 85.0,
+        "Creative Writing": 83.6,
         "Math": 82.4,
+        "Instruction Following": 82.5,
         "Hard Prompts": 84.4
       }
     },
@@ -1632,10 +1632,10 @@
       "subscores": {
         "Longer Query": 83.9,
         "Multi-Turn": 86.9,
-        "Instruction Following": 87.5,
-        "Creative Writing": 80.9,
         "Coding": 90.3,
+        "Creative Writing": 80.9,
         "Math": 84.8,
+        "Instruction Following": 87.5,
         "Hard Prompts": 87.2
       }
     },
@@ -1653,10 +1653,10 @@
       "subscores": {
         "Longer Query": 81.0,
         "Multi-Turn": 85.0,
-        "Instruction Following": 84.5,
-        "Creative Writing": 79.8,
         "Coding": 88.5,
+        "Creative Writing": 79.8,
         "Math": 85.7,
+        "Instruction Following": 84.5,
         "Hard Prompts": 85.8
       }
     },
@@ -1674,10 +1674,10 @@
       "subscores": {
         "Longer Query": 84.5,
         "Multi-Turn": 84.8,
-        "Instruction Following": 87.3,
-        "Creative Writing": 82.0,
         "Coding": 89.4,
+        "Creative Writing": 82.0,
         "Math": 86.5,
+        "Instruction Following": 87.3,
         "Hard Prompts": 86.5
       }
     },
@@ -1695,10 +1695,10 @@
       "subscores": {
         "Longer Query": 77.3,
         "Multi-Turn": 83.6,
-        "Instruction Following": 81.9,
-        "Creative Writing": 80.6,
         "Coding": 86.4,
+        "Creative Writing": 80.6,
         "Math": 80.2,
+        "Instruction Following": 81.9,
         "Hard Prompts": 84.6
       }
     },
@@ -1716,10 +1716,10 @@
       "subscores": {
         "Longer Query": 79.8,
         "Multi-Turn": 85.9,
-        "Instruction Following": 83.1,
-        "Creative Writing": 79.3,
         "Coding": 87.2,
+        "Creative Writing": 79.3,
         "Math": 82.1,
+        "Instruction Following": 83.1,
         "Hard Prompts": 85.6
       }
     },
@@ -1737,10 +1737,10 @@
       "subscores": {
         "Longer Query": 86.0,
         "Multi-Turn": 88.2,
-        "Instruction Following": 88.2,
-        "Creative Writing": 84.5,
         "Coding": 90.5,
+        "Creative Writing": 84.5,
         "Math": 78.7,
+        "Instruction Following": 88.2,
         "Hard Prompts": 87.2
       }
     },
@@ -1758,10 +1758,10 @@
       "subscores": {
         "Longer Query": 78.1,
         "Multi-Turn": 87.4,
-        "Instruction Following": 82.7,
-        "Creative Writing": 79.0,
         "Coding": 86.2,
+        "Creative Writing": 79.0,
         "Math": 80.5,
+        "Instruction Following": 82.7,
         "Hard Prompts": 85.2
       }
     },
@@ -1779,10 +1779,10 @@
       "subscores": {
         "Longer Query": 80.4,
         "Multi-Turn": 85.8,
-        "Instruction Following": 83.7,
-        "Creative Writing": 79.3,
         "Coding": 88.1,
+        "Creative Writing": 79.3,
         "Math": 83.2,
+        "Instruction Following": 83.7,
         "Hard Prompts": 85.5
       }
     },
@@ -1800,10 +1800,10 @@
       "subscores": {
         "Longer Query": 74.7,
         "Multi-Turn": 84.0,
-        "Instruction Following": 79.9,
-        "Creative Writing": 79.5,
         "Coding": 86.0,
+        "Creative Writing": 79.5,
         "Math": 79.0,
+        "Instruction Following": 79.9,
         "Hard Prompts": 83.8
       }
     },
@@ -1821,10 +1821,10 @@
       "subscores": {
         "Longer Query": 76.2,
         "Multi-Turn": 84.9,
-        "Instruction Following": 80.6,
-        "Creative Writing": 80.5,
         "Coding": 85.9,
+        "Creative Writing": 80.5,
         "Math": 78.2,
+        "Instruction Following": 80.6,
         "Hard Prompts": 84.1
       }
     },
@@ -1842,10 +1842,10 @@
       "subscores": {
         "Longer Query": 80.1,
         "Multi-Turn": 85.0,
-        "Instruction Following": 83.7,
-        "Creative Writing": 79.5,
         "Coding": 88.5,
+        "Creative Writing": 79.5,
         "Math": 82.3,
+        "Instruction Following": 83.7,
         "Hard Prompts": 85.6
       }
     },
@@ -1863,10 +1863,10 @@
       "subscores": {
         "Longer Query": 82.8,
         "Multi-Turn": 87.2,
-        "Instruction Following": 86.5,
-        "Creative Writing": 81.1,
         "Coding": 89.5,
+        "Creative Writing": 81.1,
         "Math": 82.2,
+        "Instruction Following": 86.5,
         "Hard Prompts": 86.7
       }
     },
@@ -1884,10 +1884,10 @@
       "subscores": {
         "Longer Query": 78.9,
         "Multi-Turn": 86.0,
-        "Instruction Following": 82.1,
-        "Creative Writing": 79.2,
         "Coding": 87.0,
+        "Creative Writing": 79.2,
         "Math": 79.0,
+        "Instruction Following": 82.1,
         "Hard Prompts": 85.0
       }
     },
@@ -1905,10 +1905,10 @@
       "subscores": {
         "Longer Query": 79.5,
         "Multi-Turn": 86.1,
-        "Instruction Following": 83.2,
-        "Creative Writing": 81.9,
         "Coding": 87.0,
+        "Creative Writing": 81.9,
         "Math": 80.6,
+        "Instruction Following": 83.2,
         "Hard Prompts": 84.8
       }
     },
@@ -1926,10 +1926,10 @@
       "subscores": {
         "Longer Query": 78.3,
         "Multi-Turn": 85.4,
-        "Instruction Following": 83.4,
-        "Creative Writing": 79.3,
         "Coding": 86.3,
+        "Creative Writing": 79.3,
         "Math": 85.6,
+        "Instruction Following": 83.4,
         "Hard Prompts": 84.6
       }
     },
@@ -1947,10 +1947,10 @@
       "subscores": {
         "Longer Query": 85.8,
         "Multi-Turn": 86.8,
-        "Instruction Following": 88.1,
-        "Creative Writing": 82.1,
         "Coding": 90.9,
+        "Creative Writing": 82.1,
         "Math": 82.6,
+        "Instruction Following": 88.1,
         "Hard Prompts": 87.2
       }
     },
@@ -1968,10 +1968,10 @@
       "subscores": {
         "Longer Query": 79.3,
         "Multi-Turn": 86.2,
-        "Instruction Following": 83.3,
-        "Creative Writing": 79.3,
         "Coding": 87.3,
+        "Creative Writing": 79.3,
         "Math": 79.5,
+        "Instruction Following": 83.3,
         "Hard Prompts": 85.0
       }
     },
@@ -1989,10 +1989,10 @@
       "subscores": {
         "Longer Query": 79.6,
         "Multi-Turn": 84.7,
-        "Instruction Following": 85.3,
-        "Creative Writing": 78.6,
         "Coding": 88.5,
+        "Creative Writing": 78.6,
         "Math": 83.7,
+        "Instruction Following": 85.3,
         "Hard Prompts": 86.0
       }
     },
@@ -2010,10 +2010,10 @@
       "subscores": {
         "Longer Query": 75.6,
         "Multi-Turn": 82.2,
-        "Instruction Following": 81.1,
-        "Creative Writing": 78.4,
         "Coding": 84.7,
+        "Creative Writing": 78.4,
         "Math": 79.7,
+        "Instruction Following": 81.1,
         "Hard Prompts": 83.4
       }
     },
@@ -2031,10 +2031,10 @@
       "subscores": {
         "Longer Query": 83.0,
         "Multi-Turn": 83.5,
-        "Instruction Following": 84.6,
-        "Creative Writing": 82.7,
         "Coding": 88.1,
+        "Creative Writing": 82.7,
         "Math": 78.3,
+        "Instruction Following": 84.6,
         "Hard Prompts": 85.6
       }
     },
@@ -2052,10 +2052,10 @@
       "subscores": {
         "Longer Query": 74.3,
         "Multi-Turn": 82.5,
-        "Instruction Following": 79.5,
-        "Creative Writing": 81.2,
         "Coding": 82.2,
+        "Creative Writing": 81.2,
         "Math": 76.6,
+        "Instruction Following": 79.5,
         "Hard Prompts": 82.2
       }
     },
@@ -2073,10 +2073,10 @@
       "subscores": {
         "Longer Query": 76.0,
         "Multi-Turn": 83.8,
-        "Instruction Following": 81.2,
-        "Creative Writing": 77.2,
         "Coding": 86.4,
+        "Creative Writing": 77.2,
         "Math": 78.1,
+        "Instruction Following": 81.2,
         "Hard Prompts": 83.5
       }
     },
@@ -2094,10 +2094,10 @@
       "subscores": {
         "Longer Query": 75.6,
         "Multi-Turn": 86.9,
-        "Instruction Following": 80.9,
-        "Creative Writing": 79.6,
         "Coding": 82.4,
+        "Creative Writing": 79.6,
         "Math": 76.8,
+        "Instruction Following": 80.9,
         "Hard Prompts": 82.7
       }
     },
@@ -2115,10 +2115,10 @@
       "subscores": {
         "Longer Query": 81.1,
         "Multi-Turn": 85.9,
-        "Instruction Following": 85.1,
-        "Creative Writing": 77.9,
         "Coding": 88.8,
+        "Creative Writing": 77.9,
         "Math": 80.7,
+        "Instruction Following": 85.1,
         "Hard Prompts": 85.9
       }
     },
@@ -2136,10 +2136,10 @@
       "subscores": {
         "Longer Query": 72.1,
         "Multi-Turn": 80.8,
-        "Instruction Following": 78.1,
-        "Creative Writing": 79.7,
         "Coding": 83.9,
+        "Creative Writing": 79.7,
         "Math": 75.9,
+        "Instruction Following": 78.1,
         "Hard Prompts": 81.7
       }
     },
@@ -2157,10 +2157,10 @@
       "subscores": {
         "Longer Query": 77.6,
         "Multi-Turn": 82.5,
-        "Instruction Following": 82.0,
-        "Creative Writing": 77.3,
         "Coding": 88.9,
+        "Creative Writing": 77.3,
         "Math": 80.3,
+        "Instruction Following": 82.0,
         "Hard Prompts": 84.5
       }
     },
@@ -2178,10 +2178,10 @@
       "subscores": {
         "Longer Query": 80.0,
         "Multi-Turn": 83.3,
-        "Instruction Following": 81.6,
-        "Creative Writing": 80.9,
         "Coding": 84.6,
+        "Creative Writing": 80.9,
         "Math": 74.6,
+        "Instruction Following": 81.6,
         "Hard Prompts": 83.8
       }
     },
@@ -2199,10 +2199,10 @@
       "subscores": {
         "Longer Query": 75.5,
         "Multi-Turn": 81.9,
-        "Instruction Following": 80.6,
-        "Creative Writing": 77.4,
         "Coding": 85.3,
+        "Creative Writing": 77.4,
         "Math": 78.8,
+        "Instruction Following": 80.6,
         "Hard Prompts": 83.1
       }
     },
@@ -2220,10 +2220,10 @@
       "subscores": {
         "Longer Query": 77.6,
         "Multi-Turn": 84.1,
-        "Instruction Following": 82.9,
-        "Creative Writing": 79.0,
         "Coding": 85.5,
+        "Creative Writing": 79.0,
         "Math": 79.3,
+        "Instruction Following": 82.9,
         "Hard Prompts": 83.7
       }
     },
@@ -2241,10 +2241,10 @@
       "subscores": {
         "Longer Query": 78.2,
         "Multi-Turn": 83.6,
-        "Instruction Following": 82.3,
-        "Creative Writing": 79.0,
         "Coding": 86.5,
+        "Creative Writing": 79.0,
         "Math": 80.7,
+        "Instruction Following": 82.3,
         "Hard Prompts": 83.9
       }
     },
@@ -2262,10 +2262,10 @@
       "subscores": {
         "Longer Query": 80.3,
         "Multi-Turn": 84.3,
-        "Instruction Following": 85.5,
-        "Creative Writing": 79.6,
         "Coding": 89.5,
+        "Creative Writing": 79.6,
         "Math": 81.0,
+        "Instruction Following": 85.5,
         "Hard Prompts": 85.3
       }
     },
@@ -2283,10 +2283,10 @@
       "subscores": {
         "Longer Query": 74.6,
         "Multi-Turn": 82.5,
-        "Instruction Following": 80.3,
-        "Creative Writing": 77.9,
         "Coding": 84.7,
+        "Creative Writing": 77.9,
         "Math": 77.2,
+        "Instruction Following": 80.3,
         "Hard Prompts": 83.0
       }
     },
@@ -2304,10 +2304,10 @@
       "subscores": {
         "Longer Query": 79.2,
         "Multi-Turn": 84.5,
-        "Instruction Following": 83.4,
-        "Creative Writing": 76.6,
         "Coding": 88.3,
+        "Creative Writing": 76.6,
         "Math": 78.6,
+        "Instruction Following": 83.4,
         "Hard Prompts": 84.5
       }
     },
@@ -2325,10 +2325,10 @@
       "subscores": {
         "Longer Query": 77.6,
         "Multi-Turn": 82.4,
-        "Instruction Following": 83.5,
-        "Creative Writing": 77.4,
         "Coding": 89.1,
+        "Creative Writing": 77.4,
         "Math": 84.2,
+        "Instruction Following": 83.5,
         "Hard Prompts": 84.7
       }
     },
@@ -2346,10 +2346,10 @@
       "subscores": {
         "Longer Query": 80.1,
         "Multi-Turn": 85.9,
-        "Instruction Following": 84.2,
-        "Creative Writing": 78.0,
         "Coding": 88.3,
+        "Creative Writing": 78.0,
         "Math": 80.2,
+        "Instruction Following": 84.2,
         "Hard Prompts": 85.1
       }
     },
@@ -2367,10 +2367,10 @@
       "subscores": {
         "Longer Query": 72.1,
         "Multi-Turn": 80.7,
-        "Instruction Following": 80.2,
-        "Creative Writing": 71.9,
         "Coding": 88.4,
+        "Creative Writing": 71.9,
         "Math": 81.3,
+        "Instruction Following": 80.2,
         "Hard Prompts": 83.8
       }
     },
@@ -2388,10 +2388,10 @@
       "subscores": {
         "Longer Query": 76.5,
         "Multi-Turn": 82.9,
-        "Instruction Following": 80.7,
-        "Creative Writing": 79.3,
         "Coding": 84.9,
+        "Creative Writing": 79.3,
         "Math": 78.4,
+        "Instruction Following": 80.7,
         "Hard Prompts": 83.4
       }
     },
@@ -2409,10 +2409,10 @@
       "subscores": {
         "Longer Query": 75.9,
         "Multi-Turn": 83.1,
-        "Instruction Following": 82.4,
-        "Creative Writing": 75.3,
         "Coding": 87.8,
+        "Creative Writing": 75.3,
         "Math": 80.2,
+        "Instruction Following": 82.4,
         "Hard Prompts": 84.1
       }
     },
@@ -2430,10 +2430,10 @@
       "subscores": {
         "Longer Query": 79.4,
         "Multi-Turn": 83.6,
-        "Instruction Following": 84.4,
-        "Creative Writing": 76.7,
         "Coding": 90.4,
+        "Creative Writing": 76.7,
         "Math": 81.6,
+        "Instruction Following": 84.4,
         "Hard Prompts": 85.0
       }
     },
@@ -2451,10 +2451,10 @@
       "subscores": {
         "Longer Query": 78.0,
         "Multi-Turn": 83.3,
-        "Instruction Following": 81.7,
-        "Creative Writing": 77.6,
         "Coding": 87.0,
+        "Creative Writing": 77.6,
         "Math": 78.9,
+        "Instruction Following": 81.7,
         "Hard Prompts": 83.6
       }
     },
@@ -2472,10 +2472,10 @@
       "subscores": {
         "Longer Query": 76.9,
         "Multi-Turn": 83.7,
-        "Instruction Following": 81.4,
-        "Creative Writing": 74.5,
         "Coding": 85.3,
+        "Creative Writing": 74.5,
         "Math": 79.4,
+        "Instruction Following": 81.4,
         "Hard Prompts": 83.3
       }
     },
@@ -2493,10 +2493,10 @@
       "subscores": {
         "Longer Query": 73.6,
         "Multi-Turn": 80.4,
-        "Instruction Following": 79.1,
-        "Creative Writing": 77.5,
         "Coding": 82.5,
+        "Creative Writing": 77.5,
         "Math": 78.7,
+        "Instruction Following": 79.1,
         "Hard Prompts": 81.6
       }
     },
@@ -2514,10 +2514,10 @@
       "subscores": {
         "Longer Query": 71.8,
         "Multi-Turn": 81.4,
-        "Instruction Following": 78.8,
-        "Creative Writing": 72.6,
         "Coding": 84.6,
+        "Creative Writing": 72.6,
         "Math": 78.5,
+        "Instruction Following": 78.8,
         "Hard Prompts": 83.1
       }
     },
@@ -2535,10 +2535,10 @@
       "subscores": {
         "Longer Query": 77.2,
         "Multi-Turn": 84.4,
-        "Instruction Following": 81.4,
-        "Creative Writing": 81.4,
         "Coding": 84.7,
+        "Creative Writing": 81.4,
         "Math": 78.8,
+        "Instruction Following": 81.4,
         "Hard Prompts": 83.0
       }
     },
@@ -2556,10 +2556,10 @@
       "subscores": {
         "Longer Query": 82.6,
         "Multi-Turn": 85.7,
-        "Instruction Following": 85.2,
-        "Creative Writing": 80.6,
         "Coding": 89.8,
+        "Creative Writing": 80.6,
         "Math": 80.1,
+        "Instruction Following": 85.2,
         "Hard Prompts": 84.9
       }
     },
@@ -2577,9 +2577,9 @@
       "subscores": {
         "Longer Query": 77.3,
         "Multi-Turn": 81.7,
-        "Instruction Following": 81.1,
-        "Creative Writing": 77.8,
         "Coding": 83.8,
+        "Creative Writing": 77.8,
+        "Instruction Following": 81.1,
         "Hard Prompts": 83.0
       }
     },
@@ -2597,10 +2597,10 @@
       "subscores": {
         "Longer Query": 77.8,
         "Multi-Turn": 84.2,
-        "Instruction Following": 81.6,
-        "Creative Writing": 75.7,
         "Coding": 86.0,
+        "Creative Writing": 75.7,
         "Math": 80.1,
+        "Instruction Following": 81.6,
         "Hard Prompts": 83.8
       }
     },
@@ -2618,10 +2618,10 @@
       "subscores": {
         "Longer Query": 80.8,
         "Multi-Turn": 85.6,
-        "Instruction Following": 84.9,
-        "Creative Writing": 80.4,
         "Coding": 89.1,
+        "Creative Writing": 80.4,
         "Math": 78.9,
+        "Instruction Following": 84.9,
         "Hard Prompts": 84.9
       }
     },
@@ -2639,10 +2639,10 @@
       "subscores": {
         "Longer Query": 75.3,
         "Multi-Turn": 82.2,
-        "Instruction Following": 80.6,
-        "Creative Writing": 74.9,
         "Coding": 84.9,
+        "Creative Writing": 74.9,
         "Math": 80.3,
+        "Instruction Following": 80.6,
         "Hard Prompts": 82.5
       }
     },
@@ -2660,10 +2660,10 @@
       "subscores": {
         "Longer Query": 74.5,
         "Multi-Turn": 85.7,
-        "Instruction Following": 81.0,
-        "Creative Writing": 78.2,
         "Coding": 80.5,
+        "Creative Writing": 78.2,
         "Math": 77.5,
+        "Instruction Following": 81.0,
         "Hard Prompts": 80.3
       }
     },
@@ -2681,10 +2681,10 @@
       "subscores": {
         "Longer Query": 74.0,
         "Multi-Turn": 82.2,
-        "Instruction Following": 79.1,
-        "Creative Writing": 70.4,
         "Coding": 85.5,
+        "Creative Writing": 70.4,
         "Math": 81.3,
+        "Instruction Following": 79.1,
         "Hard Prompts": 83.2
       }
     },
@@ -2702,10 +2702,10 @@
       "subscores": {
         "Longer Query": 72.8,
         "Multi-Turn": 78.9,
-        "Instruction Following": 78.0,
-        "Creative Writing": 79.3,
         "Coding": 81.7,
+        "Creative Writing": 79.3,
         "Math": 76.1,
+        "Instruction Following": 78.0,
         "Hard Prompts": 80.6
       }
     },
@@ -2723,10 +2723,10 @@
       "subscores": {
         "Longer Query": 77.1,
         "Multi-Turn": 81.3,
-        "Instruction Following": 80.5,
-        "Creative Writing": 79.4,
         "Coding": 82.8,
+        "Creative Writing": 79.4,
         "Math": 78.1,
+        "Instruction Following": 80.5,
         "Hard Prompts": 81.8
       }
     },
@@ -2744,10 +2744,10 @@
       "subscores": {
         "Longer Query": 76.7,
         "Multi-Turn": 81.3,
-        "Instruction Following": 81.1,
-        "Creative Writing": 79.0,
         "Coding": 83.5,
+        "Creative Writing": 79.0,
         "Math": 77.4,
+        "Instruction Following": 81.1,
         "Hard Prompts": 82.5
       }
     },
@@ -2765,10 +2765,10 @@
       "subscores": {
         "Longer Query": 75.7,
         "Multi-Turn": 82.7,
-        "Instruction Following": 81.7,
-        "Creative Writing": 75.8,
         "Coding": 85.6,
+        "Creative Writing": 75.8,
         "Math": 81.3,
+        "Instruction Following": 81.7,
         "Hard Prompts": 83.2
       }
     },
@@ -2786,10 +2786,10 @@
       "subscores": {
         "Longer Query": 72.7,
         "Multi-Turn": 82.5,
-        "Instruction Following": 77.7,
-        "Creative Writing": 79.2,
         "Coding": 80.9,
+        "Creative Writing": 79.2,
         "Math": 79.7,
+        "Instruction Following": 77.7,
         "Hard Prompts": 80.8
       }
     },
@@ -2807,10 +2807,10 @@
       "subscores": {
         "Longer Query": 73.5,
         "Multi-Turn": 81.2,
-        "Instruction Following": 78.7,
-        "Creative Writing": 76.8,
         "Coding": 83.8,
+        "Creative Writing": 76.8,
         "Math": 77.9,
+        "Instruction Following": 78.7,
         "Hard Prompts": 81.7
       }
     },
@@ -2828,10 +2828,10 @@
       "subscores": {
         "Longer Query": 72.7,
         "Multi-Turn": 77.8,
-        "Instruction Following": 78.7,
-        "Creative Writing": 72.4,
         "Coding": 84.7,
+        "Creative Writing": 72.4,
         "Math": 80.2,
+        "Instruction Following": 78.7,
         "Hard Prompts": 82.4
       }
     },
@@ -2849,10 +2849,10 @@
       "subscores": {
         "Longer Query": 75.6,
         "Multi-Turn": 82.3,
-        "Instruction Following": 82.8,
-        "Creative Writing": 72.2,
         "Coding": 88.1,
+        "Creative Writing": 72.2,
         "Math": 82.2,
+        "Instruction Following": 82.8,
         "Hard Prompts": 84.1
       }
     },
@@ -2870,10 +2870,10 @@
       "subscores": {
         "Longer Query": 74.2,
         "Multi-Turn": 82.3,
-        "Instruction Following": 80.9,
-        "Creative Writing": 71.0,
         "Coding": 86.7,
+        "Creative Writing": 71.0,
         "Math": 83.7,
+        "Instruction Following": 80.9,
         "Hard Prompts": 82.8
       }
     },
@@ -2891,10 +2891,10 @@
       "subscores": {
         "Longer Query": 76.1,
         "Multi-Turn": 82.0,
-        "Instruction Following": 81.0,
-        "Creative Writing": 75.6,
         "Coding": 86.9,
+        "Creative Writing": 75.6,
         "Math": 79.7,
+        "Instruction Following": 81.0,
         "Hard Prompts": 83.2
       }
     },
@@ -2912,10 +2912,10 @@
       "subscores": {
         "Longer Query": 77.8,
         "Multi-Turn": 81.6,
-        "Instruction Following": 83.5,
-        "Creative Writing": 77.6,
         "Coding": 86.6,
+        "Creative Writing": 77.6,
         "Math": 82.8,
+        "Instruction Following": 83.5,
         "Hard Prompts": 83.3
       }
     },
@@ -2933,10 +2933,10 @@
       "subscores": {
         "Longer Query": 75.4,
         "Multi-Turn": 84.5,
-        "Instruction Following": 80.3,
-        "Creative Writing": 76.6,
         "Coding": 85.3,
+        "Creative Writing": 76.6,
         "Math": 80.8,
+        "Instruction Following": 80.3,
         "Hard Prompts": 82.7
       }
     },
@@ -2954,10 +2954,10 @@
       "subscores": {
         "Longer Query": 74.9,
         "Multi-Turn": 83.9,
-        "Instruction Following": 81.3,
-        "Creative Writing": 75.1,
         "Coding": 85.3,
+        "Creative Writing": 75.1,
         "Math": 78.6,
+        "Instruction Following": 81.3,
         "Hard Prompts": 82.8
       }
     },
@@ -2975,10 +2975,10 @@
       "subscores": {
         "Longer Query": 74.9,
         "Multi-Turn": 82.4,
-        "Instruction Following": 78.8,
-        "Creative Writing": 78.5,
         "Coding": 81.9,
+        "Creative Writing": 78.5,
         "Math": 78.9,
+        "Instruction Following": 78.8,
         "Hard Prompts": 80.9
       }
     },
@@ -2996,10 +2996,10 @@
       "subscores": {
         "Longer Query": 75.1,
         "Multi-Turn": 80.8,
-        "Instruction Following": 79.6,
-        "Creative Writing": 76.0,
         "Coding": 85.7,
+        "Creative Writing": 76.0,
         "Math": 75.3,
+        "Instruction Following": 79.6,
         "Hard Prompts": 82.3
       }
     },
@@ -3017,10 +3017,10 @@
       "subscores": {
         "Longer Query": 68.9,
         "Multi-Turn": 80.9,
-        "Instruction Following": 76.3,
-        "Creative Writing": 73.7,
         "Coding": 81.7,
+        "Creative Writing": 73.7,
         "Math": 79.4,
+        "Instruction Following": 76.3,
         "Hard Prompts": 80.1
       }
     },
@@ -3038,10 +3038,10 @@
       "subscores": {
         "Longer Query": 75.9,
         "Multi-Turn": 81.5,
-        "Instruction Following": 79.7,
-        "Creative Writing": 74.1,
         "Coding": 84.0,
+        "Creative Writing": 74.1,
         "Math": 79.9,
+        "Instruction Following": 79.7,
         "Hard Prompts": 81.6
       }
     },
@@ -3059,10 +3059,10 @@
       "subscores": {
         "Longer Query": 72.0,
         "Multi-Turn": 79.1,
-        "Instruction Following": 77.5,
-        "Creative Writing": 78.4,
         "Coding": 82.2,
+        "Creative Writing": 78.4,
         "Math": 76.9,
+        "Instruction Following": 77.5,
         "Hard Prompts": 80.8
       }
     },
@@ -3080,10 +3080,10 @@
       "subscores": {
         "Longer Query": 73.3,
         "Multi-Turn": 82.7,
-        "Instruction Following": 80.8,
-        "Creative Writing": 76.0,
         "Coding": 84.8,
+        "Creative Writing": 76.0,
         "Math": 77.8,
+        "Instruction Following": 80.8,
         "Hard Prompts": 81.7
       }
     },
@@ -3101,10 +3101,10 @@
       "subscores": {
         "Longer Query": 75.7,
         "Multi-Turn": 82.0,
-        "Instruction Following": 78.8,
-        "Creative Writing": 77.2,
         "Coding": 84.2,
+        "Creative Writing": 77.2,
         "Math": 78.4,
+        "Instruction Following": 78.8,
         "Hard Prompts": 81.3
       }
     },
@@ -3122,10 +3122,10 @@
       "subscores": {
         "Longer Query": 71.5,
         "Multi-Turn": 80.2,
-        "Instruction Following": 79.0,
-        "Creative Writing": 74.4,
         "Coding": 85.0,
+        "Creative Writing": 74.4,
         "Math": 75.6,
+        "Instruction Following": 79.0,
         "Hard Prompts": 81.7
       }
     },
@@ -3143,10 +3143,10 @@
       "subscores": {
         "Longer Query": 74.5,
         "Multi-Turn": 79.9,
-        "Instruction Following": 79.7,
-        "Creative Writing": 77.2,
         "Coding": 81.0,
+        "Creative Writing": 77.2,
         "Math": 78.1,
+        "Instruction Following": 79.7,
         "Hard Prompts": 80.9
       }
     },
@@ -3164,9 +3164,9 @@
       "subscores": {
         "Longer Query": 74.7,
         "Multi-Turn": 83.2,
-        "Instruction Following": 80.2,
-        "Creative Writing": 77.8,
         "Coding": 83.3,
+        "Creative Writing": 77.8,
+        "Instruction Following": 80.2,
         "Hard Prompts": 82.0
       }
     },
@@ -3184,10 +3184,10 @@
       "subscores": {
         "Longer Query": 76.6,
         "Multi-Turn": 81.8,
-        "Instruction Following": 81.2,
-        "Creative Writing": 73.1,
         "Coding": 87.0,
+        "Creative Writing": 73.1,
         "Math": 78.8,
+        "Instruction Following": 81.2,
         "Hard Prompts": 82.5
       }
     },
@@ -3205,10 +3205,10 @@
       "subscores": {
         "Longer Query": 77.6,
         "Multi-Turn": 80.4,
-        "Instruction Following": 82.4,
-        "Creative Writing": 79.5,
         "Coding": 86.5,
+        "Creative Writing": 79.5,
         "Math": 80.5,
+        "Instruction Following": 82.4,
         "Hard Prompts": 82.2
       }
     },
@@ -3226,9 +3226,9 @@
       "subscores": {
         "Longer Query": 72.9,
         "Multi-Turn": 80.8,
-        "Instruction Following": 81.4,
-        "Creative Writing": 72.7,
         "Coding": 85.3,
+        "Creative Writing": 72.7,
+        "Instruction Following": 81.4,
         "Hard Prompts": 82.1
       }
     },
@@ -3246,10 +3246,10 @@
       "subscores": {
         "Longer Query": 73.3,
         "Multi-Turn": 83.5,
-        "Instruction Following": 78.1,
-        "Creative Writing": 74.4,
         "Coding": 80.7,
+        "Creative Writing": 74.4,
         "Math": 76.9,
+        "Instruction Following": 78.1,
         "Hard Prompts": 80.4
       }
     },
@@ -3267,10 +3267,10 @@
       "subscores": {
         "Longer Query": 73.9,
         "Multi-Turn": 80.8,
-        "Instruction Following": 78.6,
-        "Creative Writing": 73.5,
         "Coding": 84.9,
+        "Creative Writing": 73.5,
         "Math": 76.9,
+        "Instruction Following": 78.6,
         "Hard Prompts": 81.1
       }
     },
@@ -3288,10 +3288,10 @@
       "subscores": {
         "Longer Query": 74.1,
         "Multi-Turn": 81.8,
-        "Instruction Following": 78.6,
-        "Creative Writing": 71.1,
         "Coding": 83.5,
+        "Creative Writing": 71.1,
         "Math": 79.0,
+        "Instruction Following": 78.6,
         "Hard Prompts": 81.4
       }
     },
@@ -3309,10 +3309,10 @@
       "subscores": {
         "Longer Query": 71.3,
         "Multi-Turn": 79.5,
-        "Instruction Following": 77.4,
-        "Creative Writing": 78.2,
         "Coding": 79.7,
+        "Creative Writing": 78.2,
         "Math": 78.0,
+        "Instruction Following": 77.4,
         "Hard Prompts": 79.8
       }
     },
@@ -3330,9 +3330,9 @@
       "subscores": {
         "Longer Query": 73.3,
         "Multi-Turn": 80.4,
-        "Instruction Following": 80.9,
-        "Creative Writing": 71.6,
         "Coding": 87.1,
+        "Creative Writing": 71.6,
+        "Instruction Following": 80.9,
         "Hard Prompts": 82.1
       }
     },
@@ -3350,10 +3350,10 @@
       "subscores": {
         "Longer Query": 72.0,
         "Multi-Turn": 78.8,
-        "Instruction Following": 77.1,
-        "Creative Writing": 71.7,
         "Coding": 83.8,
+        "Creative Writing": 71.7,
         "Math": 77.5,
+        "Instruction Following": 77.1,
         "Hard Prompts": 80.7
       }
     },
@@ -3371,10 +3371,10 @@
       "subscores": {
         "Longer Query": 73.3,
         "Multi-Turn": 79.5,
-        "Instruction Following": 81.8,
-        "Creative Writing": 71.0,
         "Coding": 86.8,
+        "Creative Writing": 71.0,
         "Math": 82.0,
+        "Instruction Following": 81.8,
         "Hard Prompts": 82.1
       }
     },
@@ -3392,10 +3392,10 @@
       "subscores": {
         "Longer Query": 76.2,
         "Multi-Turn": 82.2,
-        "Instruction Following": 82.0,
-        "Creative Writing": 75.4,
         "Coding": 86.8,
+        "Creative Writing": 75.4,
         "Math": 76.8,
+        "Instruction Following": 82.0,
         "Hard Prompts": 82.3
       }
     },
@@ -3413,10 +3413,10 @@
       "subscores": {
         "Longer Query": 76.2,
         "Multi-Turn": 79.6,
-        "Instruction Following": 81.0,
-        "Creative Writing": 76.7,
         "Coding": 83.7,
+        "Creative Writing": 76.7,
         "Math": 78.1,
+        "Instruction Following": 81.0,
         "Hard Prompts": 81.7
       }
     },
@@ -3434,10 +3434,10 @@
       "subscores": {
         "Longer Query": 75.6,
         "Multi-Turn": 80.9,
-        "Instruction Following": 78.2,
-        "Creative Writing": 76.1,
         "Coding": 83.2,
+        "Creative Writing": 76.1,
         "Math": 76.4,
+        "Instruction Following": 78.2,
         "Hard Prompts": 80.4
       }
     },
@@ -3455,10 +3455,10 @@
       "subscores": {
         "Longer Query": 72.4,
         "Multi-Turn": 79.5,
-        "Instruction Following": 77.3,
-        "Creative Writing": 71.8,
         "Coding": 82.3,
+        "Creative Writing": 71.8,
         "Math": 77.0,
+        "Instruction Following": 77.3,
         "Hard Prompts": 80.3
       }
     },
@@ -3476,10 +3476,10 @@
       "subscores": {
         "Longer Query": 72.4,
         "Multi-Turn": 81.1,
-        "Instruction Following": 76.2,
-        "Creative Writing": 76.5,
         "Coding": 82.5,
+        "Creative Writing": 76.5,
         "Math": 74.3,
+        "Instruction Following": 76.2,
         "Hard Prompts": 79.5
       }
     },
@@ -3497,10 +3497,10 @@
       "subscores": {
         "Longer Query": 78.0,
         "Multi-Turn": 81.4,
-        "Instruction Following": 82.3,
-        "Creative Writing": 75.2,
         "Coding": 87.0,
+        "Creative Writing": 75.2,
         "Math": 75.6,
+        "Instruction Following": 82.3,
         "Hard Prompts": 82.2
       }
     },
@@ -3518,10 +3518,10 @@
       "subscores": {
         "Longer Query": 71.9,
         "Multi-Turn": 79.1,
-        "Instruction Following": 77.9,
-        "Creative Writing": 72.2,
         "Coding": 81.9,
+        "Creative Writing": 72.2,
         "Math": 76.4,
+        "Instruction Following": 77.9,
         "Hard Prompts": 79.8
       }
     },
@@ -3539,10 +3539,10 @@
       "subscores": {
         "Longer Query": 72.5,
         "Multi-Turn": 77.7,
-        "Instruction Following": 77.1,
-        "Creative Writing": 72.2,
         "Coding": 82.9,
+        "Creative Writing": 72.2,
         "Math": 73.0,
+        "Instruction Following": 77.1,
         "Hard Prompts": 80.4
       }
     },
@@ -3560,10 +3560,10 @@
       "subscores": {
         "Longer Query": 73.0,
         "Multi-Turn": 77.7,
-        "Instruction Following": 77.8,
-        "Creative Writing": 69.6,
         "Coding": 86.0,
+        "Creative Writing": 69.6,
         "Math": 75.8,
+        "Instruction Following": 77.8,
         "Hard Prompts": 81.4
       }
     },
@@ -3581,10 +3581,10 @@
       "subscores": {
         "Longer Query": 68.6,
         "Multi-Turn": 75.9,
-        "Instruction Following": 76.0,
-        "Creative Writing": 68.1,
         "Coding": 82.5,
+        "Creative Writing": 68.1,
         "Math": 79.4,
+        "Instruction Following": 76.0,
         "Hard Prompts": 79.4
       }
     },
@@ -3602,10 +3602,10 @@
       "subscores": {
         "Longer Query": 71.7,
         "Multi-Turn": 80.1,
-        "Instruction Following": 75.6,
-        "Creative Writing": 73.4,
         "Coding": 80.7,
+        "Creative Writing": 73.4,
         "Math": 75.4,
+        "Instruction Following": 75.6,
         "Hard Prompts": 79.1
       }
     },
@@ -3623,10 +3623,10 @@
       "subscores": {
         "Longer Query": 76.1,
         "Multi-Turn": 79.8,
-        "Instruction Following": 80.5,
-        "Creative Writing": 74.2,
         "Coding": 83.3,
+        "Creative Writing": 74.2,
         "Math": 75.5,
+        "Instruction Following": 80.5,
         "Hard Prompts": 81.1
       }
     },
@@ -3644,10 +3644,10 @@
       "subscores": {
         "Longer Query": 70.7,
         "Multi-Turn": 80.3,
-        "Instruction Following": 77.0,
-        "Creative Writing": 71.4,
         "Coding": 83.0,
+        "Creative Writing": 71.4,
         "Math": 78.1,
+        "Instruction Following": 77.0,
         "Hard Prompts": 79.5
       }
     },
@@ -3665,10 +3665,10 @@
       "subscores": {
         "Longer Query": 72.8,
         "Multi-Turn": 81.8,
-        "Instruction Following": 77.7,
-        "Creative Writing": 73.3,
         "Coding": 81.7,
+        "Creative Writing": 73.3,
         "Math": 74.5,
+        "Instruction Following": 77.7,
         "Hard Prompts": 79.7
       }
     },
@@ -3686,10 +3686,10 @@
       "subscores": {
         "Longer Query": 73.8,
         "Multi-Turn": 79.3,
-        "Instruction Following": 80.6,
-        "Creative Writing": 73.5,
         "Coding": 84.3,
+        "Creative Writing": 73.5,
         "Math": 77.5,
+        "Instruction Following": 80.6,
         "Hard Prompts": 80.5
       }
     },
@@ -3707,10 +3707,10 @@
       "subscores": {
         "Longer Query": 70.3,
         "Multi-Turn": 78.8,
-        "Instruction Following": 77.3,
-        "Creative Writing": 68.1,
         "Coding": 84.9,
+        "Creative Writing": 68.1,
         "Math": 77.9,
+        "Instruction Following": 77.3,
         "Hard Prompts": 79.8
       }
     },
@@ -3728,10 +3728,10 @@
       "subscores": {
         "Longer Query": 68.0,
         "Multi-Turn": 76.8,
-        "Instruction Following": 74.5,
-        "Creative Writing": 71.6,
         "Coding": 80.7,
+        "Creative Writing": 71.6,
         "Math": 75.3,
+        "Instruction Following": 74.5,
         "Hard Prompts": 77.3
       }
     },
@@ -3749,10 +3749,10 @@
       "subscores": {
         "Longer Query": 69.9,
         "Multi-Turn": 77.6,
-        "Instruction Following": 75.7,
-        "Creative Writing": 68.2,
         "Coding": 82.8,
+        "Creative Writing": 68.2,
         "Math": 75.2,
+        "Instruction Following": 75.7,
         "Hard Prompts": 79.6
       }
     },
@@ -3770,10 +3770,10 @@
       "subscores": {
         "Longer Query": 71.0,
         "Multi-Turn": 80.1,
-        "Instruction Following": 76.2,
-        "Creative Writing": 74.3,
         "Coding": 79.9,
+        "Creative Writing": 74.3,
         "Math": 71.8,
+        "Instruction Following": 76.2,
         "Hard Prompts": 78.0
       }
     },
@@ -3791,10 +3791,10 @@
       "subscores": {
         "Longer Query": 65.9,
         "Multi-Turn": 76.0,
-        "Instruction Following": 73.8,
-        "Creative Writing": 72.4,
         "Coding": 80.8,
+        "Creative Writing": 72.4,
         "Math": 75.5,
+        "Instruction Following": 73.8,
         "Hard Prompts": 77.9
       }
     },
@@ -3812,10 +3812,10 @@
       "subscores": {
         "Longer Query": 69.1,
         "Multi-Turn": 76.2,
-        "Instruction Following": 74.7,
-        "Creative Writing": 73.6,
         "Coding": 77.7,
+        "Creative Writing": 73.6,
         "Math": 72.3,
+        "Instruction Following": 74.7,
         "Hard Prompts": 77.1
       }
     },
@@ -3833,10 +3833,10 @@
       "subscores": {
         "Longer Query": 67.3,
         "Multi-Turn": 76.6,
-        "Instruction Following": 73.7,
-        "Creative Writing": 68.1,
         "Coding": 81.3,
+        "Creative Writing": 68.1,
         "Math": 73.2,
+        "Instruction Following": 73.7,
         "Hard Prompts": 78.2
       }
     },
@@ -3854,10 +3854,10 @@
       "subscores": {
         "Longer Query": 68.0,
         "Multi-Turn": 78.8,
-        "Instruction Following": 73.3,
-        "Creative Writing": 73.6,
         "Coding": 76.6,
+        "Creative Writing": 73.6,
         "Math": 70.3,
+        "Instruction Following": 73.3,
         "Hard Prompts": 76.8
       }
     },
@@ -3875,10 +3875,10 @@
       "subscores": {
         "Longer Query": 77.2,
         "Multi-Turn": 79.8,
-        "Instruction Following": 81.3,
-        "Creative Writing": 77.3,
         "Coding": 85.7,
+        "Creative Writing": 77.3,
         "Math": 74.6,
+        "Instruction Following": 81.3,
         "Hard Prompts": 79.8
       }
     },
@@ -3896,9 +3896,9 @@
       "subscores": {
         "Longer Query": 66.5,
         "Multi-Turn": 75.3,
-        "Instruction Following": 74.2,
-        "Creative Writing": 71.9,
         "Coding": 79.8,
+        "Creative Writing": 71.9,
+        "Instruction Following": 74.2,
         "Hard Prompts": 76.0
       }
     },
@@ -3916,10 +3916,10 @@
       "subscores": {
         "Longer Query": 65.7,
         "Multi-Turn": 78.9,
-        "Instruction Following": 73.3,
-        "Creative Writing": 74.3,
         "Coding": 77.3,
+        "Creative Writing": 74.3,
         "Math": 72.1,
+        "Instruction Following": 73.3,
         "Hard Prompts": 75.7
       }
     },
@@ -3937,10 +3937,10 @@
       "subscores": {
         "Longer Query": 66.3,
         "Multi-Turn": 75.8,
-        "Instruction Following": 74.9,
-        "Creative Writing": 69.3,
         "Coding": 81.6,
+        "Creative Writing": 69.3,
         "Math": 73.0,
+        "Instruction Following": 74.9,
         "Hard Prompts": 77.5
       }
     },
@@ -3958,10 +3958,10 @@
       "subscores": {
         "Longer Query": 66.2,
         "Multi-Turn": 79.2,
-        "Instruction Following": 75.0,
-        "Creative Writing": 73.0,
         "Coding": 77.7,
+        "Creative Writing": 73.0,
         "Math": 74.9,
+        "Instruction Following": 75.0,
         "Hard Prompts": 75.3
       }
     },
@@ -3979,10 +3979,10 @@
       "subscores": {
         "Longer Query": 68.0,
         "Multi-Turn": 78.2,
-        "Instruction Following": 75.6,
-        "Creative Writing": 67.7,
         "Coding": 81.4,
+        "Creative Writing": 67.7,
         "Math": 76.6,
+        "Instruction Following": 75.6,
         "Hard Prompts": 77.6
       }
     },
@@ -4000,10 +4000,10 @@
       "subscores": {
         "Longer Query": 61.5,
         "Multi-Turn": 76.8,
-        "Instruction Following": 70.7,
-        "Creative Writing": 69.2,
         "Coding": 78.3,
+        "Creative Writing": 69.2,
         "Math": 71.6,
+        "Instruction Following": 70.7,
         "Hard Prompts": 75.8
       }
     },
@@ -4021,10 +4021,10 @@
       "subscores": {
         "Longer Query": 67.0,
         "Multi-Turn": 78.3,
-        "Instruction Following": 72.5,
-        "Creative Writing": 71.7,
         "Coding": 79.3,
+        "Creative Writing": 71.7,
         "Math": 69.4,
+        "Instruction Following": 72.5,
         "Hard Prompts": 75.6
       }
     },
@@ -4042,10 +4042,10 @@
       "subscores": {
         "Longer Query": 68.9,
         "Multi-Turn": 74.8,
-        "Instruction Following": 74.9,
-        "Creative Writing": 70.5,
         "Coding": 78.6,
+        "Creative Writing": 70.5,
         "Math": 74.0,
+        "Instruction Following": 74.9,
         "Hard Prompts": 76.8
       }
     },
@@ -4063,10 +4063,10 @@
       "subscores": {
         "Longer Query": 69.2,
         "Multi-Turn": 75.4,
-        "Instruction Following": 76.2,
-        "Creative Writing": 74.8,
         "Coding": 77.9,
+        "Creative Writing": 74.8,
         "Math": 70.8,
+        "Instruction Following": 76.2,
         "Hard Prompts": 76.7
       }
     },
@@ -4084,10 +4084,10 @@
       "subscores": {
         "Longer Query": 65.9,
         "Multi-Turn": 73.8,
-        "Instruction Following": 73.2,
-        "Creative Writing": 67.8,
         "Coding": 80.0,
+        "Creative Writing": 67.8,
         "Math": 75.6,
+        "Instruction Following": 73.2,
         "Hard Prompts": 76.5
       }
     },
@@ -4105,10 +4105,10 @@
       "subscores": {
         "Longer Query": 66.7,
         "Multi-Turn": 76.0,
-        "Instruction Following": 72.1,
-        "Creative Writing": 71.0,
         "Coding": 76.3,
+        "Creative Writing": 71.0,
         "Math": 71.7,
+        "Instruction Following": 72.1,
         "Hard Prompts": 75.1
       }
     },
@@ -4126,10 +4126,10 @@
       "subscores": {
         "Longer Query": 65.7,
         "Multi-Turn": 75.5,
-        "Instruction Following": 71.8,
-        "Creative Writing": 68.1,
         "Coding": 79.2,
+        "Creative Writing": 68.1,
         "Math": 75.1,
+        "Instruction Following": 71.8,
         "Hard Prompts": 75.4
       }
     },
@@ -4147,10 +4147,10 @@
       "subscores": {
         "Longer Query": 73.8,
         "Multi-Turn": 78.9,
-        "Instruction Following": 77.1,
-        "Creative Writing": 75.7,
         "Coding": 81.1,
+        "Creative Writing": 75.7,
         "Math": 72.3,
+        "Instruction Following": 77.1,
         "Hard Prompts": 77.1
       }
     },
@@ -4168,10 +4168,10 @@
       "subscores": {
         "Longer Query": 69.9,
         "Multi-Turn": 74.8,
-        "Instruction Following": 76.3,
-        "Creative Writing": 72.2,
         "Coding": 77.2,
+        "Creative Writing": 72.2,
         "Math": 74.3,
+        "Instruction Following": 76.3,
         "Hard Prompts": 76.5
       }
     },
@@ -4189,10 +4189,10 @@
       "subscores": {
         "Longer Query": 60.4,
         "Multi-Turn": 73.0,
-        "Instruction Following": 69.9,
-        "Creative Writing": 62.7,
         "Coding": 78.6,
+        "Creative Writing": 62.7,
         "Math": 74.4,
+        "Instruction Following": 69.9,
         "Hard Prompts": 75.5
       }
     },
@@ -4210,10 +4210,10 @@
       "subscores": {
         "Longer Query": 66.6,
         "Multi-Turn": 74.3,
-        "Instruction Following": 73.5,
-        "Creative Writing": 71.4,
         "Coding": 77.2,
+        "Creative Writing": 71.4,
         "Math": 72.2,
+        "Instruction Following": 73.5,
         "Hard Prompts": 75.6
       }
     },
@@ -4231,9 +4231,9 @@
       "subscores": {
         "Longer Query": 62.5,
         "Multi-Turn": 74.9,
-        "Instruction Following": 69.4,
-        "Creative Writing": 66.8,
         "Coding": 77.5,
+        "Creative Writing": 66.8,
+        "Instruction Following": 69.4,
         "Hard Prompts": 74.6
       }
     },
@@ -4251,10 +4251,10 @@
       "subscores": {
         "Longer Query": 63.0,
         "Multi-Turn": 72.8,
-        "Instruction Following": 72.1,
-        "Creative Writing": 64.9,
         "Coding": 79.2,
+        "Creative Writing": 64.9,
         "Math": 70.3,
+        "Instruction Following": 72.1,
         "Hard Prompts": 75.6
       }
     },
@@ -4272,10 +4272,10 @@
       "subscores": {
         "Longer Query": 61.2,
         "Multi-Turn": 71.0,
-        "Instruction Following": 70.0,
-        "Creative Writing": 64.5,
         "Coding": 79.6,
+        "Creative Writing": 64.5,
         "Math": 71.0,
+        "Instruction Following": 70.0,
         "Hard Prompts": 75.5
       }
     },
@@ -4293,9 +4293,9 @@
       "subscores": {
         "Longer Query": 66.5,
         "Multi-Turn": 73.1,
-        "Instruction Following": 73.8,
-        "Creative Writing": 64.5,
         "Coding": 80.2,
+        "Creative Writing": 64.5,
+        "Instruction Following": 73.8,
         "Hard Prompts": 77.0
       }
     },
@@ -4313,10 +4313,10 @@
       "subscores": {
         "Longer Query": 68.1,
         "Multi-Turn": 76.0,
-        "Instruction Following": 74.4,
-        "Creative Writing": 69.9,
         "Coding": 78.8,
+        "Creative Writing": 69.9,
         "Math": 72.9,
+        "Instruction Following": 74.4,
         "Hard Prompts": 76.5
       }
     },
@@ -4334,9 +4334,9 @@
       "subscores": {
         "Longer Query": 65.2,
         "Multi-Turn": 77.3,
-        "Instruction Following": 75.3,
-        "Creative Writing": 65.6,
         "Coding": 84.1,
+        "Creative Writing": 65.6,
+        "Instruction Following": 75.3,
         "Hard Prompts": 77.0
       }
     },
@@ -4354,10 +4354,10 @@
       "subscores": {
         "Longer Query": 62.6,
         "Multi-Turn": 73.6,
-        "Instruction Following": 70.2,
-        "Creative Writing": 71.9,
         "Coding": 72.1,
+        "Creative Writing": 71.9,
         "Math": 64.0,
+        "Instruction Following": 70.2,
         "Hard Prompts": 72.8
       }
     },
@@ -4375,10 +4375,10 @@
       "subscores": {
         "Longer Query": 70.1,
         "Multi-Turn": 76.1,
-        "Instruction Following": 74.7,
-        "Creative Writing": 70.3,
         "Coding": 82.3,
+        "Creative Writing": 70.3,
         "Math": 71.2,
+        "Instruction Following": 74.7,
         "Hard Prompts": 76.5
       }
     },
@@ -4396,10 +4396,10 @@
       "subscores": {
         "Longer Query": 62.4,
         "Multi-Turn": 74.2,
-        "Instruction Following": 69.7,
-        "Creative Writing": 68.2,
         "Coding": 78.1,
+        "Creative Writing": 68.2,
         "Math": 72.6,
+        "Instruction Following": 69.7,
         "Hard Prompts": 74.2
       }
     },
@@ -4417,9 +4417,9 @@
       "subscores": {
         "Longer Query": 62.2,
         "Multi-Turn": 75.1,
-        "Instruction Following": 71.4,
-        "Creative Writing": 64.4,
         "Coding": 79.9,
+        "Creative Writing": 64.4,
+        "Instruction Following": 71.4,
         "Hard Prompts": 75.4
       }
     },
@@ -4437,10 +4437,10 @@
       "subscores": {
         "Longer Query": 64.4,
         "Multi-Turn": 74.2,
-        "Instruction Following": 72.2,
-        "Creative Writing": 71.1,
         "Coding": 75.3,
+        "Creative Writing": 71.1,
         "Math": 69.4,
+        "Instruction Following": 72.2,
         "Hard Prompts": 73.5
       }
     },
@@ -4458,10 +4458,10 @@
       "subscores": {
         "Longer Query": 59.5,
         "Multi-Turn": 74.2,
-        "Instruction Following": 70.2,
-        "Creative Writing": 65.2,
         "Coding": 77.3,
+        "Creative Writing": 65.2,
         "Math": 74.4,
+        "Instruction Following": 70.2,
         "Hard Prompts": 74.0
       }
     },
@@ -4479,10 +4479,10 @@
       "subscores": {
         "Longer Query": 64.4,
         "Multi-Turn": 76.5,
-        "Instruction Following": 72.9,
-        "Creative Writing": 68.3,
         "Coding": 77.1,
+        "Creative Writing": 68.3,
         "Math": 72.3,
+        "Instruction Following": 72.9,
         "Hard Prompts": 74.4
       }
     },
@@ -4500,10 +4500,10 @@
       "subscores": {
         "Longer Query": 73.2,
         "Multi-Turn": 77.5,
-        "Instruction Following": 77.4,
-        "Creative Writing": 71.9,
         "Coding": 82.6,
+        "Creative Writing": 71.9,
         "Math": 72.5,
+        "Instruction Following": 77.4,
         "Hard Prompts": 76.6
       }
     },
@@ -4521,10 +4521,10 @@
       "subscores": {
         "Longer Query": 64.6,
         "Multi-Turn": 73.2,
-        "Instruction Following": 70.8,
-        "Creative Writing": 65.5,
         "Coding": 78.9,
+        "Creative Writing": 65.5,
         "Math": 70.0,
+        "Instruction Following": 70.8,
         "Hard Prompts": 74.6
       }
     },
@@ -4542,10 +4542,10 @@
       "subscores": {
         "Longer Query": 61.6,
         "Multi-Turn": 73.0,
-        "Instruction Following": 71.6,
-        "Creative Writing": 68.7,
         "Coding": 77.2,
+        "Creative Writing": 68.7,
         "Math": 71.3,
+        "Instruction Following": 71.6,
         "Hard Prompts": 74.5
       }
     },
@@ -4563,10 +4563,10 @@
       "subscores": {
         "Longer Query": 57.3,
         "Multi-Turn": 70.5,
-        "Instruction Following": 68.0,
-        "Creative Writing": 62.1,
         "Coding": 78.5,
+        "Creative Writing": 62.1,
         "Math": 72.0,
+        "Instruction Following": 68.0,
         "Hard Prompts": 73.7
       }
     },
@@ -4584,10 +4584,10 @@
       "subscores": {
         "Longer Query": 64.1,
         "Multi-Turn": 73.7,
-        "Instruction Following": 74.6,
-        "Creative Writing": 56.2,
         "Coding": 82.5,
+        "Creative Writing": 56.2,
         "Math": 76.4,
+        "Instruction Following": 74.6,
         "Hard Prompts": 76.1
       }
     },
@@ -4605,10 +4605,10 @@
       "subscores": {
         "Longer Query": 61.5,
         "Multi-Turn": 72.4,
-        "Instruction Following": 69.1,
-        "Creative Writing": 65.7,
         "Coding": 76.3,
+        "Creative Writing": 65.7,
         "Math": 70.6,
+        "Instruction Following": 69.1,
         "Hard Prompts": 72.7
       }
     },
@@ -4626,10 +4626,10 @@
       "subscores": {
         "Longer Query": 64.3,
         "Multi-Turn": 74.7,
-        "Instruction Following": 71.8,
-        "Creative Writing": 65.9,
         "Coding": 77.2,
+        "Creative Writing": 65.9,
         "Math": 68.2,
+        "Instruction Following": 71.8,
         "Hard Prompts": 73.8
       }
     },
@@ -4647,10 +4647,10 @@
       "subscores": {
         "Longer Query": 61.6,
         "Multi-Turn": 71.9,
-        "Instruction Following": 68.1,
-        "Creative Writing": 65.6,
         "Coding": 76.1,
+        "Creative Writing": 65.6,
         "Math": 75.7,
+        "Instruction Following": 68.1,
         "Hard Prompts": 72.1
       }
     },
@@ -4668,10 +4668,10 @@
       "subscores": {
         "Longer Query": 62.5,
         "Multi-Turn": 75.8,
-        "Instruction Following": 71.3,
-        "Creative Writing": 64.3,
         "Coding": 77.6,
+        "Creative Writing": 64.3,
         "Math": 69.3,
+        "Instruction Following": 71.3,
         "Hard Prompts": 74.8
       }
     },
@@ -4689,10 +4689,10 @@
       "subscores": {
         "Longer Query": 60.2,
         "Multi-Turn": 70.5,
-        "Instruction Following": 71.0,
-        "Creative Writing": 67.2,
         "Coding": 76.0,
+        "Creative Writing": 67.2,
         "Math": 71.3,
+        "Instruction Following": 71.0,
         "Hard Prompts": 73.0
       }
     },
@@ -4710,10 +4710,10 @@
       "subscores": {
         "Longer Query": 70.2,
         "Multi-Turn": 76.0,
-        "Instruction Following": 74.3,
-        "Creative Writing": 71.5,
         "Coding": 78.6,
+        "Creative Writing": 71.5,
         "Math": 70.4,
+        "Instruction Following": 74.3,
         "Hard Prompts": 74.5
       }
     },
@@ -4731,10 +4731,10 @@
       "subscores": {
         "Longer Query": 66.2,
         "Multi-Turn": 73.1,
-        "Instruction Following": 72.0,
-        "Creative Writing": 68.6,
         "Coding": 78.8,
+        "Creative Writing": 68.6,
         "Math": 67.2,
+        "Instruction Following": 72.0,
         "Hard Prompts": 73.9
       }
     },
@@ -4752,10 +4752,10 @@
       "subscores": {
         "Longer Query": 59.5,
         "Multi-Turn": 72.3,
-        "Instruction Following": 67.5,
-        "Creative Writing": 66.7,
         "Coding": 76.0,
+        "Creative Writing": 66.7,
         "Math": 75.1,
+        "Instruction Following": 67.5,
         "Hard Prompts": 72.3
       }
     },
@@ -4773,10 +4773,10 @@
       "subscores": {
         "Longer Query": 61.5,
         "Multi-Turn": 73.4,
-        "Instruction Following": 68.7,
-        "Creative Writing": 66.6,
         "Coding": 76.7,
+        "Creative Writing": 66.6,
         "Math": 68.0,
+        "Instruction Following": 68.7,
         "Hard Prompts": 72.2
       }
     },
@@ -4794,10 +4794,10 @@
       "subscores": {
         "Longer Query": 64.2,
         "Multi-Turn": 70.6,
-        "Instruction Following": 72.4,
-        "Creative Writing": 64.1,
         "Coding": 78.4,
+        "Creative Writing": 64.1,
         "Math": 75.3,
+        "Instruction Following": 72.4,
         "Hard Prompts": 75.8
       }
     },
@@ -4815,10 +4815,10 @@
       "subscores": {
         "Longer Query": 65.1,
         "Multi-Turn": 73.1,
-        "Instruction Following": 68.8,
-        "Creative Writing": 66.9,
         "Coding": 74.1,
+        "Creative Writing": 66.9,
         "Math": 64.8,
+        "Instruction Following": 68.8,
         "Hard Prompts": 72.1
       }
     },
@@ -4836,10 +4836,10 @@
       "subscores": {
         "Longer Query": 59.9,
         "Multi-Turn": 72.3,
-        "Instruction Following": 67.4,
-        "Creative Writing": 70.1,
         "Coding": 67.5,
+        "Creative Writing": 70.1,
         "Math": 63.4,
+        "Instruction Following": 67.4,
         "Hard Prompts": 69.1
       }
     },
@@ -4857,10 +4857,10 @@
       "subscores": {
         "Longer Query": 60.4,
         "Multi-Turn": 66.5,
-        "Instruction Following": 69.2,
-        "Creative Writing": 62.1,
         "Coding": 77.1,
+        "Creative Writing": 62.1,
         "Math": 68.8,
+        "Instruction Following": 69.2,
         "Hard Prompts": 73.2
       }
     },
@@ -4878,10 +4878,10 @@
       "subscores": {
         "Longer Query": 58.0,
         "Multi-Turn": 72.2,
-        "Instruction Following": 69.0,
-        "Creative Writing": 65.4,
         "Coding": 75.0,
+        "Creative Writing": 65.4,
         "Math": 69.7,
+        "Instruction Following": 69.0,
         "Hard Prompts": 72.0
       }
     },
@@ -4899,10 +4899,10 @@
       "subscores": {
         "Longer Query": 64.2,
         "Multi-Turn": 74.1,
-        "Instruction Following": 69.5,
-        "Creative Writing": 69.8,
         "Coding": 72.4,
+        "Creative Writing": 69.8,
         "Math": 63.9,
+        "Instruction Following": 69.5,
         "Hard Prompts": 69.4
       }
     },
@@ -4920,10 +4920,10 @@
       "subscores": {
         "Longer Query": 62.8,
         "Multi-Turn": 72.8,
-        "Instruction Following": 68.7,
-        "Creative Writing": 68.5,
         "Coding": 73.0,
+        "Creative Writing": 68.5,
         "Math": 62.4,
+        "Instruction Following": 68.7,
         "Hard Prompts": 71.1
       }
     },
@@ -4941,10 +4941,10 @@
       "subscores": {
         "Longer Query": 59.7,
         "Multi-Turn": 71.0,
-        "Instruction Following": 66.5,
-        "Creative Writing": 67.4,
         "Coding": 68.1,
+        "Creative Writing": 67.4,
         "Math": 60.7,
+        "Instruction Following": 66.5,
         "Hard Prompts": 67.2
       }
     },
@@ -4962,10 +4962,10 @@
       "subscores": {
         "Longer Query": 60.5,
         "Multi-Turn": 69.0,
-        "Instruction Following": 68.1,
-        "Creative Writing": 68.4,
         "Coding": 72.1,
+        "Creative Writing": 68.4,
         "Math": 63.6,
+        "Instruction Following": 68.1,
         "Hard Prompts": 70.9
       }
     },
@@ -4983,10 +4983,10 @@
       "subscores": {
         "Longer Query": 60.2,
         "Multi-Turn": 71.0,
-        "Instruction Following": 69.9,
-        "Creative Writing": 60.6,
         "Coding": 78.8,
+        "Creative Writing": 60.6,
         "Math": 71.5,
+        "Instruction Following": 69.9,
         "Hard Prompts": 72.8
       }
     },
@@ -5004,10 +5004,10 @@
       "subscores": {
         "Longer Query": 58.5,
         "Multi-Turn": 69.8,
-        "Instruction Following": 67.1,
-        "Creative Writing": 64.4,
         "Coding": 73.3,
+        "Creative Writing": 64.4,
         "Math": 70.4,
+        "Instruction Following": 67.1,
         "Hard Prompts": 71.0
       }
     },
@@ -5025,10 +5025,10 @@
       "subscores": {
         "Longer Query": 61.2,
         "Multi-Turn": 72.6,
-        "Instruction Following": 67.9,
-        "Creative Writing": 65.0,
         "Coding": 72.8,
+        "Creative Writing": 65.0,
         "Math": 65.9,
+        "Instruction Following": 67.9,
         "Hard Prompts": 70.0
       }
     },
@@ -5046,10 +5046,10 @@
       "subscores": {
         "Longer Query": 58.2,
         "Multi-Turn": 67.2,
-        "Instruction Following": 65.8,
-        "Creative Writing": 69.6,
         "Coding": 71.5,
+        "Creative Writing": 69.6,
         "Math": 63.0,
+        "Instruction Following": 65.8,
         "Hard Prompts": 67.9
       }
     },
@@ -5067,10 +5067,10 @@
       "subscores": {
         "Longer Query": 59.3,
         "Multi-Turn": 69.5,
-        "Instruction Following": 68.3,
-        "Creative Writing": 59.6,
         "Coding": 75.4,
+        "Creative Writing": 59.6,
         "Math": 64.9,
+        "Instruction Following": 68.3,
         "Hard Prompts": 71.4
       }
     },
@@ -5088,10 +5088,10 @@
       "subscores": {
         "Longer Query": 60.5,
         "Multi-Turn": 70.5,
-        "Instruction Following": 69.6,
-        "Creative Writing": 62.1,
         "Coding": 74.4,
+        "Creative Writing": 62.1,
         "Math": 61.6,
+        "Instruction Following": 69.6,
         "Hard Prompts": 70.9
       }
     },
@@ -5109,9 +5109,9 @@
       "subscores": {
         "Longer Query": 61.2,
         "Multi-Turn": 68.1,
-        "Instruction Following": 67.7,
-        "Creative Writing": 57.4,
         "Coding": 78.4,
+        "Creative Writing": 57.4,
+        "Instruction Following": 67.7,
         "Hard Prompts": 71.3
       }
     },
@@ -5129,10 +5129,10 @@
       "subscores": {
         "Longer Query": 57.0,
         "Multi-Turn": 70.3,
-        "Instruction Following": 68.5,
-        "Creative Writing": 67.8,
         "Coding": 71.0,
+        "Creative Writing": 67.8,
         "Math": 70.4,
+        "Instruction Following": 68.5,
         "Hard Prompts": 69.9
       }
     },
@@ -5150,10 +5150,10 @@
       "subscores": {
         "Longer Query": 58.4,
         "Multi-Turn": 67.7,
-        "Instruction Following": 67.1,
-        "Creative Writing": 70.2,
         "Coding": 69.0,
+        "Creative Writing": 70.2,
         "Math": 64.4,
+        "Instruction Following": 67.1,
         "Hard Prompts": 67.5
       }
     },
@@ -5171,10 +5171,10 @@
       "subscores": {
         "Longer Query": 60.5,
         "Multi-Turn": 69.9,
-        "Instruction Following": 68.0,
-        "Creative Writing": 58.7,
         "Coding": 76.7,
+        "Creative Writing": 58.7,
         "Math": 70.3,
+        "Instruction Following": 68.0,
         "Hard Prompts": 71.9
       }
     },
@@ -5192,10 +5192,10 @@
       "subscores": {
         "Longer Query": 59.1,
         "Multi-Turn": 69.0,
-        "Instruction Following": 65.3,
-        "Creative Writing": 62.3,
         "Coding": 73.8,
+        "Creative Writing": 62.3,
         "Math": 69.7,
+        "Instruction Following": 65.3,
         "Hard Prompts": 69.6
       }
     },
@@ -5213,10 +5213,10 @@
       "subscores": {
         "Longer Query": 69.2,
         "Multi-Turn": 72.8,
-        "Instruction Following": 74.2,
-        "Creative Writing": 70.1,
         "Coding": 76.5,
+        "Creative Writing": 70.1,
         "Math": 67.3,
+        "Instruction Following": 74.2,
         "Hard Prompts": 71.9
       }
     },
@@ -5234,10 +5234,10 @@
       "subscores": {
         "Longer Query": 58.6,
         "Multi-Turn": 68.6,
-        "Instruction Following": 64.7,
-        "Creative Writing": 61.9,
         "Coding": 71.8,
+        "Creative Writing": 61.9,
         "Math": 58.7,
+        "Instruction Following": 64.7,
         "Hard Prompts": 68.9
       }
     },
@@ -5255,10 +5255,10 @@
       "subscores": {
         "Longer Query": 59.3,
         "Multi-Turn": 69.5,
-        "Instruction Following": 67.4,
-        "Creative Writing": 61.6,
         "Coding": 74.9,
+        "Creative Writing": 61.6,
         "Math": 63.5,
+        "Instruction Following": 67.4,
         "Hard Prompts": 70.6
       }
     },
@@ -5276,9 +5276,9 @@
       "subscores": {
         "Longer Query": 57.1,
         "Multi-Turn": 70.0,
-        "Instruction Following": 66.7,
-        "Creative Writing": 64.4,
         "Coding": 69.1,
+        "Creative Writing": 64.4,
+        "Instruction Following": 66.7,
         "Hard Prompts": 69.3
       }
     },
@@ -5296,10 +5296,10 @@
       "subscores": {
         "Longer Query": 53.2,
         "Multi-Turn": 65.2,
-        "Instruction Following": 61.7,
-        "Creative Writing": 64.3,
         "Coding": 66.1,
+        "Creative Writing": 64.3,
         "Math": 55.8,
+        "Instruction Following": 61.7,
         "Hard Prompts": 66.1
       }
     },
@@ -5317,10 +5317,10 @@
       "subscores": {
         "Longer Query": 53.2,
         "Multi-Turn": 67.0,
-        "Instruction Following": 63.6,
-        "Creative Writing": 63.9,
         "Coding": 68.2,
+        "Creative Writing": 63.9,
         "Math": 60.1,
+        "Instruction Following": 63.6,
         "Hard Prompts": 64.7
       }
     },
@@ -5338,10 +5338,10 @@
       "subscores": {
         "Longer Query": 56.6,
         "Multi-Turn": 69.5,
-        "Instruction Following": 64.7,
-        "Creative Writing": 63.4,
         "Coding": 71.0,
+        "Creative Writing": 63.4,
         "Math": 62.4,
+        "Instruction Following": 64.7,
         "Hard Prompts": 68.2
       }
     },
@@ -5359,10 +5359,10 @@
       "subscores": {
         "Longer Query": 55.3,
         "Multi-Turn": 68.4,
-        "Instruction Following": 64.6,
-        "Creative Writing": 64.9,
         "Coding": 69.3,
+        "Creative Writing": 64.9,
         "Math": 60.3,
+        "Instruction Following": 64.6,
         "Hard Prompts": 65.7
       }
     },
@@ -5380,10 +5380,10 @@
       "subscores": {
         "Longer Query": 56.3,
         "Multi-Turn": 66.8,
-        "Instruction Following": 64.2,
-        "Creative Writing": 60.0,
         "Coding": 71.7,
+        "Creative Writing": 60.0,
         "Math": 64.5,
+        "Instruction Following": 64.2,
         "Hard Prompts": 68.2
       }
     },
@@ -5401,10 +5401,10 @@
       "subscores": {
         "Longer Query": 66.1,
         "Multi-Turn": 72.9,
-        "Instruction Following": 70.7,
-        "Creative Writing": 68.1,
         "Coding": 74.0,
+        "Creative Writing": 68.1,
         "Math": 64.9,
+        "Instruction Following": 70.7,
         "Hard Prompts": 69.8
       }
     },
@@ -5422,10 +5422,10 @@
       "subscores": {
         "Longer Query": 55.8,
         "Multi-Turn": 68.1,
-        "Instruction Following": 64.2,
-        "Creative Writing": 61.0,
         "Coding": 71.2,
+        "Creative Writing": 61.0,
         "Math": 62.1,
+        "Instruction Following": 64.2,
         "Hard Prompts": 67.9
       }
     },
@@ -5443,10 +5443,10 @@
       "subscores": {
         "Longer Query": 59.0,
         "Multi-Turn": 71.3,
-        "Instruction Following": 67.1,
-        "Creative Writing": 64.9,
         "Coding": 74.4,
+        "Creative Writing": 64.9,
         "Math": 63.3,
+        "Instruction Following": 67.1,
         "Hard Prompts": 68.6
       }
     },
@@ -5464,10 +5464,10 @@
       "subscores": {
         "Longer Query": 57.3,
         "Multi-Turn": 67.7,
-        "Instruction Following": 64.9,
-        "Creative Writing": 64.0,
         "Coding": 70.7,
+        "Creative Writing": 64.0,
         "Math": 60.9,
+        "Instruction Following": 64.9,
         "Hard Prompts": 66.7
       }
     },
@@ -5485,9 +5485,9 @@
       "subscores": {
         "Longer Query": 56.0,
         "Multi-Turn": 66.9,
-        "Instruction Following": 64.2,
-        "Creative Writing": 53.8,
         "Coding": 76.4,
+        "Creative Writing": 53.8,
+        "Instruction Following": 64.2,
         "Hard Prompts": 68.7
       }
     },
@@ -5505,10 +5505,10 @@
       "subscores": {
         "Longer Query": 55.4,
         "Multi-Turn": 66.4,
-        "Instruction Following": 63.7,
-        "Creative Writing": 57.4,
         "Coding": 71.0,
+        "Creative Writing": 57.4,
         "Math": 62.4,
+        "Instruction Following": 63.7,
         "Hard Prompts": 67.1
       }
     },
@@ -5526,10 +5526,10 @@
       "subscores": {
         "Longer Query": 52.8,
         "Multi-Turn": 62.7,
-        "Instruction Following": 59.6,
-        "Creative Writing": 62.1,
         "Coding": 61.8,
+        "Creative Writing": 62.1,
         "Math": 54.2,
+        "Instruction Following": 59.6,
         "Hard Prompts": 62.3
       }
     },
@@ -5547,10 +5547,10 @@
       "subscores": {
         "Longer Query": 53.1,
         "Multi-Turn": 64.2,
-        "Instruction Following": 63.4,
-        "Creative Writing": 59.7,
         "Coding": 71.1,
+        "Creative Writing": 59.7,
         "Math": 64.3,
+        "Instruction Following": 63.4,
         "Hard Prompts": 67.2
       }
     },
@@ -5568,10 +5568,10 @@
       "subscores": {
         "Longer Query": 54.8,
         "Multi-Turn": 66.8,
-        "Instruction Following": 62.9,
-        "Creative Writing": 61.2,
         "Coding": 68.5,
+        "Creative Writing": 61.2,
         "Math": 59.0,
+        "Instruction Following": 62.9,
         "Hard Prompts": 64.8
       }
     },
@@ -5589,10 +5589,10 @@
       "subscores": {
         "Longer Query": 64.0,
         "Multi-Turn": 66.3,
-        "Instruction Following": 64.5,
-        "Creative Writing": 61.3,
         "Coding": 70.4,
+        "Creative Writing": 61.3,
         "Math": 59.8,
+        "Instruction Following": 64.5,
         "Hard Prompts": 66.4
       }
     },
@@ -5610,10 +5610,10 @@
       "subscores": {
         "Longer Query": 49.2,
         "Multi-Turn": 64.2,
-        "Instruction Following": 59.3,
-        "Creative Writing": 53.2,
         "Coding": 70.4,
+        "Creative Writing": 53.2,
         "Math": 64.7,
+        "Instruction Following": 59.3,
         "Hard Prompts": 64.9
       }
     },
@@ -5631,10 +5631,10 @@
       "subscores": {
         "Longer Query": 53.8,
         "Multi-Turn": 66.9,
-        "Instruction Following": 63.3,
-        "Creative Writing": 61.6,
         "Coding": 69.8,
+        "Creative Writing": 61.6,
         "Math": 62.3,
+        "Instruction Following": 63.3,
         "Hard Prompts": 65.7
       }
     },
@@ -5668,10 +5668,10 @@
       "subscores": {
         "Longer Query": 54.5,
         "Multi-Turn": 62.4,
-        "Instruction Following": 62.0,
-        "Creative Writing": 64.1,
         "Coding": 65.3,
+        "Creative Writing": 64.1,
         "Math": 58.2,
+        "Instruction Following": 62.0,
         "Hard Prompts": 62.9
       }
     },
@@ -5689,10 +5689,10 @@
       "subscores": {
         "Longer Query": 55.3,
         "Multi-Turn": 66.3,
-        "Instruction Following": 62.1,
-        "Creative Writing": 61.8,
         "Coding": 68.5,
+        "Creative Writing": 61.8,
         "Math": 58.0,
+        "Instruction Following": 62.1,
         "Hard Prompts": 64.1
       }
     },
@@ -5710,10 +5710,10 @@
       "subscores": {
         "Longer Query": 54.3,
         "Multi-Turn": 65.3,
-        "Instruction Following": 63.2,
-        "Creative Writing": 60.8,
         "Coding": 70.3,
+        "Creative Writing": 60.8,
         "Math": 58.9,
+        "Instruction Following": 63.2,
         "Hard Prompts": 66.3
       }
     },
@@ -5731,10 +5731,10 @@
       "subscores": {
         "Longer Query": 51.5,
         "Multi-Turn": 67.8,
-        "Instruction Following": 62.1,
-        "Creative Writing": 60.7,
         "Coding": 68.6,
+        "Creative Writing": 60.7,
         "Math": 59.5,
+        "Instruction Following": 62.1,
         "Hard Prompts": 64.3
       }
     },
@@ -5752,10 +5752,10 @@
       "subscores": {
         "Longer Query": 47.0,
         "Multi-Turn": 65.2,
-        "Instruction Following": 61.3,
-        "Creative Writing": 61.9,
         "Coding": 66.4,
+        "Creative Writing": 61.9,
         "Math": 58.5,
+        "Instruction Following": 61.3,
         "Hard Prompts": 64.0
       }
     },
@@ -5773,10 +5773,10 @@
       "subscores": {
         "Longer Query": 54.4,
         "Multi-Turn": 65.6,
-        "Instruction Following": 63.2,
-        "Creative Writing": 62.7,
         "Coding": 67.8,
+        "Creative Writing": 62.7,
         "Math": 60.4,
+        "Instruction Following": 63.2,
         "Hard Prompts": 63.7
       }
     },
@@ -5794,10 +5794,10 @@
       "subscores": {
         "Longer Query": 55.2,
         "Multi-Turn": 65.3,
-        "Instruction Following": 62.6,
-        "Creative Writing": 59.2,
         "Coding": 68.3,
+        "Creative Writing": 59.2,
         "Math": 59.0,
+        "Instruction Following": 62.6,
         "Hard Prompts": 64.3
       }
     },
@@ -5815,10 +5815,10 @@
       "subscores": {
         "Longer Query": 50.5,
         "Multi-Turn": 66.6,
-        "Instruction Following": 62.1,
-        "Creative Writing": 61.0,
         "Coding": 67.8,
+        "Creative Writing": 61.0,
         "Math": 59.9,
+        "Instruction Following": 62.1,
         "Hard Prompts": 63.6
       }
     },
@@ -5836,9 +5836,9 @@
       "subscores": {
         "Longer Query": 51.1,
         "Multi-Turn": 66.0,
-        "Instruction Following": 59.6,
-        "Creative Writing": 50.9,
         "Coding": 72.3,
+        "Creative Writing": 50.9,
+        "Instruction Following": 59.6,
         "Hard Prompts": 66.1
       }
     },
@@ -5856,10 +5856,10 @@
       "subscores": {
         "Longer Query": 53.0,
         "Multi-Turn": 68.1,
-        "Instruction Following": 63.6,
-        "Creative Writing": 57.9,
         "Coding": 70.4,
+        "Creative Writing": 57.9,
         "Math": 62.9,
+        "Instruction Following": 63.6,
         "Hard Prompts": 65.1
       }
     },
@@ -5877,10 +5877,10 @@
       "subscores": {
         "Longer Query": 51.6,
         "Multi-Turn": 63.9,
-        "Instruction Following": 60.3,
-        "Creative Writing": 58.4,
         "Coding": 66.1,
+        "Creative Writing": 58.4,
         "Math": 57.7,
+        "Instruction Following": 60.3,
         "Hard Prompts": 62.6
       }
     },
@@ -5898,10 +5898,10 @@
       "subscores": {
         "Longer Query": 51.4,
         "Multi-Turn": 65.7,
-        "Instruction Following": 60.7,
-        "Creative Writing": 59.3,
         "Coding": 68.0,
+        "Creative Writing": 59.3,
         "Math": 60.6,
+        "Instruction Following": 60.7,
         "Hard Prompts": 63.9
       }
     },
@@ -5919,10 +5919,10 @@
       "subscores": {
         "Longer Query": 49.5,
         "Multi-Turn": 64.4,
-        "Instruction Following": 61.5,
-        "Creative Writing": 63.9,
         "Coding": 64.5,
+        "Creative Writing": 63.9,
         "Math": 58.6,
+        "Instruction Following": 61.5,
         "Hard Prompts": 61.8
       }
     },
@@ -5940,10 +5940,10 @@
       "subscores": {
         "Longer Query": 56.9,
         "Multi-Turn": 64.5,
-        "Instruction Following": 62.7,
-        "Creative Writing": 59.8,
         "Coding": 70.6,
+        "Creative Writing": 59.8,
         "Math": 57.1,
+        "Instruction Following": 62.7,
         "Hard Prompts": 65.3
       }
     },
@@ -5961,10 +5961,10 @@
       "subscores": {
         "Longer Query": 49.8,
         "Multi-Turn": 65.7,
-        "Instruction Following": 59.9,
-        "Creative Writing": 59.5,
         "Coding": 66.0,
+        "Creative Writing": 59.5,
         "Math": 58.0,
+        "Instruction Following": 59.9,
         "Hard Prompts": 62.9
       }
     },
@@ -5982,10 +5982,10 @@
       "subscores": {
         "Longer Query": 57.3,
         "Multi-Turn": 65.1,
-        "Instruction Following": 60.4,
-        "Creative Writing": 58.4,
         "Coding": 66.2,
+        "Creative Writing": 58.4,
         "Math": 58.9,
+        "Instruction Following": 60.4,
         "Hard Prompts": 63.7
       }
     },
@@ -6003,10 +6003,10 @@
       "subscores": {
         "Longer Query": 55.6,
         "Multi-Turn": 64.3,
-        "Instruction Following": 61.5,
-        "Creative Writing": 62.4,
         "Coding": 65.8,
+        "Creative Writing": 62.4,
         "Math": 58.3,
+        "Instruction Following": 61.5,
         "Hard Prompts": 62.6
       }
     },
@@ -6024,10 +6024,10 @@
       "subscores": {
         "Longer Query": 49.6,
         "Multi-Turn": 64.1,
-        "Instruction Following": 60.9,
-        "Creative Writing": 61.9,
         "Coding": 66.1,
+        "Creative Writing": 61.9,
         "Math": 58.6,
+        "Instruction Following": 60.9,
         "Hard Prompts": 62.1
       }
     },
@@ -6045,10 +6045,10 @@
       "subscores": {
         "Longer Query": 52.7,
         "Multi-Turn": 63.4,
-        "Instruction Following": 60.9,
-        "Creative Writing": 57.7,
         "Coding": 69.8,
+        "Creative Writing": 57.7,
         "Math": 58.5,
+        "Instruction Following": 60.9,
         "Hard Prompts": 64.5
       }
     },
@@ -6066,10 +6066,10 @@
       "subscores": {
         "Longer Query": 52.4,
         "Multi-Turn": 62.3,
-        "Instruction Following": 60.6,
-        "Creative Writing": 56.5,
         "Coding": 68.6,
+        "Creative Writing": 56.5,
         "Math": 63.1,
+        "Instruction Following": 60.6,
         "Hard Prompts": 64.6
       }
     },
@@ -6087,10 +6087,10 @@
       "subscores": {
         "Longer Query": 54.1,
         "Multi-Turn": 64.7,
-        "Instruction Following": 61.5,
-        "Creative Writing": 55.7,
         "Coding": 68.8,
+        "Creative Writing": 55.7,
         "Math": 60.1,
+        "Instruction Following": 61.5,
         "Hard Prompts": 64.5
       }
     },
@@ -6108,10 +6108,10 @@
       "subscores": {
         "Longer Query": 50.2,
         "Multi-Turn": 63.0,
-        "Instruction Following": 60.7,
-        "Creative Writing": 58.5,
         "Coding": 67.0,
+        "Creative Writing": 58.5,
         "Math": 57.2,
+        "Instruction Following": 60.7,
         "Hard Prompts": 62.8
       }
     },
@@ -6129,10 +6129,10 @@
       "subscores": {
         "Longer Query": 50.8,
         "Multi-Turn": 63.2,
-        "Instruction Following": 60.9,
-        "Creative Writing": 58.4,
         "Coding": 66.9,
+        "Creative Writing": 58.4,
         "Math": 57.2,
+        "Instruction Following": 60.9,
         "Hard Prompts": 62.8
       }
     },
@@ -6150,10 +6150,10 @@
       "subscores": {
         "Longer Query": 46.0,
         "Multi-Turn": 62.9,
-        "Instruction Following": 58.0,
-        "Creative Writing": 57.9,
         "Coding": 65.9,
+        "Creative Writing": 57.9,
         "Math": 53.1,
+        "Instruction Following": 58.0,
         "Hard Prompts": 61.2
       }
     },
@@ -6171,10 +6171,10 @@
       "subscores": {
         "Longer Query": 46.6,
         "Multi-Turn": 62.9,
-        "Instruction Following": 59.8,
-        "Creative Writing": 58.7,
         "Coding": 64.4,
+        "Creative Writing": 58.7,
         "Math": 58.3,
+        "Instruction Following": 59.8,
         "Hard Prompts": 61.0
       }
     },
@@ -6192,10 +6192,10 @@
       "subscores": {
         "Longer Query": 53.9,
         "Multi-Turn": 62.5,
-        "Instruction Following": 61.1,
-        "Creative Writing": 59.2,
         "Coding": 70.6,
+        "Creative Writing": 59.2,
         "Math": 58.1,
+        "Instruction Following": 61.1,
         "Hard Prompts": 62.8
       }
     },
@@ -6213,10 +6213,10 @@
       "subscores": {
         "Longer Query": 47.9,
         "Multi-Turn": 62.1,
-        "Instruction Following": 59.1,
-        "Creative Writing": 57.2,
         "Coding": 63.9,
+        "Creative Writing": 57.2,
         "Math": 58.1,
+        "Instruction Following": 59.1,
         "Hard Prompts": 60.7
       }
     },
@@ -6234,10 +6234,10 @@
       "subscores": {
         "Longer Query": 50.4,
         "Multi-Turn": 65.1,
-        "Instruction Following": 60.8,
-        "Creative Writing": 57.5,
         "Coding": 65.6,
+        "Creative Writing": 57.5,
         "Math": 58.7,
+        "Instruction Following": 60.8,
         "Hard Prompts": 61.5
       }
     },
@@ -6255,10 +6255,10 @@
       "subscores": {
         "Longer Query": 47.4,
         "Multi-Turn": 62.8,
-        "Instruction Following": 58.6,
-        "Creative Writing": 57.1,
         "Coding": 65.1,
+        "Creative Writing": 57.1,
         "Math": 55.9,
+        "Instruction Following": 58.6,
         "Hard Prompts": 61.0
       }
     },
@@ -6276,10 +6276,10 @@
       "subscores": {
         "Longer Query": 49.7,
         "Multi-Turn": 61.5,
-        "Instruction Following": 59.1,
-        "Creative Writing": 54.5,
         "Coding": 66.2,
+        "Creative Writing": 54.5,
         "Math": 55.9,
+        "Instruction Following": 59.1,
         "Hard Prompts": 61.5
       }
     },
@@ -6297,10 +6297,10 @@
       "subscores": {
         "Longer Query": 44.7,
         "Multi-Turn": 62.3,
-        "Instruction Following": 58.7,
-        "Creative Writing": 57.0,
         "Coding": 62.3,
+        "Creative Writing": 57.0,
         "Math": 54.6,
+        "Instruction Following": 58.7,
         "Hard Prompts": 58.5
       }
     },
@@ -6318,10 +6318,10 @@
       "subscores": {
         "Longer Query": 50.7,
         "Multi-Turn": 63.9,
-        "Instruction Following": 59.8,
-        "Creative Writing": 57.2,
         "Coding": 68.1,
+        "Creative Writing": 57.2,
         "Math": 54.8,
+        "Instruction Following": 59.8,
         "Hard Prompts": 62.1
       }
     },
@@ -6339,10 +6339,10 @@
       "subscores": {
         "Longer Query": 56.3,
         "Multi-Turn": 65.1,
-        "Instruction Following": 61.5,
-        "Creative Writing": 58.9,
         "Coding": 71.8,
+        "Creative Writing": 58.9,
         "Math": 55.8,
+        "Instruction Following": 61.5,
         "Hard Prompts": 64.0
       }
     },
@@ -6360,10 +6360,10 @@
       "subscores": {
         "Longer Query": 44.1,
         "Multi-Turn": 59.2,
-        "Instruction Following": 56.1,
-        "Creative Writing": 57.7,
         "Coding": 61.7,
+        "Creative Writing": 57.7,
         "Math": 51.8,
+        "Instruction Following": 56.1,
         "Hard Prompts": 57.4
       }
     },
@@ -6381,10 +6381,10 @@
       "subscores": {
         "Longer Query": 47.6,
         "Multi-Turn": 61.2,
-        "Instruction Following": 57.5,
-        "Creative Writing": 54.3,
         "Coding": 64.0,
+        "Creative Writing": 54.3,
         "Math": 56.4,
+        "Instruction Following": 57.5,
         "Hard Prompts": 61.0
       }
     },
@@ -6402,10 +6402,10 @@
       "subscores": {
         "Longer Query": 49.2,
         "Multi-Turn": 59.3,
-        "Instruction Following": 56.1,
-        "Creative Writing": 55.8,
         "Coding": 62.4,
+        "Creative Writing": 55.8,
         "Math": 52.8,
+        "Instruction Following": 56.1,
         "Hard Prompts": 58.4
       }
     },
@@ -6423,10 +6423,10 @@
       "subscores": {
         "Longer Query": 41.8,
         "Multi-Turn": 58.4,
-        "Instruction Following": 56.2,
-        "Creative Writing": 54.5,
         "Coding": 61.4,
+        "Creative Writing": 54.5,
         "Math": 51.7,
+        "Instruction Following": 56.2,
         "Hard Prompts": 58.2
       }
     },
@@ -6444,10 +6444,10 @@
       "subscores": {
         "Longer Query": 48.3,
         "Multi-Turn": 58.0,
-        "Instruction Following": 56.3,
-        "Creative Writing": 52.2,
         "Coding": 63.5,
+        "Creative Writing": 52.2,
         "Math": 54.3,
+        "Instruction Following": 56.3,
         "Hard Prompts": 60.0
       }
     },
@@ -6465,10 +6465,10 @@
       "subscores": {
         "Longer Query": 45.7,
         "Multi-Turn": 58.9,
-        "Instruction Following": 55.3,
-        "Creative Writing": 58.2,
         "Coding": 59.6,
+        "Creative Writing": 58.2,
         "Math": 50.5,
+        "Instruction Following": 55.3,
         "Hard Prompts": 55.9
       }
     },
@@ -6486,10 +6486,10 @@
       "subscores": {
         "Longer Query": 49.1,
         "Multi-Turn": 58.7,
-        "Instruction Following": 57.5,
-        "Creative Writing": 49.5,
         "Coding": 66.9,
+        "Creative Writing": 49.5,
         "Math": 55.7,
+        "Instruction Following": 57.5,
         "Hard Prompts": 62.2
       }
     },
@@ -6507,10 +6507,10 @@
       "subscores": {
         "Longer Query": 45.7,
         "Multi-Turn": 57.5,
-        "Instruction Following": 54.1,
-        "Creative Writing": 57.5,
         "Coding": 56.9,
+        "Creative Writing": 57.5,
         "Math": 47.3,
+        "Instruction Following": 54.1,
         "Hard Prompts": 54.4
       }
     },
@@ -6528,10 +6528,10 @@
       "subscores": {
         "Longer Query": 46.3,
         "Multi-Turn": 55.8,
-        "Instruction Following": 55.2,
-        "Creative Writing": 52.5,
         "Coding": 62.7,
+        "Creative Writing": 52.5,
         "Math": 52.5,
+        "Instruction Following": 55.2,
         "Hard Prompts": 58.5
       }
     },
@@ -6549,10 +6549,10 @@
       "subscores": {
         "Longer Query": 41.6,
         "Multi-Turn": 59.2,
-        "Instruction Following": 54.6,
-        "Creative Writing": 54.7,
         "Coding": 60.9,
+        "Creative Writing": 54.7,
         "Math": 52.9,
+        "Instruction Following": 54.6,
         "Hard Prompts": 56.5
       }
     },
@@ -6570,10 +6570,10 @@
       "subscores": {
         "Longer Query": 45.0,
         "Multi-Turn": 58.4,
-        "Instruction Following": 53.3,
-        "Creative Writing": 58.0,
         "Coding": 57.3,
+        "Creative Writing": 58.0,
         "Math": 45.2,
+        "Instruction Following": 53.3,
         "Hard Prompts": 55.6
       }
     },
@@ -6591,10 +6591,10 @@
       "subscores": {
         "Longer Query": 41.8,
         "Multi-Turn": 58.2,
-        "Instruction Following": 54.9,
-        "Creative Writing": 52.7,
         "Coding": 61.5,
+        "Creative Writing": 52.7,
         "Math": 51.3,
+        "Instruction Following": 54.9,
         "Hard Prompts": 57.5
       }
     },
@@ -6612,10 +6612,10 @@
       "subscores": {
         "Longer Query": 43.8,
         "Multi-Turn": 54.2,
-        "Instruction Following": 54.4,
-        "Creative Writing": 55.2,
         "Coding": 60.3,
+        "Creative Writing": 55.2,
         "Math": 49.8,
+        "Instruction Following": 54.4,
         "Hard Prompts": 57.2
       }
     },
@@ -6633,10 +6633,10 @@
       "subscores": {
         "Longer Query": 44.8,
         "Multi-Turn": 57.6,
-        "Instruction Following": 54.9,
-        "Creative Writing": 53.3,
         "Coding": 59.4,
+        "Creative Writing": 53.3,
         "Math": 51.1,
+        "Instruction Following": 54.9,
         "Hard Prompts": 56.3
       }
     },
@@ -6654,10 +6654,10 @@
       "subscores": {
         "Longer Query": 45.2,
         "Multi-Turn": 54.8,
-        "Instruction Following": 54.0,
-        "Creative Writing": 52.9,
         "Coding": 58.0,
+        "Creative Writing": 52.9,
         "Math": 48.9,
+        "Instruction Following": 54.0,
         "Hard Prompts": 55.3
       }
     },
@@ -6675,10 +6675,10 @@
       "subscores": {
         "Longer Query": 36.5,
         "Multi-Turn": 58.8,
-        "Instruction Following": 53.8,
-        "Creative Writing": 54.2,
         "Coding": 59.0,
+        "Creative Writing": 54.2,
         "Math": 51.3,
+        "Instruction Following": 53.8,
         "Hard Prompts": 55.5
       }
     },
@@ -6696,10 +6696,10 @@
       "subscores": {
         "Longer Query": 42.5,
         "Multi-Turn": 59.2,
-        "Instruction Following": 54.4,
-        "Creative Writing": 51.1,
         "Coding": 60.9,
+        "Creative Writing": 51.1,
         "Math": 50.7,
+        "Instruction Following": 54.4,
         "Hard Prompts": 55.7
       }
     },
@@ -6717,10 +6717,10 @@
       "subscores": {
         "Longer Query": 39.8,
         "Multi-Turn": 58.6,
-        "Instruction Following": 52.7,
-        "Creative Writing": 52.7,
         "Coding": 59.5,
+        "Creative Writing": 52.7,
         "Math": 49.9,
+        "Instruction Following": 52.7,
         "Hard Prompts": 57.0
       }
     },
@@ -6738,10 +6738,10 @@
       "subscores": {
         "Longer Query": 39.4,
         "Multi-Turn": 54.6,
-        "Instruction Following": 52.6,
-        "Creative Writing": 53.2,
         "Coding": 57.2,
+        "Creative Writing": 53.2,
         "Math": 48.3,
+        "Instruction Following": 52.6,
         "Hard Prompts": 53.9
       }
     },
@@ -6759,10 +6759,10 @@
       "subscores": {
         "Longer Query": 43.6,
         "Multi-Turn": 56.7,
-        "Instruction Following": 54.7,
-        "Creative Writing": 50.5,
         "Coding": 61.9,
+        "Creative Writing": 50.5,
         "Math": 55.1,
+        "Instruction Following": 54.7,
         "Hard Prompts": 58.4
       }
     },
@@ -6780,10 +6780,10 @@
       "subscores": {
         "Longer Query": 41.6,
         "Multi-Turn": 53.3,
-        "Instruction Following": 51.2,
-        "Creative Writing": 49.3,
         "Coding": 60.3,
+        "Creative Writing": 49.3,
         "Math": 49.7,
+        "Instruction Following": 51.2,
         "Hard Prompts": 55.0
       }
     },
@@ -6801,10 +6801,10 @@
       "subscores": {
         "Longer Query": 40.2,
         "Multi-Turn": 55.2,
-        "Instruction Following": 51.7,
-        "Creative Writing": 53.7,
         "Coding": 55.4,
+        "Creative Writing": 53.7,
         "Math": 46.6,
+        "Instruction Following": 51.7,
         "Hard Prompts": 52.7
       }
     },
@@ -6822,10 +6822,10 @@
       "subscores": {
         "Longer Query": 39.1,
         "Multi-Turn": 56.7,
-        "Instruction Following": 54.6,
-        "Creative Writing": 51.7,
         "Coding": 59.3,
+        "Creative Writing": 51.7,
         "Math": 53.0,
+        "Instruction Following": 54.6,
         "Hard Prompts": 56.1
       }
     },
@@ -6843,10 +6843,10 @@
       "subscores": {
         "Longer Query": 41.0,
         "Multi-Turn": 55.0,
-        "Instruction Following": 51.9,
-        "Creative Writing": 53.1,
         "Coding": 55.2,
+        "Creative Writing": 53.1,
         "Math": 44.1,
+        "Instruction Following": 51.9,
         "Hard Prompts": 52.1
       }
     },
@@ -6864,10 +6864,10 @@
       "subscores": {
         "Longer Query": 39.5,
         "Multi-Turn": 55.4,
-        "Instruction Following": 52.1,
-        "Creative Writing": 50.4,
         "Coding": 57.9,
+        "Creative Writing": 50.4,
         "Math": 53.6,
+        "Instruction Following": 52.1,
         "Hard Prompts": 55.0
       }
     },
@@ -6885,10 +6885,10 @@
       "subscores": {
         "Longer Query": 44.7,
         "Multi-Turn": 52.9,
-        "Instruction Following": 54.7,
-        "Creative Writing": 48.4,
         "Coding": 61.8,
+        "Creative Writing": 48.4,
         "Math": 53.6,
+        "Instruction Following": 54.7,
         "Hard Prompts": 58.3
       }
     },
@@ -6906,10 +6906,10 @@
       "subscores": {
         "Longer Query": 39.1,
         "Multi-Turn": 54.7,
-        "Instruction Following": 51.0,
-        "Creative Writing": 47.4,
         "Coding": 58.2,
+        "Creative Writing": 47.4,
         "Math": 47.3,
+        "Instruction Following": 51.0,
         "Hard Prompts": 53.0
       }
     },
@@ -6927,10 +6927,10 @@
       "subscores": {
         "Longer Query": 37.6,
         "Multi-Turn": 50.3,
-        "Instruction Following": 51.2,
-        "Creative Writing": 50.5,
         "Coding": 56.5,
+        "Creative Writing": 50.5,
         "Math": 48.2,
+        "Instruction Following": 51.2,
         "Hard Prompts": 53.0
       }
     },
@@ -6948,10 +6948,10 @@
       "subscores": {
         "Longer Query": 43.9,
         "Multi-Turn": 53.1,
-        "Instruction Following": 52.0,
-        "Creative Writing": 42.5,
         "Coding": 64.1,
+        "Creative Writing": 42.5,
         "Math": 54.5,
+        "Instruction Following": 52.0,
         "Hard Prompts": 56.9
       }
     },
@@ -6969,10 +6969,10 @@
       "subscores": {
         "Longer Query": 42.7,
         "Multi-Turn": 51.9,
-        "Instruction Following": 49.4,
-        "Creative Writing": 49.6,
         "Coding": 58.6,
+        "Creative Writing": 49.6,
         "Math": 47.3,
+        "Instruction Following": 49.4,
         "Hard Prompts": 55.0
       }
     },
@@ -6990,10 +6990,10 @@
       "subscores": {
         "Longer Query": 40.3,
         "Multi-Turn": 51.5,
-        "Instruction Following": 50.2,
-        "Creative Writing": 49.0,
         "Coding": 54.9,
+        "Creative Writing": 49.0,
         "Math": 42.8,
+        "Instruction Following": 50.2,
         "Hard Prompts": 51.8
       }
     },
@@ -7011,10 +7011,10 @@
       "subscores": {
         "Longer Query": 33.6,
         "Multi-Turn": 50.7,
-        "Instruction Following": 47.8,
-        "Creative Writing": 48.3,
         "Coding": 55.9,
+        "Creative Writing": 48.3,
         "Math": 43.5,
+        "Instruction Following": 47.8,
         "Hard Prompts": 52.1
       }
     },
@@ -7032,10 +7032,10 @@
       "subscores": {
         "Longer Query": 37.7,
         "Multi-Turn": 52.6,
-        "Instruction Following": 49.2,
-        "Creative Writing": 47.0,
         "Coding": 57.8,
+        "Creative Writing": 47.0,
         "Math": 46.1,
+        "Instruction Following": 49.2,
         "Hard Prompts": 53.1
       }
     },
@@ -7053,10 +7053,10 @@
       "subscores": {
         "Longer Query": 38.7,
         "Multi-Turn": 54.1,
-        "Instruction Following": 53.0,
-        "Creative Writing": 51.8,
         "Coding": 56.9,
+        "Creative Writing": 51.8,
         "Math": 51.2,
+        "Instruction Following": 53.0,
         "Hard Prompts": 53.0
       }
     },
@@ -7074,10 +7074,10 @@
       "subscores": {
         "Longer Query": 39.3,
         "Multi-Turn": 51.1,
-        "Instruction Following": 48.6,
-        "Creative Writing": 48.8,
         "Coding": 53.9,
+        "Creative Writing": 48.8,
         "Math": 44.6,
+        "Instruction Following": 48.6,
         "Hard Prompts": 50.9
       }
     },
@@ -7095,10 +7095,10 @@
       "subscores": {
         "Longer Query": 36.3,
         "Multi-Turn": 52.6,
-        "Instruction Following": 50.5,
-        "Creative Writing": 47.9,
         "Coding": 56.4,
+        "Creative Writing": 47.9,
         "Math": 48.9,
+        "Instruction Following": 50.5,
         "Hard Prompts": 52.2
       }
     },
@@ -7116,10 +7116,10 @@
       "subscores": {
         "Longer Query": 33.7,
         "Multi-Turn": 51.1,
-        "Instruction Following": 49.0,
-        "Creative Writing": 46.1,
         "Coding": 56.5,
+        "Creative Writing": 46.1,
         "Math": 46.9,
+        "Instruction Following": 49.0,
         "Hard Prompts": 52.3
       }
     },
@@ -7137,10 +7137,10 @@
       "subscores": {
         "Longer Query": 31.5,
         "Multi-Turn": 50.3,
-        "Instruction Following": 46.6,
-        "Creative Writing": 44.5,
         "Coding": 54.9,
+        "Creative Writing": 44.5,
         "Math": 46.5,
+        "Instruction Following": 46.6,
         "Hard Prompts": 51.3
       }
     },
@@ -7158,10 +7158,10 @@
       "subscores": {
         "Longer Query": 30.8,
         "Multi-Turn": 50.0,
-        "Instruction Following": 45.3,
-        "Creative Writing": 43.9,
         "Coding": 54.3,
+        "Creative Writing": 43.9,
         "Math": 44.6,
+        "Instruction Following": 45.3,
         "Hard Prompts": 48.6
       }
     },
@@ -7179,10 +7179,10 @@
       "subscores": {
         "Longer Query": 33.7,
         "Multi-Turn": 51.1,
-        "Instruction Following": 46.9,
-        "Creative Writing": 44.7,
         "Coding": 54.4,
+        "Creative Writing": 44.7,
         "Math": 44.0,
+        "Instruction Following": 46.9,
         "Hard Prompts": 49.9
       }
     },
@@ -7200,10 +7200,10 @@
       "subscores": {
         "Longer Query": 28.9,
         "Multi-Turn": 50.2,
-        "Instruction Following": 45.0,
-        "Creative Writing": 46.4,
         "Coding": 52.9,
+        "Creative Writing": 46.4,
         "Math": 42.3,
+        "Instruction Following": 45.0,
         "Hard Prompts": 48.2
       }
     },
@@ -7221,10 +7221,10 @@
       "subscores": {
         "Longer Query": 33.1,
         "Multi-Turn": 49.6,
-        "Instruction Following": 48.2,
-        "Creative Writing": 47.4,
         "Coding": 54.1,
+        "Creative Writing": 47.4,
         "Math": 46.2,
+        "Instruction Following": 48.2,
         "Hard Prompts": 50.1
       }
     },
@@ -7242,10 +7242,10 @@
       "subscores": {
         "Longer Query": 31.0,
         "Multi-Turn": 48.9,
-        "Instruction Following": 44.3,
-        "Creative Writing": 43.0,
         "Coding": 53.1,
+        "Creative Writing": 43.0,
         "Math": 42.9,
+        "Instruction Following": 44.3,
         "Hard Prompts": 48.6
       }
     },
@@ -7263,10 +7263,10 @@
       "subscores": {
         "Longer Query": 33.8,
         "Multi-Turn": 49.6,
-        "Instruction Following": 44.7,
-        "Creative Writing": 47.0,
         "Coding": 50.2,
+        "Creative Writing": 47.0,
         "Math": 38.1,
+        "Instruction Following": 44.7,
         "Hard Prompts": 46.0
       }
     },
@@ -7284,10 +7284,10 @@
       "subscores": {
         "Longer Query": 31.5,
         "Multi-Turn": 47.5,
-        "Instruction Following": 47.6,
-        "Creative Writing": 45.3,
         "Coding": 54.5,
+        "Creative Writing": 45.3,
         "Math": 46.8,
+        "Instruction Following": 47.6,
         "Hard Prompts": 50.1
       }
     },
@@ -7305,10 +7305,10 @@
       "subscores": {
         "Longer Query": 35.3,
         "Multi-Turn": 48.8,
-        "Instruction Following": 48.8,
-        "Creative Writing": 44.3,
         "Coding": 53.3,
+        "Creative Writing": 44.3,
         "Math": 50.7,
+        "Instruction Following": 48.8,
         "Hard Prompts": 51.6
       }
     },
@@ -7326,10 +7326,10 @@
       "subscores": {
         "Longer Query": 32.4,
         "Multi-Turn": 48.1,
-        "Instruction Following": 46.1,
-        "Creative Writing": 42.9,
         "Coding": 53.7,
+        "Creative Writing": 42.9,
         "Math": 46.2,
+        "Instruction Following": 46.1,
         "Hard Prompts": 51.1
       }
     },
@@ -7347,10 +7347,10 @@
       "subscores": {
         "Longer Query": 29.2,
         "Multi-Turn": 46.0,
-        "Instruction Following": 43.8,
-        "Creative Writing": 46.0,
         "Coding": 48.4,
+        "Creative Writing": 46.0,
         "Math": 40.1,
+        "Instruction Following": 43.8,
         "Hard Prompts": 45.7
       }
     },
@@ -7368,10 +7368,10 @@
       "subscores": {
         "Longer Query": 34.5,
         "Multi-Turn": 44.8,
-        "Instruction Following": 45.5,
-        "Creative Writing": 43.7,
         "Coding": 56.8,
+        "Creative Writing": 43.7,
         "Math": 42.4,
+        "Instruction Following": 45.5,
         "Hard Prompts": 49.6
       }
     },
@@ -7389,10 +7389,10 @@
       "subscores": {
         "Longer Query": 29.5,
         "Multi-Turn": 46.7,
-        "Instruction Following": 43.3,
-        "Creative Writing": 43.9,
         "Coding": 47.5,
+        "Creative Writing": 43.9,
         "Math": 39.7,
+        "Instruction Following": 43.3,
         "Hard Prompts": 45.3
       }
     },
@@ -7410,10 +7410,10 @@
       "subscores": {
         "Longer Query": 25.1,
         "Multi-Turn": 43.7,
-        "Instruction Following": 43.8,
-        "Creative Writing": 41.6,
         "Coding": 50.4,
+        "Creative Writing": 41.6,
         "Math": 41.9,
+        "Instruction Following": 43.8,
         "Hard Prompts": 46.1
       }
     },
@@ -7431,10 +7431,10 @@
       "subscores": {
         "Longer Query": 27.6,
         "Multi-Turn": 42.3,
-        "Instruction Following": 43.3,
-        "Creative Writing": 40.7,
         "Coding": 50.5,
+        "Creative Writing": 40.7,
         "Math": 45.3,
+        "Instruction Following": 43.3,
         "Hard Prompts": 47.4
       }
     },
@@ -7452,10 +7452,10 @@
       "subscores": {
         "Longer Query": 31.9,
         "Multi-Turn": 48.6,
-        "Instruction Following": 43.5,
-        "Creative Writing": 37.7,
         "Coding": 53.2,
+        "Creative Writing": 37.7,
         "Math": 42.8,
+        "Instruction Following": 43.5,
         "Hard Prompts": 47.8
       }
     },
@@ -7473,10 +7473,10 @@
       "subscores": {
         "Longer Query": 25.0,
         "Multi-Turn": 45.2,
-        "Instruction Following": 41.0,
-        "Creative Writing": 39.3,
         "Coding": 51.9,
+        "Creative Writing": 39.3,
         "Math": 38.7,
+        "Instruction Following": 41.0,
         "Hard Prompts": 46.4
       }
     },
@@ -7494,10 +7494,10 @@
       "subscores": {
         "Longer Query": 24.8,
         "Multi-Turn": 45.6,
-        "Instruction Following": 42.7,
-        "Creative Writing": 41.0,
         "Coding": 50.0,
+        "Creative Writing": 41.0,
         "Math": 41.8,
+        "Instruction Following": 42.7,
         "Hard Prompts": 46.0
       }
     },
@@ -7514,10 +7514,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 48.6,
-        "Instruction Following": 42.8,
-        "Creative Writing": 40.4,
         "Coding": 47.9,
+        "Creative Writing": 40.4,
         "Math": 39.3,
+        "Instruction Following": 42.8,
         "Hard Prompts": 43.5
       }
     },
@@ -7535,10 +7535,10 @@
       "subscores": {
         "Longer Query": 23.3,
         "Multi-Turn": 45.4,
-        "Instruction Following": 40.3,
-        "Creative Writing": 40.9,
         "Coding": 48.4,
+        "Creative Writing": 40.9,
         "Math": 37.2,
+        "Instruction Following": 40.3,
         "Hard Prompts": 44.6
       }
     },
@@ -7556,10 +7556,10 @@
       "subscores": {
         "Longer Query": 26.4,
         "Multi-Turn": 45.0,
-        "Instruction Following": 41.7,
-        "Creative Writing": 38.7,
         "Coding": 51.3,
+        "Creative Writing": 38.7,
         "Math": 38.8,
+        "Instruction Following": 41.7,
         "Hard Prompts": 45.8
       }
     },
@@ -7577,10 +7577,10 @@
       "subscores": {
         "Longer Query": 33.3,
         "Multi-Turn": 43.7,
-        "Instruction Following": 43.6,
-        "Creative Writing": 42.0,
         "Coding": 52.6,
+        "Creative Writing": 42.0,
         "Math": 43.4,
+        "Instruction Following": 43.6,
         "Hard Prompts": 48.7
       }
     },
@@ -7598,10 +7598,10 @@
       "subscores": {
         "Longer Query": 27.7,
         "Multi-Turn": 45.8,
-        "Instruction Following": 43.9,
-        "Creative Writing": 38.9,
         "Coding": 51.2,
+        "Creative Writing": 38.9,
         "Math": 41.0,
+        "Instruction Following": 43.9,
         "Hard Prompts": 45.1
       }
     },
@@ -7619,10 +7619,10 @@
       "subscores": {
         "Longer Query": 25.3,
         "Multi-Turn": 42.0,
-        "Instruction Following": 42.9,
-        "Creative Writing": 40.5,
         "Coding": 48.9,
+        "Creative Writing": 40.5,
         "Math": 36.4,
+        "Instruction Following": 42.9,
         "Hard Prompts": 44.7
       }
     },
@@ -7640,10 +7640,10 @@
       "subscores": {
         "Longer Query": 23.8,
         "Multi-Turn": 44.8,
-        "Instruction Following": 40.6,
-        "Creative Writing": 46.3,
         "Coding": 44.9,
+        "Creative Writing": 46.3,
         "Math": 37.6,
+        "Instruction Following": 40.6,
         "Hard Prompts": 41.7
       }
     },
@@ -7661,10 +7661,10 @@
       "subscores": {
         "Longer Query": 26.2,
         "Multi-Turn": 45.1,
-        "Instruction Following": 43.0,
-        "Creative Writing": 40.5,
         "Coding": 50.6,
+        "Creative Writing": 40.5,
         "Math": 41.5,
+        "Instruction Following": 43.0,
         "Hard Prompts": 45.8
       }
     },
@@ -7682,10 +7682,10 @@
       "subscores": {
         "Longer Query": 18.1,
         "Multi-Turn": 42.3,
-        "Instruction Following": 37.7,
-        "Creative Writing": 36.6,
         "Coding": 44.7,
+        "Creative Writing": 36.6,
         "Math": 34.2,
+        "Instruction Following": 37.7,
         "Hard Prompts": 41.0
       }
     },
@@ -7703,10 +7703,10 @@
       "subscores": {
         "Longer Query": 15.4,
         "Multi-Turn": 41.5,
-        "Instruction Following": 35.8,
-        "Creative Writing": 40.1,
         "Coding": 44.8,
+        "Creative Writing": 40.1,
         "Math": 30.1,
+        "Instruction Following": 35.8,
         "Hard Prompts": 38.7
       }
     },
@@ -7724,10 +7724,10 @@
       "subscores": {
         "Longer Query": 22.3,
         "Multi-Turn": 39.9,
-        "Instruction Following": 39.8,
-        "Creative Writing": 37.7,
         "Coding": 47.2,
+        "Creative Writing": 37.7,
         "Math": 42.3,
+        "Instruction Following": 39.8,
         "Hard Prompts": 44.2
       }
     },
@@ -7745,10 +7745,10 @@
       "subscores": {
         "Longer Query": 24.4,
         "Multi-Turn": 44.4,
-        "Instruction Following": 40.1,
-        "Creative Writing": 39.1,
         "Coding": 46.8,
+        "Creative Writing": 39.1,
         "Math": 38.9,
+        "Instruction Following": 40.1,
         "Hard Prompts": 43.6
       }
     },
@@ -7766,10 +7766,10 @@
       "subscores": {
         "Longer Query": 21.2,
         "Multi-Turn": 42.0,
-        "Instruction Following": 37.6,
-        "Creative Writing": 39.8,
         "Coding": 46.8,
+        "Creative Writing": 39.8,
         "Math": 32.9,
+        "Instruction Following": 37.6,
         "Hard Prompts": 41.3
       }
     },
@@ -7787,10 +7787,10 @@
       "subscores": {
         "Longer Query": 22.0,
         "Multi-Turn": 42.7,
-        "Instruction Following": 38.4,
-        "Creative Writing": 38.9,
         "Coding": 48.5,
+        "Creative Writing": 38.9,
         "Math": 36.3,
+        "Instruction Following": 38.4,
         "Hard Prompts": 42.4
       }
     },
@@ -7808,10 +7808,10 @@
       "subscores": {
         "Longer Query": 12.6,
         "Multi-Turn": 41.4,
-        "Instruction Following": 37.0,
-        "Creative Writing": 43.1,
         "Coding": 44.6,
+        "Creative Writing": 43.1,
         "Math": 31.4,
+        "Instruction Following": 37.0,
         "Hard Prompts": 40.3
       }
     },
@@ -7829,10 +7829,10 @@
       "subscores": {
         "Longer Query": 23.0,
         "Multi-Turn": 41.6,
-        "Instruction Following": 38.8,
-        "Creative Writing": 35.7,
         "Coding": 46.6,
+        "Creative Writing": 35.7,
         "Math": 36.4,
+        "Instruction Following": 38.8,
         "Hard Prompts": 40.6
       }
     },
@@ -7850,10 +7850,10 @@
       "subscores": {
         "Longer Query": 7.8,
         "Multi-Turn": 40.4,
-        "Instruction Following": 37.1,
-        "Creative Writing": 37.4,
         "Coding": 45.9,
+        "Creative Writing": 37.4,
         "Math": 36.6,
+        "Instruction Following": 37.1,
         "Hard Prompts": 40.8
       }
     },
@@ -7871,10 +7871,10 @@
       "subscores": {
         "Longer Query": 7.5,
         "Multi-Turn": 38.7,
-        "Instruction Following": 36.4,
-        "Creative Writing": 38.7,
         "Coding": 38.6,
+        "Creative Writing": 38.7,
         "Math": 31.6,
+        "Instruction Following": 36.4,
         "Hard Prompts": 37.9
       }
     },
@@ -7892,10 +7892,10 @@
       "subscores": {
         "Longer Query": 23.2,
         "Multi-Turn": 42.0,
-        "Instruction Following": 37.6,
-        "Creative Writing": 43.2,
         "Coding": 44.1,
+        "Creative Writing": 43.2,
         "Math": 31.5,
+        "Instruction Following": 37.6,
         "Hard Prompts": 40.1
       }
     },
@@ -7913,10 +7913,10 @@
       "subscores": {
         "Longer Query": 27.9,
         "Multi-Turn": 39.3,
-        "Instruction Following": 40.0,
-        "Creative Writing": 36.1,
         "Coding": 48.5,
+        "Creative Writing": 36.1,
         "Math": 41.3,
+        "Instruction Following": 40.0,
         "Hard Prompts": 43.2
       }
     },
@@ -7934,10 +7934,10 @@
       "subscores": {
         "Longer Query": 19.3,
         "Multi-Turn": 41.1,
-        "Instruction Following": 40.6,
-        "Creative Writing": 31.4,
         "Coding": 48.8,
+        "Creative Writing": 31.4,
         "Math": 41.0,
+        "Instruction Following": 40.6,
         "Hard Prompts": 44.0
       }
     },
@@ -7955,10 +7955,10 @@
       "subscores": {
         "Longer Query": 17.0,
         "Multi-Turn": 36.5,
-        "Instruction Following": 35.9,
-        "Creative Writing": 34.6,
         "Coding": 45.2,
+        "Creative Writing": 34.6,
         "Math": 36.3,
+        "Instruction Following": 35.9,
         "Hard Prompts": 40.7
       }
     },
@@ -7976,10 +7976,10 @@
       "subscores": {
         "Longer Query": 16.8,
         "Multi-Turn": 39.5,
-        "Instruction Following": 37.6,
-        "Creative Writing": 39.5,
         "Coding": 43.0,
+        "Creative Writing": 39.5,
         "Math": 35.1,
+        "Instruction Following": 37.6,
         "Hard Prompts": 40.8
       }
     },
@@ -7997,10 +7997,10 @@
       "subscores": {
         "Longer Query": 17.8,
         "Multi-Turn": 39.2,
-        "Instruction Following": 36.3,
-        "Creative Writing": 35.7,
         "Coding": 45.0,
+        "Creative Writing": 35.7,
         "Math": 33.4,
+        "Instruction Following": 36.3,
         "Hard Prompts": 40.3
       }
     },
@@ -8018,10 +8018,10 @@
       "subscores": {
         "Longer Query": 18.4,
         "Multi-Turn": 37.7,
-        "Instruction Following": 34.4,
-        "Creative Writing": 33.0,
         "Coding": 42.8,
+        "Creative Writing": 33.0,
         "Math": 30.7,
+        "Instruction Following": 34.4,
         "Hard Prompts": 38.4
       }
     },
@@ -8039,10 +8039,10 @@
       "subscores": {
         "Longer Query": 22.7,
         "Multi-Turn": 39.1,
-        "Instruction Following": 36.1,
-        "Creative Writing": 31.4,
         "Coding": 47.9,
+        "Creative Writing": 31.4,
         "Math": 32.7,
+        "Instruction Following": 36.1,
         "Hard Prompts": 40.1
       }
     },
@@ -8059,10 +8059,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 37.1,
-        "Instruction Following": 34.5,
-        "Creative Writing": 38.5,
         "Coding": 43.3,
+        "Creative Writing": 38.5,
         "Math": 30.5,
+        "Instruction Following": 34.5,
         "Hard Prompts": 39.7
       }
     },
@@ -8079,9 +8079,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 34.1,
-        "Instruction Following": 35.4,
         "Creative Writing": 38.0,
         "Math": 32.2,
+        "Instruction Following": 35.4,
         "Hard Prompts": 38.8
       }
     },
@@ -8099,10 +8099,10 @@
       "subscores": {
         "Longer Query": 14.7,
         "Multi-Turn": 37.6,
-        "Instruction Following": 36.0,
-        "Creative Writing": 32.7,
         "Coding": 46.3,
+        "Creative Writing": 32.7,
         "Math": 42.4,
+        "Instruction Following": 36.0,
         "Hard Prompts": 42.7
       }
     },
@@ -8120,10 +8120,10 @@
       "subscores": {
         "Longer Query": 19.4,
         "Multi-Turn": 38.1,
-        "Instruction Following": 35.7,
-        "Creative Writing": 32.9,
         "Coding": 46.0,
+        "Creative Writing": 32.9,
         "Math": 37.7,
+        "Instruction Following": 35.7,
         "Hard Prompts": 41.0
       }
     },
@@ -8141,10 +8141,10 @@
       "subscores": {
         "Longer Query": 16.7,
         "Multi-Turn": 37.3,
-        "Instruction Following": 34.8,
-        "Creative Writing": 38.7,
         "Coding": 39.7,
+        "Creative Writing": 38.7,
         "Math": 24.2,
+        "Instruction Following": 34.8,
         "Hard Prompts": 34.4
       }
     },
@@ -8162,10 +8162,10 @@
       "subscores": {
         "Longer Query": 15.1,
         "Multi-Turn": 33.8,
-        "Instruction Following": 35.4,
-        "Creative Writing": 31.7,
         "Coding": 46.2,
+        "Creative Writing": 31.7,
         "Math": 36.9,
+        "Instruction Following": 35.4,
         "Hard Prompts": 40.9
       }
     },
@@ -8183,10 +8183,10 @@
       "subscores": {
         "Longer Query": 14.7,
         "Multi-Turn": 36.2,
-        "Instruction Following": 32.6,
-        "Creative Writing": 40.2,
         "Coding": 40.8,
+        "Creative Writing": 40.2,
         "Math": 27.4,
+        "Instruction Following": 32.6,
         "Hard Prompts": 35.5
       }
     },
@@ -8203,10 +8203,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 38.3,
-        "Instruction Following": 35.5,
-        "Creative Writing": 36.5,
         "Coding": 40.2,
+        "Creative Writing": 36.5,
         "Math": 28.2,
+        "Instruction Following": 35.5,
         "Hard Prompts": 38.5
       }
     },
@@ -8224,10 +8224,10 @@
       "subscores": {
         "Longer Query": 10.1,
         "Multi-Turn": 33.5,
-        "Instruction Following": 32.1,
-        "Creative Writing": 31.0,
         "Coding": 40.9,
+        "Creative Writing": 31.0,
         "Math": 29.5,
+        "Instruction Following": 32.1,
         "Hard Prompts": 36.1
       }
     },
@@ -8244,9 +8244,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 33.8,
-        "Instruction Following": 33.0,
-        "Creative Writing": 35.8,
         "Coding": 41.7,
+        "Creative Writing": 35.8,
+        "Instruction Following": 33.0,
         "Hard Prompts": 35.2
       }
     },
@@ -8264,10 +8264,10 @@
       "subscores": {
         "Longer Query": 15.7,
         "Multi-Turn": 35.4,
-        "Instruction Following": 33.1,
-        "Creative Writing": 34.4,
         "Coding": 40.4,
+        "Creative Writing": 34.4,
         "Math": 26.0,
+        "Instruction Following": 33.1,
         "Hard Prompts": 35.1
       }
     },
@@ -8301,10 +8301,10 @@
       "subscores": {
         "Longer Query": 11.5,
         "Multi-Turn": 27.1,
-        "Instruction Following": 30.7,
-        "Creative Writing": 29.9,
         "Coding": 41.2,
+        "Creative Writing": 29.9,
         "Math": 30.9,
+        "Instruction Following": 30.7,
         "Hard Prompts": 37.3
       }
     },
@@ -8322,10 +8322,10 @@
       "subscores": {
         "Longer Query": 16.1,
         "Multi-Turn": 35.3,
-        "Instruction Following": 32.5,
-        "Creative Writing": 31.1,
         "Coding": 43.7,
+        "Creative Writing": 31.1,
         "Math": 33.5,
+        "Instruction Following": 32.5,
         "Hard Prompts": 37.6
       }
     },
@@ -8342,8 +8342,8 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 33.2,
-        "Instruction Following": 34.6,
         "Creative Writing": 38.4,
+        "Instruction Following": 34.6,
         "Hard Prompts": 33.2
       }
     },
@@ -8361,10 +8361,10 @@
       "subscores": {
         "Longer Query": 7.7,
         "Multi-Turn": 35.2,
-        "Instruction Following": 29.3,
-        "Creative Writing": 31.2,
         "Coding": 36.0,
+        "Creative Writing": 31.2,
         "Math": 27.6,
+        "Instruction Following": 29.3,
         "Hard Prompts": 33.4
       }
     },
@@ -8381,10 +8381,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 32.3,
-        "Instruction Following": 27.4,
-        "Creative Writing": 37.3,
         "Coding": 35.3,
+        "Creative Writing": 37.3,
         "Math": 26.3,
+        "Instruction Following": 27.4,
         "Hard Prompts": 32.9
       }
     },
@@ -8402,10 +8402,10 @@
       "subscores": {
         "Longer Query": 12.6,
         "Multi-Turn": 34.3,
-        "Instruction Following": 32.6,
-        "Creative Writing": 30.5,
         "Coding": 43.8,
+        "Creative Writing": 30.5,
         "Math": 31.0,
+        "Instruction Following": 32.6,
         "Hard Prompts": 35.5
       }
     },
@@ -8423,10 +8423,10 @@
       "subscores": {
         "Longer Query": 7.2,
         "Multi-Turn": 30.3,
-        "Instruction Following": 31.5,
-        "Creative Writing": 30.0,
         "Coding": 40.2,
+        "Creative Writing": 30.0,
         "Math": 33.9,
+        "Instruction Following": 31.5,
         "Hard Prompts": 35.7
       }
     },
@@ -8444,10 +8444,10 @@
       "subscores": {
         "Longer Query": 17.1,
         "Multi-Turn": 30.8,
-        "Instruction Following": 32.3,
-        "Creative Writing": 31.0,
         "Coding": 41.2,
+        "Creative Writing": 31.0,
         "Math": 36.0,
+        "Instruction Following": 32.3,
         "Hard Prompts": 38.6
       }
     },
@@ -8465,10 +8465,10 @@
       "subscores": {
         "Longer Query": 5.0,
         "Multi-Turn": 32.5,
-        "Instruction Following": 29.8,
-        "Creative Writing": 30.7,
         "Coding": 35.9,
+        "Creative Writing": 30.7,
         "Math": 26.4,
+        "Instruction Following": 29.8,
         "Hard Prompts": 32.1
       }
     },
@@ -8485,10 +8485,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 32.5,
-        "Instruction Following": 25.7,
-        "Creative Writing": 25.5,
         "Coding": 37.5,
+        "Creative Writing": 25.5,
         "Math": 24.3,
+        "Instruction Following": 25.7,
         "Hard Prompts": 31.5
       }
     },
@@ -8506,10 +8506,10 @@
       "subscores": {
         "Longer Query": 13.7,
         "Multi-Turn": 30.1,
-        "Instruction Following": 27.7,
-        "Creative Writing": 29.6,
         "Coding": 36.9,
+        "Creative Writing": 29.6,
         "Math": 21.1,
+        "Instruction Following": 27.7,
         "Hard Prompts": 31.7
       }
     },
@@ -8527,10 +8527,10 @@
       "subscores": {
         "Longer Query": 9.5,
         "Multi-Turn": 30.9,
-        "Instruction Following": 29.8,
-        "Creative Writing": 25.7,
         "Coding": 35.1,
+        "Creative Writing": 25.7,
         "Math": 28.5,
+        "Instruction Following": 29.8,
         "Hard Prompts": 32.9
       }
     },
@@ -8548,10 +8548,10 @@
       "subscores": {
         "Longer Query": 8.0,
         "Multi-Turn": 32.6,
-        "Instruction Following": 28.9,
-        "Creative Writing": 30.6,
         "Coding": 37.9,
+        "Creative Writing": 30.6,
         "Math": 25.6,
+        "Instruction Following": 28.9,
         "Hard Prompts": 32.5
       }
     },
@@ -8569,10 +8569,10 @@
       "subscores": {
         "Longer Query": 8.3,
         "Multi-Turn": 26.6,
-        "Instruction Following": 27.4,
-        "Creative Writing": 26.6,
         "Coding": 39.6,
+        "Creative Writing": 26.6,
         "Math": 28.3,
+        "Instruction Following": 27.4,
         "Hard Prompts": 32.9
       }
     },
@@ -8590,10 +8590,10 @@
       "subscores": {
         "Longer Query": 4.7,
         "Multi-Turn": 24.9,
-        "Instruction Following": 24.7,
-        "Creative Writing": 25.1,
         "Coding": 36.9,
+        "Creative Writing": 25.1,
         "Math": 23.1,
+        "Instruction Following": 24.7,
         "Hard Prompts": 31.0
       }
     },
@@ -8611,10 +8611,10 @@
       "subscores": {
         "Longer Query": 5.9,
         "Multi-Turn": 28.9,
-        "Instruction Following": 25.7,
-        "Creative Writing": 22.9,
         "Coding": 35.6,
+        "Creative Writing": 22.9,
         "Math": 25.4,
+        "Instruction Following": 25.7,
         "Hard Prompts": 29.5
       }
     },
@@ -8631,10 +8631,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 22.3,
-        "Instruction Following": 21.2,
-        "Creative Writing": 23.3,
         "Coding": 29.6,
+        "Creative Writing": 23.3,
         "Math": 12.8,
+        "Instruction Following": 21.2,
         "Hard Prompts": 24.1
       }
     },
@@ -8652,10 +8652,10 @@
       "subscores": {
         "Longer Query": 0.0,
         "Multi-Turn": 27.0,
-        "Instruction Following": 22.5,
-        "Creative Writing": 23.0,
         "Coding": 31.7,
+        "Creative Writing": 23.0,
         "Math": 20.4,
+        "Instruction Following": 22.5,
         "Hard Prompts": 26.8
       }
     },
@@ -8672,9 +8672,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 22.7,
-        "Instruction Following": 21.4,
         "Creative Writing": 23.2,
         "Math": 13.9,
+        "Instruction Following": 21.4,
         "Hard Prompts": 24.7
       }
     },
@@ -8691,10 +8691,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 19.6,
-        "Instruction Following": 16.4,
-        "Creative Writing": 21.3,
         "Coding": 26.0,
+        "Creative Writing": 21.3,
         "Math": 11.0,
+        "Instruction Following": 16.4,
         "Hard Prompts": 19.9
       }
     },
@@ -8711,10 +8711,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 18.7,
-        "Instruction Following": 13.2,
-        "Creative Writing": 18.2,
         "Coding": 27.6,
+        "Creative Writing": 18.2,
         "Math": 11.4,
+        "Instruction Following": 13.2,
         "Hard Prompts": 20.0
       }
     },
@@ -8731,10 +8731,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 19.7,
-        "Instruction Following": 15.8,
-        "Creative Writing": 19.2,
         "Coding": 24.7,
+        "Creative Writing": 19.2,
         "Math": 10.4,
+        "Instruction Following": 15.8,
         "Hard Prompts": 22.5
       }
     },
@@ -8751,10 +8751,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 17.5,
-        "Instruction Following": 14.4,
-        "Creative Writing": 22.6,
         "Coding": 13.1,
+        "Creative Writing": 22.6,
         "Math": 9.5,
+        "Instruction Following": 14.4,
         "Hard Prompts": 11.6
       }
     },
@@ -8771,10 +8771,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 14.1,
-        "Instruction Following": 15.7,
-        "Creative Writing": 13.8,
         "Coding": 26.7,
+        "Creative Writing": 13.8,
         "Math": 11.9,
+        "Instruction Following": 15.7,
         "Hard Prompts": 20.6
       }
     },
@@ -8791,10 +8791,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 15.7,
-        "Instruction Following": 13.9,
-        "Creative Writing": 16.9,
         "Coding": 24.5,
+        "Creative Writing": 16.9,
         "Math": 7.3,
+        "Instruction Following": 13.9,
         "Hard Prompts": 18.6
       }
     },
@@ -8811,10 +8811,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 13.7,
-        "Instruction Following": 10.0,
-        "Creative Writing": 14.1,
         "Coding": 9.1,
+        "Creative Writing": 14.1,
         "Math": 3.2,
+        "Instruction Following": 10.0,
         "Hard Prompts": 10.2
       }
     },
@@ -8831,10 +8831,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 9.8,
-        "Instruction Following": 6.5,
-        "Creative Writing": 9.6,
         "Coding": 22.9,
+        "Creative Writing": 9.6,
         "Math": 0.2,
+        "Instruction Following": 6.5,
         "Hard Prompts": 12.7
       }
     },
@@ -8851,10 +8851,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 0.0,
-        "Instruction Following": 4.3,
-        "Creative Writing": 9.1,
         "Coding": 10.5,
+        "Creative Writing": 9.1,
         "Math": 4.5,
+        "Instruction Following": 4.3,
         "Hard Prompts": 9.0
       }
     },
@@ -8871,10 +8871,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "Multi-Turn": 1.6,
-        "Instruction Following": 0.0,
-        "Creative Writing": 0.0,
         "Coding": 0.0,
+        "Creative Writing": 0.0,
         "Math": 0.0,
+        "Instruction Following": 0.0,
         "Hard Prompts": 0.0
       }
     }
