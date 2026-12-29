@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798553793141,
+  "fetchedAt": 1798585033790,
   "resultDate": "2026-12-28",
   "entries": [
     {
@@ -189,7 +189,7 @@
       "name": "New",
       "vendor": "Moonshot AI",
       "score": 1224.5,
-      "index": 64.9,
+      "index": 64.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -199,7 +199,7 @@
       "name": "MiniMax M4",
       "vendor": "MiniMax",
       "score": 1220.6,
-      "index": 65.1,
+      "index": 65.0,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/minimax-m4"
@@ -459,7 +459,7 @@
       "name": "Kimi K3",
       "vendor": "Moonshot AI",
       "score": 1098.3,
-      "index": 64.7,
+      "index": 64.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/kimi-k3"
@@ -479,7 +479,7 @@
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",
       "score": 1092.1,
-      "index": 58.9,
+      "index": 59.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-luna"
