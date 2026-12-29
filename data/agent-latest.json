@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798470643814,
+  "fetchedAt": 1798507383350,
   "resultDate": "2026-12-23",
   "entries": [
     {
@@ -9,7 +9,7 @@
       "name": "Claude Fable 5.2",
       "vendor": "Anthropic",
       "score": 1449.0,
-      "index": 77.0,
+      "index": 77.1,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-fable-5-2"
@@ -19,7 +19,7 @@
       "name": "GPT-6.3 Astra",
       "vendor": "OpenAI",
       "score": 1395.0,
-      "index": 80.8,
+      "index": 80.9,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-3-astra"
@@ -29,37 +29,37 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1387.6,
-      "index": 77.3,
+      "index": 77.4,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-opus-5-5"
     },
     {
       "rank": 4,
-      "name": "New",
+      "name": "Claude Opus 5.6",
       "vendor": "Anthropic",
       "score": 1364.7,
-      "index": 86.6,
+      "index": 86.9,
       "priceUsdPerM": null,
       "effort": "high",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/claude-opus-5-6"
     },
     {
       "rank": 5,
-      "name": "New",
+      "name": "Claude Sonnet 5.6",
       "vendor": "Anthropic",
       "score": 1340.9,
-      "index": 80.5,
+      "index": 80.6,
       "priceUsdPerM": null,
       "effort": "max",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/claude-sonnet-5-6"
     },
     {
       "rank": 6,
       "name": "Gemini 4 Neon",
       "vendor": "Google",
       "score": 1336.0,
-      "index": 78.4,
+      "index": 78.5,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gemini-4-neon"
@@ -69,7 +69,7 @@
       "name": "Gemini 4 Carbon",
       "vendor": "Google",
       "score": 1314.2,
-      "index": 77.2,
+      "index": 77.3,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-carbon"
@@ -79,7 +79,7 @@
       "name": "GPT-6.3 Astra",
       "vendor": "OpenAI",
       "score": 1310.6,
-      "index": 77.8,
+      "index": 78.0,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-3-astra"
@@ -99,7 +99,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1287.1,
-      "index": 70.8,
+      "index": 70.9,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -169,7 +169,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1234.3,
-      "index": 71.8,
+      "index": 71.9,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -179,7 +179,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1230.8,
-      "index": 66.3,
+      "index": 66.4,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -199,7 +199,7 @@
       "name": "GPT-6.2 Sol",
       "vendor": "OpenAI",
       "score": 1222.1,
-      "index": 74.1,
+      "index": 74.2,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-2-sol"
@@ -209,7 +209,7 @@
       "name": "New",
       "vendor": "Moonshot AI",
       "score": 1220.7,
-      "index": 64.9,
+      "index": 65.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/new"
@@ -229,7 +229,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1203.4,
-      "index": 70.7,
+      "index": 70.8,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -299,7 +299,7 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "DeepSeek",
       "score": 1153.8,
-      "index": 64.6,
+      "index": 65.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/deepseek-v4-1-flash-1214"
@@ -349,7 +349,7 @@
       "name": "Muse Wonder",
       "vendor": "Meta",
       "score": 1121.2,
-      "index": 66.7,
+      "index": 66.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-wonder"
@@ -409,7 +409,7 @@
       "name": "Muse Ember",
       "vendor": "Meta",
       "score": 1102.8,
-      "index": 61.0,
+      "index": 61.1,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-ember"
@@ -479,7 +479,7 @@
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",
       "score": 1092.0,
-      "index": 59.0,
+      "index": 58.9,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-luna"
@@ -509,7 +509,7 @@
       "name": "Muse Ember 1.1",
       "vendor": "Meta",
       "score": 1089.4,
-      "index": 61.9,
+      "index": 62.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-ember-1-1"
@@ -519,7 +519,7 @@
       "name": "Ergo 1.0",
       "vendor": "其他",
       "score": 1085.6,
-      "index": 60.0,
+      "index": 60.1,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/ergo-1-0"
@@ -529,7 +529,7 @@
       "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1084.8,
-      "index": 58.9,
+      "index": 59.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/mistral-5-nano"
@@ -559,7 +559,7 @@
       "name": "GLM-5.3-Flash",
       "vendor": "Zhipu AI",
       "score": 1068.0,
-      "index": 64.2,
+      "index": 64.1,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/glm-5-3-flash"
