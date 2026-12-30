@@ -1,8 +1,8 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798637209937,
-  "resultDate": "2026-12-28",
+  "fetchedAt": 1798672027243,
+  "resultDate": null,
   "entries": [
     {
       "rank": 1,
@@ -19,7 +19,7 @@
       "name": "GPT-6.3 Astra",
       "vendor": "OpenAI",
       "score": 1394.8,
-      "index": 80.8,
+      "index": 80.7,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-3-astra"
@@ -29,7 +29,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1383.4,
-      "index": 77.4,
+      "index": 77.3,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -49,7 +49,7 @@
       "name": "Claude Sonnet 5.6",
       "vendor": "Anthropic",
       "score": 1349.4,
-      "index": 80.7,
+      "index": 80.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-sonnet-5-6"
@@ -69,7 +69,7 @@
       "name": "Gemini 4 Carbon",
       "vendor": "Google",
       "score": 1313.2,
-      "index": 77.4,
+      "index": 77.3,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-carbon"
@@ -89,7 +89,7 @@
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "score": 1308.0,
-      "index": 73.2,
+      "index": 73.1,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-sonnet-5-5"
@@ -109,7 +109,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1282.1,
-      "index": 70.9,
+      "index": 70.8,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -119,7 +119,7 @@
       "name": "Gemini 4 Hydrogen",
       "vendor": "Google",
       "score": 1265.3,
-      "index": 72.7,
+      "index": 72.6,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gemini-4-hydrogen"
@@ -139,7 +139,7 @@
       "name": "Claude Fable 5.1",
       "vendor": "Anthropic",
       "score": 1250.7,
-      "index": 70.6,
+      "index": 70.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-fable-5-1"
@@ -149,7 +149,7 @@
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
       "score": 1247.0,
-      "index": 73.9,
+      "index": 73.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-2-astra"
@@ -159,7 +159,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1238.1,
-      "index": 71.9,
+      "index": 71.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -179,7 +179,7 @@
       "name": "Gemini 4 Argon",
       "vendor": "Google",
       "score": 1225.5,
-      "index": 71.2,
+      "index": 71.1,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-argon"
@@ -189,7 +189,7 @@
       "name": "Kimi K3.2 Flash",
       "vendor": "Moonshot AI",
       "score": 1224.5,
-      "index": 64.4,
+      "index": 64.3,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/kimi-k3-2-flash"
@@ -229,7 +229,7 @@
       "name": "GPT-6.1 Sol",
       "vendor": "OpenAI",
       "score": 1203.2,
-      "index": 70.8,
+      "index": 70.7,
       "priceUsdPerM": null,
       "effort": "medium",
       "url": "https://benchleader.com/models/gpt-6-1-sol"
@@ -259,7 +259,7 @@
       "name": "GPT-6 Sol",
       "vendor": "OpenAI",
       "score": 1170.5,
-      "index": 67.7,
+      "index": 67.6,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-sol"
@@ -279,7 +279,7 @@
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
       "score": 1164.4,
-      "index": 66.3,
+      "index": 66.2,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/qwen4-max"
@@ -299,7 +299,7 @@
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "DeepSeek",
       "score": 1154.2,
-      "index": 64.8,
+      "index": 64.7,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/deepseek-v4-1-flash-1214"
@@ -319,7 +319,7 @@
       "name": "Hy4",
       "vendor": "Tencent",
       "score": 1146.1,
-      "index": null,
+      "index": 62.5,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/hy4"
@@ -339,7 +339,7 @@
       "name": "GLM-5.4",
       "vendor": "Zhipu AI",
       "score": 1130.8,
-      "index": 62.9,
+      "index": 62.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/glm-5-4"
@@ -389,7 +389,7 @@
       "name": "Gemini 3.8 Flash",
       "vendor": "Google",
       "score": 1105.0,
-      "index": 64.9,
+      "index": 64.8,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-3-8-flash"
@@ -409,7 +409,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1104.1,
-      "index": 60.7,
+      "index": 60.6,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -429,7 +429,7 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "score": 1102.1,
-      "index": 63.1,
+      "index": 63.0,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/deepseek-v4-1-flash-1017"
@@ -469,7 +469,7 @@
       "name": "GLM-5.3",
       "vendor": "Zhipu AI",
       "score": 1098.2,
-      "index": 61.6,
+      "index": 61.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/glm-5-3"
@@ -479,7 +479,7 @@
       "name": "GPT-6 Luna",
       "vendor": "OpenAI",
       "score": 1092.1,
-      "index": 58.9,
+      "index": 58.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-luna"
@@ -499,7 +499,7 @@
       "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1089.6,
-      "index": 58.6,
+      "index": 58.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/mistral-5-nano"
@@ -509,7 +509,7 @@
       "name": "Qwen4 35B A3B",
       "vendor": "Alibaba",
       "score": 1089.5,
-      "index": null,
+      "index": 52.4,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/qwen4-35b-a3b"
@@ -519,7 +519,7 @@
       "name": "MiMo-V2.6-Flash",
       "vendor": "Xiaomi",
       "score": 1088.4,
-      "index": 58.8,
+      "index": 57.8,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/mimo-v2-6-flash"
@@ -529,7 +529,7 @@
       "name": "Ergo 1.0",
       "vendor": "其他",
       "score": 1086.7,
-      "index": 60.0,
+      "index": 59.9,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/ergo-1-0"
@@ -539,7 +539,7 @@
       "name": "GLM-5.2",
       "vendor": "Zhipu AI",
       "score": 1074.9,
-      "index": 61.0,
+      "index": 60.9,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/glm-5-2"
@@ -549,7 +549,7 @@
       "name": "Grok 4.6",
       "vendor": "xAI",
       "score": 1073.8,
-      "index": 63.1,
+      "index": 63.0,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-6"
@@ -579,7 +579,7 @@
       "name": "GLM-5.3-Flash",
       "vendor": "Zhipu AI",
       "score": 1060.9,
-      "index": 64.1,
+      "index": 64.2,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/glm-5-3-flash"
@@ -589,7 +589,7 @@
       "name": "Hy4 Flash",
       "vendor": "Tencent",
       "score": 1057.5,
-      "index": null,
+      "index": 50.3,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/hy4-flash"
