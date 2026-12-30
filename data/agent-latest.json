@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798585033790,
+  "fetchedAt": 1798604145309,
   "resultDate": "2026-12-28",
   "entries": [
     {
@@ -186,13 +186,13 @@
     },
     {
       "rank": 19,
-      "name": "New",
+      "name": "Kimi K3.2 Flash",
       "vendor": "Moonshot AI",
       "score": 1224.5,
       "index": 64.0,
       "priceUsdPerM": null,
       "effort": "max",
-      "url": "https://benchleader.com/models/new"
+      "url": "https://benchleader.com/models/kimi-k3-2-flash"
     },
     {
       "rank": 20,
