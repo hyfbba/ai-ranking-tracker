@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798691199650,
+  "fetchedAt": 1798724492874,
   "resultDate": null,
   "entries": [
     {
@@ -499,7 +499,7 @@
       "name": "Mistral 5 Nano",
       "vendor": "Mistral AI",
       "score": 1089.6,
-      "index": 58.6,
+      "index": 58.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/mistral-5-nano"
@@ -549,7 +549,7 @@
       "name": "Grok 4.6",
       "vendor": "xAI",
       "score": 1073.8,
-      "index": 63.0,
+      "index": 63.1,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-6"
@@ -599,7 +599,7 @@
       "name": "Gemini 3.7 Flash",
       "vendor": "Google",
       "score": 1049.7,
-      "index": 65.0,
+      "index": 64.9,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-3-7-flash"

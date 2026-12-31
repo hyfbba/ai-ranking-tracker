@@ -1,7 +1,7 @@
 {
   "board": "vision",
   "source": "Hugging Face 官方数据集",
-  "fetchedAt": 1798691200325,
+  "fetchedAt": 1798724493160,
   "resultDate": "2026-12-28",
   "entries": [
     {
@@ -33,13 +33,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 97.1,
         "diagram": 78.5,
-        "ocr": 83.0,
-        "english": 91.7,
         "chinese": 91.7,
         "humor": 100.0,
-        "homework": 100.0
+        "ocr": 83.0,
+        "english": 91.7,
+        "homework": 100.0,
+        "creative_writing_vision": 97.1
       }
     },
     {
@@ -54,13 +54,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 92.0,
         "diagram": 75.0,
-        "ocr": 81.1,
-        "english": 90.1,
         "chinese": 95.5,
         "humor": 86.4,
-        "homework": 89.9
+        "ocr": 81.1,
+        "english": 90.1,
+        "homework": 89.9,
+        "creative_writing_vision": 92.0
       }
     },
     {
@@ -75,13 +75,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 90.5,
         "diagram": 76.9,
-        "ocr": 81.2,
-        "english": 91.2,
         "chinese": 91.6,
         "humor": 77.2,
-        "homework": 98.0
+        "ocr": 81.2,
+        "english": 91.2,
+        "homework": 98.0,
+        "creative_writing_vision": 90.5
       }
     },
     {
@@ -96,13 +96,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 86.3,
         "diagram": 75.0,
-        "ocr": 79.7,
-        "english": 88.8,
         "chinese": 94.0,
         "humor": 97.7,
-        "homework": 86.8
+        "ocr": 79.7,
+        "english": 88.8,
+        "homework": 86.8,
+        "creative_writing_vision": 86.3
       }
     },
     {
@@ -117,13 +117,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 91.3,
         "diagram": 76.9,
-        "ocr": 81.7,
-        "english": 89.6,
         "chinese": 93.4,
         "humor": 84.8,
-        "homework": 93.9
+        "ocr": 81.7,
+        "english": 89.6,
+        "homework": 93.9,
+        "creative_writing_vision": 91.3
       }
     },
     {
@@ -138,13 +138,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 84.8,
         "diagram": 75.9,
-        "ocr": 79.7,
-        "english": 88.8,
         "chinese": 95.9,
         "humor": 76.9,
-        "homework": 89.4
+        "ocr": 79.7,
+        "english": 88.8,
+        "homework": 89.4,
+        "creative_writing_vision": 84.8
       }
     },
     {
@@ -159,14 +159,14 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 94.0,
         "diagram": 74.1,
+        "chinese": 90.4,
+        "humor": 87.3,
         "ocr": 79.9,
         "english": 91.5,
-        "chinese": 90.4,
+        "homework": 89.3,
         "entity_recognition": 62.2,
-        "humor": 87.3,
-        "homework": 89.3
+        "creative_writing_vision": 94.0
       }
     },
     {
@@ -181,14 +181,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 92.4,
         "diagram": 73.2,
+        "chinese": 89.5,
+        "humor": 87.2,
         "ocr": 79.5,
         "english": 90.7,
-        "chinese": 89.5,
+        "homework": 89.9,
         "entity_recognition": 65.7,
-        "humor": 87.2,
-        "homework": 89.9
+        "creative_writing_vision": 92.4
       }
     },
     {
@@ -203,13 +203,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 88.2,
         "diagram": 71.2,
-        "ocr": 78.1,
-        "english": 88.1,
         "chinese": 93.2,
         "humor": 78.5,
-        "homework": 85.6
+        "ocr": 78.1,
+        "english": 88.1,
+        "homework": 85.6,
+        "creative_writing_vision": 88.2
       }
     },
     {
@@ -224,13 +224,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 100.0,
         "diagram": 70.0,
-        "ocr": 77.2,
-        "english": 86.7,
         "chinese": 96.7,
         "humor": 88.7,
-        "homework": 94.1
+        "ocr": 77.2,
+        "english": 86.7,
+        "homework": 94.1,
+        "creative_writing_vision": 100.0
       }
     },
     {
@@ -245,13 +245,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 86.7,
         "diagram": 72.6,
-        "ocr": 77.7,
-        "english": 86.0,
         "chinese": 92.0,
         "humor": 78.4,
-        "homework": 78.2
+        "ocr": 77.7,
+        "english": 86.0,
+        "homework": 78.2,
+        "creative_writing_vision": 86.7
       }
     },
     {
@@ -266,13 +266,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 82.8,
         "diagram": 69.2,
-        "ocr": 76.7,
-        "english": 87.8,
         "chinese": 91.5,
         "humor": 91.9,
-        "homework": 85.2
+        "ocr": 76.7,
+        "english": 87.8,
+        "homework": 85.2,
+        "creative_writing_vision": 82.8
       }
     },
     {
@@ -287,13 +287,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 91.6,
         "diagram": 65.6,
-        "ocr": 74.2,
-        "english": 88.1,
         "chinese": 85.5,
         "humor": 99.2,
-        "homework": 75.0
+        "ocr": 74.2,
+        "english": 88.1,
+        "homework": 75.0,
+        "creative_writing_vision": 91.6
       }
     },
     {
@@ -308,13 +308,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 80.7,
         "diagram": 69.0,
-        "ocr": 77.5,
-        "english": 88.0,
         "chinese": 87.4,
         "humor": 82.7,
-        "homework": 87.2
+        "ocr": 77.5,
+        "english": 88.0,
+        "homework": 87.2,
+        "creative_writing_vision": 80.7
       }
     },
     {
@@ -329,15 +329,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 97.7,
-        "captioning": 93.5,
         "diagram": 63.4,
-        "ocr": 74.9,
-        "english": 85.6,
         "chinese": 89.6,
-        "entity_recognition": 100.0,
         "humor": 96.5,
-        "homework": 80.5
+        "ocr": 74.9,
+        "captioning": 93.5,
+        "english": 85.6,
+        "homework": 80.5,
+        "entity_recognition": 100.0,
+        "creative_writing_vision": 97.7
       }
     },
     {
@@ -369,14 +369,14 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 77.4,
         "diagram": 70.2,
+        "chinese": 87.2,
+        "humor": 75.7,
         "ocr": 75.2,
         "english": 86.8,
-        "chinese": 87.2,
+        "homework": 89.9,
         "entity_recognition": 48.7,
-        "humor": 75.7,
-        "homework": 89.9
+        "creative_writing_vision": 77.4
       }
     },
     {
@@ -408,15 +408,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 72.5,
-        "captioning": 62.8,
         "diagram": 69.2,
-        "ocr": 74.2,
-        "english": 87.4,
         "chinese": 88.6,
-        "entity_recognition": 63.9,
         "humor": 75.0,
-        "homework": 87.9
+        "ocr": 74.2,
+        "captioning": 62.8,
+        "english": 87.4,
+        "homework": 87.9,
+        "entity_recognition": 63.9,
+        "creative_writing_vision": 72.5
       }
     },
     {
@@ -431,14 +431,14 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 77.2,
         "diagram": 71.1,
+        "chinese": 90.4,
+        "humor": 76.7,
         "ocr": 75.8,
         "english": 87.3,
-        "chinese": 90.4,
+        "homework": 87.4,
         "entity_recognition": 50.6,
-        "humor": 76.7,
-        "homework": 87.4
+        "creative_writing_vision": 77.2
       }
     },
     {
@@ -453,13 +453,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 69.6,
         "diagram": 67.6,
-        "ocr": 75.0,
-        "english": 84.5,
         "chinese": 87.6,
         "humor": 75.4,
-        "homework": 82.1
+        "ocr": 75.0,
+        "english": 84.5,
+        "homework": 82.1,
+        "creative_writing_vision": 69.6
       }
     },
     {
@@ -474,15 +474,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 91.7,
-        "captioning": 100.0,
         "diagram": 66.6,
-        "ocr": 73.5,
-        "english": 84.5,
         "chinese": 88.4,
-        "entity_recognition": 88.9,
         "humor": 91.0,
-        "homework": 82.2
+        "ocr": 73.5,
+        "captioning": 100.0,
+        "english": 84.5,
+        "homework": 82.2,
+        "entity_recognition": 88.9,
+        "creative_writing_vision": 91.7
       }
     },
     {
@@ -497,14 +497,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 83.5,
         "diagram": 69.4,
+        "chinese": 88.1,
+        "humor": 80.9,
         "ocr": 73.5,
         "english": 85.7,
-        "chinese": 88.1,
+        "homework": 87.2,
         "entity_recognition": 42.0,
-        "humor": 80.9,
-        "homework": 87.2
+        "creative_writing_vision": 83.5
       }
     },
     {
@@ -519,13 +519,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 81.6,
         "diagram": 66.7,
-        "ocr": 72.9,
-        "english": 85.7,
         "chinese": 85.5,
         "humor": 75.7,
-        "homework": 89.4
+        "ocr": 72.9,
+        "english": 85.7,
+        "homework": 89.4,
+        "creative_writing_vision": 81.6
       }
     },
     {
@@ -540,12 +540,12 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 77.7,
         "diagram": 73.3,
+        "chinese": 100.0,
         "ocr": 71.3,
         "english": 84.4,
-        "chinese": 100.0,
-        "homework": 84.2
+        "homework": 84.2,
+        "creative_writing_vision": 77.7
       }
     },
     {
@@ -560,13 +560,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 72.5,
         "diagram": 64.5,
-        "ocr": 72.8,
-        "english": 85.3,
         "chinese": 83.4,
         "humor": 62.5,
-        "homework": 75.4
+        "ocr": 72.8,
+        "english": 85.3,
+        "homework": 75.4,
+        "creative_writing_vision": 72.5
       }
     },
     {
@@ -581,13 +581,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 65.6,
         "diagram": 64.7,
-        "ocr": 71.9,
-        "english": 85.1,
         "chinese": 86.4,
         "humor": 80.1,
-        "homework": 68.2
+        "ocr": 71.9,
+        "english": 85.1,
+        "homework": 68.2,
+        "creative_writing_vision": 65.6
       }
     },
     {
@@ -602,13 +602,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 78.2,
         "diagram": 64.6,
-        "ocr": 69.9,
-        "english": 83.9,
         "chinese": 84.4,
         "humor": 69.6,
-        "homework": 75.3
+        "ocr": 69.9,
+        "english": 83.9,
+        "homework": 75.3,
+        "creative_writing_vision": 78.2
       }
     },
     {
@@ -623,13 +623,13 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 74.7,
         "diagram": 64.0,
-        "ocr": 71.4,
-        "english": 82.7,
         "chinese": 90.0,
         "humor": 63.7,
-        "homework": 84.2
+        "ocr": 71.4,
+        "english": 82.7,
+        "homework": 84.2,
+        "creative_writing_vision": 74.7
       }
     },
     {
@@ -644,15 +644,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 87.2,
-        "captioning": 79.6,
         "diagram": 60.0,
-        "ocr": 69.1,
-        "english": 82.1,
         "chinese": 82.6,
-        "entity_recognition": 92.6,
         "humor": 79.2,
-        "homework": 80.0
+        "ocr": 69.1,
+        "captioning": 79.6,
+        "english": 82.1,
+        "homework": 80.0,
+        "entity_recognition": 92.6,
+        "creative_writing_vision": 87.2
       }
     },
     {
@@ -667,13 +667,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 79.3,
         "diagram": 67.1,
-        "ocr": 69.7,
-        "english": 84.0,
         "chinese": 82.8,
         "humor": 67.4,
-        "homework": 90.4
+        "ocr": 69.7,
+        "english": 84.0,
+        "homework": 90.4,
+        "creative_writing_vision": 79.3
       }
     },
     {
@@ -688,14 +688,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 71.8,
         "diagram": 64.7,
+        "chinese": 78.8,
+        "humor": 61.8,
         "ocr": 70.8,
         "english": 86.7,
-        "chinese": 78.8,
+        "homework": 79.1,
         "entity_recognition": 27.7,
-        "humor": 61.8,
-        "homework": 79.1
+        "creative_writing_vision": 71.8
       }
     },
     {
@@ -710,13 +710,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 72.1,
         "diagram": 62.8,
-        "ocr": 69.4,
-        "english": 84.5,
         "chinese": 85.7,
         "humor": 73.5,
-        "homework": 78.5
+        "ocr": 69.4,
+        "english": 84.5,
+        "homework": 78.5,
+        "creative_writing_vision": 72.1
       }
     },
     {
@@ -731,13 +731,13 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 77.0,
         "diagram": 64.9,
-        "ocr": 69.1,
-        "english": 83.6,
         "chinese": 78.6,
         "humor": 57.6,
-        "homework": 77.7
+        "ocr": 69.1,
+        "english": 83.6,
+        "homework": 77.7,
+        "creative_writing_vision": 77.0
       }
     },
     {
@@ -752,13 +752,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 70.0,
         "diagram": 64.8,
-        "ocr": 70.1,
-        "english": 84.0,
         "chinese": 82.5,
         "humor": 67.8,
-        "homework": 91.7
+        "ocr": 70.1,
+        "english": 84.0,
+        "homework": 91.7,
+        "creative_writing_vision": 70.0
       }
     },
     {
@@ -773,15 +773,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 76.9,
-        "captioning": 49.8,
         "diagram": 59.5,
-        "ocr": 67.7,
-        "english": 82.1,
         "chinese": 82.1,
-        "entity_recognition": 42.5,
         "humor": 73.2,
-        "homework": 79.2
+        "ocr": 67.7,
+        "captioning": 49.8,
+        "english": 82.1,
+        "homework": 79.2,
+        "entity_recognition": 42.5,
+        "creative_writing_vision": 76.9
       }
     },
     {
@@ -814,13 +814,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 68.6,
         "diagram": 60.3,
-        "ocr": 68.6,
-        "english": 83.0,
         "chinese": 83.3,
         "humor": 67.3,
-        "homework": 72.8
+        "ocr": 68.6,
+        "english": 83.0,
+        "homework": 72.8,
+        "creative_writing_vision": 68.6
       }
     },
     {
@@ -835,13 +835,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 59.9,
         "diagram": 58.6,
-        "ocr": 67.4,
-        "english": 82.8,
         "chinese": 82.2,
         "humor": 55.5,
-        "homework": 71.3
+        "ocr": 67.4,
+        "english": 82.8,
+        "homework": 71.3,
+        "creative_writing_vision": 59.9
       }
     },
     {
@@ -856,13 +856,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 65.9,
         "diagram": 60.0,
-        "ocr": 67.1,
-        "english": 85.9,
         "chinese": 84.4,
         "humor": 72.8,
-        "homework": 67.7
+        "ocr": 67.1,
+        "english": 85.9,
+        "homework": 67.7,
+        "creative_writing_vision": 65.9
       }
     },
     {
@@ -877,13 +877,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 63.6,
         "diagram": 61.3,
-        "ocr": 67.6,
-        "english": 82.0,
         "chinese": 83.7,
         "humor": 63.0,
-        "homework": 78.9
+        "ocr": 67.6,
+        "english": 82.0,
+        "homework": 78.9,
+        "creative_writing_vision": 63.6
       }
     },
     {
@@ -898,11 +898,11 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 42.7,
         "diagram": 65.9,
         "ocr": 68.0,
         "english": 83.3,
-        "homework": 68.3
+        "homework": 68.3,
+        "creative_writing_vision": 42.7
       }
     },
     {
@@ -917,13 +917,13 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 61.0,
         "diagram": 60.9,
-        "ocr": 65.5,
-        "english": 81.3,
         "chinese": 81.5,
         "humor": 57.1,
-        "homework": 78.3
+        "ocr": 65.5,
+        "english": 81.3,
+        "homework": 78.3,
+        "creative_writing_vision": 61.0
       }
     },
     {
@@ -938,13 +938,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 64.8,
         "diagram": 57.6,
-        "ocr": 66.1,
-        "english": 81.0,
         "chinese": 79.3,
         "humor": 70.3,
-        "homework": 70.7
+        "ocr": 66.1,
+        "english": 81.0,
+        "homework": 70.7,
+        "creative_writing_vision": 64.8
       }
     },
     {
@@ -959,15 +959,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 70.6,
-        "captioning": 67.5,
         "diagram": 58.3,
-        "ocr": 64.9,
-        "english": 82.3,
         "chinese": 81.4,
-        "entity_recognition": 68.9,
         "humor": 74.9,
-        "homework": 72.8
+        "ocr": 64.9,
+        "captioning": 67.5,
+        "english": 82.3,
+        "homework": 72.8,
+        "entity_recognition": 68.9,
+        "creative_writing_vision": 70.6
       }
     },
     {
@@ -982,14 +982,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 57.1,
         "diagram": 58.9,
+        "chinese": 69.8,
+        "humor": 56.0,
         "ocr": 64.5,
         "english": 82.4,
-        "chinese": 69.8,
+        "homework": 69.0,
         "entity_recognition": 50.2,
-        "humor": 56.0,
-        "homework": 69.0
+        "creative_writing_vision": 57.1
       }
     },
     {
@@ -1022,11 +1022,11 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 74.4,
         "diagram": 59.5,
         "ocr": 63.1,
         "english": 84.3,
-        "homework": 70.4
+        "homework": 70.4,
+        "creative_writing_vision": 74.4
       }
     },
     {
@@ -1041,15 +1041,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 80.4,
-        "captioning": 63.8,
         "diagram": 56.5,
-        "ocr": 63.7,
-        "english": 79.1,
         "chinese": 80.0,
-        "entity_recognition": 82.1,
         "humor": 73.6,
-        "homework": 74.2
+        "ocr": 63.7,
+        "captioning": 63.8,
+        "english": 79.1,
+        "homework": 74.2,
+        "entity_recognition": 82.1,
+        "creative_writing_vision": 80.4
       }
     },
     {
@@ -1064,13 +1064,13 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 68.3,
         "diagram": 59.2,
-        "ocr": 63.6,
-        "english": 80.7,
         "chinese": 73.6,
         "humor": 68.2,
-        "homework": 64.9
+        "ocr": 63.6,
+        "english": 80.7,
+        "homework": 64.9,
+        "creative_writing_vision": 68.3
       }
     },
     {
@@ -1085,15 +1085,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 68.4,
-        "captioning": 85.2,
         "diagram": 55.7,
-        "ocr": 63.0,
-        "english": 79.5,
         "chinese": 76.7,
-        "entity_recognition": 67.7,
         "humor": 65.3,
-        "homework": 67.3
+        "ocr": 63.0,
+        "captioning": 85.2,
+        "english": 79.5,
+        "homework": 67.3,
+        "entity_recognition": 67.7,
+        "creative_writing_vision": 68.4
       }
     },
     {
@@ -1108,14 +1108,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 72.5,
         "diagram": 54.0,
+        "chinese": 77.6,
+        "humor": 73.6,
         "ocr": 62.0,
         "english": 80.7,
-        "chinese": 77.6,
+        "homework": 62.4,
         "entity_recognition": 64.3,
-        "humor": 73.6,
-        "homework": 62.4
+        "creative_writing_vision": 72.5
       }
     },
     {
@@ -1130,15 +1130,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 67.8,
-        "captioning": 57.6,
         "diagram": 56.7,
-        "ocr": 63.2,
-        "english": 81.2,
         "chinese": 79.2,
-        "entity_recognition": 61.5,
         "humor": 66.6,
-        "homework": 71.6
+        "ocr": 63.2,
+        "captioning": 57.6,
+        "english": 81.2,
+        "homework": 71.6,
+        "entity_recognition": 61.5,
+        "creative_writing_vision": 67.8
       }
     },
     {
@@ -1153,13 +1153,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 59.0,
         "diagram": 62.0,
-        "ocr": 64.4,
-        "english": 82.7,
         "chinese": 81.5,
         "humor": 46.7,
-        "homework": 68.5
+        "ocr": 64.4,
+        "english": 82.7,
+        "homework": 68.5,
+        "creative_writing_vision": 59.0
       }
     },
     {
@@ -1174,14 +1174,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 75.2,
         "diagram": 52.3,
+        "chinese": 76.8,
+        "humor": 74.3,
         "ocr": 60.6,
         "english": 80.1,
-        "chinese": 76.8,
+        "homework": 64.9,
         "entity_recognition": 59.5,
-        "humor": 74.3,
-        "homework": 64.9
+        "creative_writing_vision": 75.2
       }
     },
     {
@@ -1196,15 +1196,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 65.8,
-        "captioning": 79.1,
         "diagram": 53.4,
-        "ocr": 62.3,
-        "english": 78.6,
         "chinese": 79.1,
-        "entity_recognition": 22.7,
         "humor": 71.9,
-        "homework": 71.7
+        "ocr": 62.3,
+        "captioning": 79.1,
+        "english": 78.6,
+        "homework": 71.7,
+        "entity_recognition": 22.7,
+        "creative_writing_vision": 65.8
       }
     },
     {
@@ -1219,13 +1219,13 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 65.6,
         "diagram": 55.6,
-        "ocr": 61.2,
-        "english": 79.5,
         "chinese": 77.1,
         "humor": 37.2,
-        "homework": 67.3
+        "ocr": 61.2,
+        "english": 79.5,
+        "homework": 67.3,
+        "creative_writing_vision": 65.6
       }
     },
     {
@@ -1240,13 +1240,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 64.8,
         "diagram": 57.0,
-        "ocr": 62.2,
-        "english": 80.7,
         "chinese": 72.2,
         "humor": 43.8,
-        "homework": 80.8
+        "ocr": 62.2,
+        "english": 80.7,
+        "homework": 80.8,
+        "creative_writing_vision": 64.8
       }
     },
     {
@@ -1261,13 +1261,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 53.3,
         "diagram": 54.2,
-        "ocr": 62.3,
-        "english": 81.7,
         "chinese": 83.3,
         "humor": 52.9,
-        "homework": 65.3
+        "ocr": 62.3,
+        "english": 81.7,
+        "homework": 65.3,
+        "creative_writing_vision": 53.3
       }
     },
     {
@@ -1282,13 +1282,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 70.9,
         "diagram": 48.5,
-        "ocr": 58.5,
-        "english": 80.0,
         "chinese": 73.9,
         "humor": 62.4,
-        "homework": 67.6
+        "ocr": 58.5,
+        "english": 80.0,
+        "homework": 67.6,
+        "creative_writing_vision": 70.9
       }
     },
     {
@@ -1303,13 +1303,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 58.5,
         "diagram": 51.7,
-        "ocr": 59.7,
-        "english": 79.1,
         "chinese": 82.4,
         "humor": 52.7,
-        "homework": 59.6
+        "ocr": 59.7,
+        "english": 79.1,
+        "homework": 59.6,
+        "creative_writing_vision": 58.5
       }
     },
     {
@@ -1324,13 +1324,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 65.4,
         "diagram": 55.5,
-        "ocr": 58.9,
-        "english": 78.5,
         "chinese": 72.2,
         "humor": 70.0,
-        "homework": 53.1
+        "ocr": 58.9,
+        "english": 78.5,
+        "homework": 53.1,
+        "creative_writing_vision": 65.4
       }
     },
     {
@@ -1345,15 +1345,15 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 69.1,
-        "captioning": 69.8,
         "diagram": 53.2,
-        "ocr": 58.2,
-        "english": 77.7,
         "chinese": 71.4,
-        "entity_recognition": 43.8,
         "humor": 66.8,
-        "homework": 64.5
+        "ocr": 58.2,
+        "captioning": 69.8,
+        "english": 77.7,
+        "homework": 64.5,
+        "entity_recognition": 43.8,
+        "creative_writing_vision": 69.1
       }
     },
     {
@@ -1368,12 +1368,12 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 48.8,
         "diagram": 54.9,
+        "chinese": 74.5,
         "ocr": 59.5,
         "english": 75.8,
-        "chinese": 74.5,
-        "homework": 82.7
+        "homework": 82.7,
+        "creative_writing_vision": 48.8
       }
     },
     {
@@ -1388,14 +1388,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 56.4,
         "diagram": 53.5,
+        "chinese": 77.8,
+        "humor": 54.1,
         "ocr": 58.7,
         "english": 79.5,
-        "chinese": 77.8,
+        "homework": 61.1,
         "entity_recognition": 25.0,
-        "humor": 54.1,
-        "homework": 61.1
+        "creative_writing_vision": 56.4
       }
     },
     {
@@ -1410,14 +1410,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 56.6,
         "diagram": 54.8,
+        "chinese": 81.2,
+        "humor": 51.2,
         "ocr": 59.2,
         "english": 79.4,
-        "chinese": 81.2,
+        "homework": 59.2,
         "entity_recognition": 25.9,
-        "humor": 51.2,
-        "homework": 59.2
+        "creative_writing_vision": 56.6
       }
     },
     {
@@ -1432,13 +1432,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 56.6,
         "diagram": 45.1,
-        "ocr": 56.8,
-        "english": 77.0,
         "chinese": 70.8,
         "humor": 37.0,
-        "homework": 56.9
+        "ocr": 56.8,
+        "english": 77.0,
+        "homework": 56.9,
+        "creative_writing_vision": 56.6
       }
     },
     {
@@ -1453,15 +1453,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 51.6,
-        "captioning": 77.1,
         "diagram": 50.8,
-        "ocr": 57.7,
-        "english": 78.6,
         "chinese": 73.5,
-        "entity_recognition": 51.9,
         "humor": 44.0,
-        "homework": 66.4
+        "ocr": 57.7,
+        "captioning": 77.1,
+        "english": 78.6,
+        "homework": 66.4,
+        "entity_recognition": 51.9,
+        "creative_writing_vision": 51.6
       }
     },
     {
@@ -1476,15 +1476,15 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 53.4,
-        "captioning": 69.1,
         "diagram": 53.7,
-        "ocr": 59.2,
-        "english": 76.5,
         "chinese": 77.8,
-        "entity_recognition": 43.6,
         "humor": 52.9,
-        "homework": 65.0
+        "ocr": 59.2,
+        "captioning": 69.1,
+        "english": 76.5,
+        "homework": 65.0,
+        "entity_recognition": 43.6,
+        "creative_writing_vision": 53.4
       }
     },
     {
@@ -1499,14 +1499,14 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 52.4,
         "diagram": 53.6,
+        "chinese": 74.6,
+        "humor": 57.1,
         "ocr": 58.1,
         "english": 76.4,
-        "chinese": 74.6,
+        "homework": 68.8,
         "entity_recognition": 39.2,
-        "humor": 57.1,
-        "homework": 68.8
+        "creative_writing_vision": 52.4
       }
     },
     {
@@ -1521,13 +1521,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 43.2,
         "diagram": 56.1,
-        "ocr": 59.9,
-        "english": 78.9,
         "chinese": 79.3,
         "humor": 39.5,
-        "homework": 65.0
+        "ocr": 59.9,
+        "english": 78.9,
+        "homework": 65.0,
+        "creative_writing_vision": 43.2
       }
     },
     {
@@ -1542,13 +1542,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 52.4,
         "diagram": 49.4,
-        "ocr": 57.2,
-        "english": 77.4,
         "chinese": 76.7,
         "humor": 60.6,
-        "homework": 58.4
+        "ocr": 57.2,
+        "english": 77.4,
+        "homework": 58.4,
+        "creative_writing_vision": 52.4
       }
     },
     {
@@ -1563,15 +1563,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 64.6,
-        "captioning": 57.9,
         "diagram": 50.3,
-        "ocr": 56.7,
-        "english": 76.3,
         "chinese": 68.1,
-        "entity_recognition": 50.8,
         "humor": 60.3,
-        "homework": 55.5
+        "ocr": 56.7,
+        "captioning": 57.9,
+        "english": 76.3,
+        "homework": 55.5,
+        "entity_recognition": 50.8,
+        "creative_writing_vision": 64.6
       }
     },
     {
@@ -1586,15 +1586,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 62.0,
-        "captioning": 65.4,
         "diagram": 47.1,
-        "ocr": 56.0,
-        "english": 74.3,
         "chinese": 72.4,
-        "entity_recognition": 78.9,
         "humor": 68.3,
-        "homework": 62.3
+        "ocr": 56.0,
+        "captioning": 65.4,
+        "english": 74.3,
+        "homework": 62.3,
+        "entity_recognition": 78.9,
+        "creative_writing_vision": 62.0
       }
     },
     {
@@ -1609,15 +1609,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 53.3,
-        "captioning": 36.0,
         "diagram": 49.2,
-        "ocr": 55.3,
-        "english": 76.9,
         "chinese": 77.1,
-        "entity_recognition": 33.2,
         "humor": 52.1,
-        "homework": 56.1
+        "ocr": 55.3,
+        "captioning": 36.0,
+        "english": 76.9,
+        "homework": 56.1,
+        "entity_recognition": 33.2,
+        "creative_writing_vision": 53.3
       }
     },
     {
@@ -1632,12 +1632,12 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 38.4,
         "diagram": 54.2,
+        "chinese": 76.4,
         "ocr": 58.9,
         "english": 75.1,
-        "chinese": 76.4,
-        "homework": 70.8
+        "homework": 70.8,
+        "creative_writing_vision": 38.4
       }
     },
     {
@@ -1652,13 +1652,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 43.3,
         "diagram": 50.3,
-        "ocr": 54.9,
-        "english": 76.6,
         "chinese": 74.5,
         "humor": 41.7,
-        "homework": 54.6
+        "ocr": 54.9,
+        "english": 76.6,
+        "homework": 54.6,
+        "creative_writing_vision": 43.3
       }
     },
     {
@@ -1673,11 +1673,11 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 32.5,
         "diagram": 51.5,
         "ocr": 56.8,
         "english": 74.4,
-        "homework": 76.6
+        "homework": 76.6,
+        "creative_writing_vision": 32.5
       }
     },
     {
@@ -1692,15 +1692,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 59.8,
-        "captioning": 75.6,
         "diagram": 48.0,
-        "ocr": 53.4,
-        "english": 75.6,
         "chinese": 73.7,
-        "entity_recognition": 53.2,
         "humor": 51.0,
-        "homework": 52.0
+        "ocr": 53.4,
+        "captioning": 75.6,
+        "english": 75.6,
+        "homework": 52.0,
+        "entity_recognition": 53.2,
+        "creative_writing_vision": 59.8
       }
     },
     {
@@ -1715,13 +1715,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 40.3,
         "diagram": 51.5,
-        "ocr": 57.0,
-        "english": 72.2,
         "chinese": 69.9,
         "humor": 29.2,
-        "homework": 73.9
+        "ocr": 57.0,
+        "english": 72.2,
+        "homework": 73.9,
+        "creative_writing_vision": 40.3
       }
     },
     {
@@ -1736,15 +1736,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 48.4,
-        "captioning": 53.5,
         "diagram": 49.7,
-        "ocr": 55.6,
-        "english": 74.1,
         "chinese": 70.7,
-        "entity_recognition": 36.7,
         "humor": 48.3,
-        "homework": 66.2
+        "ocr": 55.6,
+        "captioning": 53.5,
+        "english": 74.1,
+        "homework": 66.2,
+        "entity_recognition": 36.7,
+        "creative_writing_vision": 48.4
       }
     },
     {
@@ -1759,13 +1759,13 @@
       "effort": "xHigh",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 44.1,
         "diagram": 52.0,
-        "ocr": 55.0,
-        "english": 74.3,
         "chinese": 73.4,
         "humor": 42.8,
-        "homework": 69.6
+        "ocr": 55.0,
+        "english": 74.3,
+        "homework": 69.6,
+        "creative_writing_vision": 44.1
       }
     },
     {
@@ -1780,13 +1780,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 38.8,
         "diagram": 51.2,
-        "ocr": 53.8,
-        "english": 76.2,
         "chinese": 74.3,
         "humor": 35.2,
-        "homework": 55.7
+        "ocr": 53.8,
+        "english": 76.2,
+        "homework": 55.7,
+        "creative_writing_vision": 38.8
       }
     },
     {
@@ -1801,14 +1801,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 57.0,
         "diagram": 46.9,
+        "chinese": 68.7,
+        "humor": 50.1,
         "ocr": 52.3,
         "english": 74.9,
-        "chinese": 68.7,
+        "homework": 50.5,
         "entity_recognition": 37.5,
-        "humor": 50.1,
-        "homework": 50.5
+        "creative_writing_vision": 57.0
       }
     },
     {
@@ -1823,13 +1823,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 43.8,
         "diagram": 50.8,
-        "ocr": 51.9,
-        "english": 76.2,
         "chinese": 66.9,
         "humor": 50.7,
-        "homework": 44.2
+        "ocr": 51.9,
+        "english": 76.2,
+        "homework": 44.2,
+        "creative_writing_vision": 43.8
       }
     },
     {
@@ -1844,13 +1844,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 53.5,
         "diagram": 46.2,
-        "ocr": 50.5,
-        "english": 74.4,
         "chinese": 66.3,
         "humor": 47.2,
-        "homework": 39.4
+        "ocr": 50.5,
+        "english": 74.4,
+        "homework": 39.4,
+        "creative_writing_vision": 53.5
       }
     },
     {
@@ -1865,15 +1865,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 45.0,
-        "captioning": 53.2,
         "diagram": 40.9,
-        "ocr": 47.6,
-        "english": 72.1,
         "chinese": 65.0,
-        "entity_recognition": 44.7,
         "humor": 49.9,
-        "homework": 48.4
+        "ocr": 47.6,
+        "captioning": 53.2,
+        "english": 72.1,
+        "homework": 48.4,
+        "entity_recognition": 44.7,
+        "creative_writing_vision": 45.0
       }
     },
     {
@@ -1888,13 +1888,13 @@
       "effort": "Max",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 44.0,
         "diagram": 45.8,
-        "ocr": 49.0,
-        "english": 70.7,
         "chinese": 68.0,
         "humor": 29.9,
-        "homework": 61.4
+        "ocr": 49.0,
+        "english": 70.7,
+        "homework": 61.4,
+        "creative_writing_vision": 44.0
       }
     },
     {
@@ -1926,15 +1926,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 48.3,
-        "captioning": 52.1,
         "diagram": 39.6,
-        "ocr": 47.6,
-        "english": 69.9,
         "chinese": 63.0,
-        "entity_recognition": 32.5,
         "humor": 39.2,
-        "homework": 54.3
+        "ocr": 47.6,
+        "captioning": 52.1,
+        "english": 69.9,
+        "homework": 54.3,
+        "entity_recognition": 32.5,
+        "creative_writing_vision": 48.3
       }
     },
     {
@@ -1949,15 +1949,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 56.4,
-        "captioning": 65.8,
         "diagram": 36.5,
-        "ocr": 40.8,
-        "english": 72.3,
         "chinese": 67.4,
-        "entity_recognition": 70.8,
         "humor": 44.0,
-        "homework": 22.6
+        "ocr": 40.8,
+        "captioning": 65.8,
+        "english": 72.3,
+        "homework": 22.6,
+        "entity_recognition": 70.8,
+        "creative_writing_vision": 56.4
       }
     },
     {
@@ -1972,13 +1972,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 37.9,
         "diagram": 43.4,
-        "ocr": 47.5,
-        "english": 74.4,
         "chinese": 66.2,
         "humor": 28.1,
-        "homework": 49.9
+        "ocr": 47.5,
+        "english": 74.4,
+        "homework": 49.9,
+        "creative_writing_vision": 37.9
       }
     },
     {
@@ -1993,15 +1993,15 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 38.4,
-        "captioning": 50.4,
         "diagram": 42.6,
-        "ocr": 46.7,
-        "english": 71.6,
         "chinese": 64.7,
-        "entity_recognition": 57.9,
         "humor": 43.6,
-        "homework": 45.2
+        "ocr": 46.7,
+        "captioning": 50.4,
+        "english": 71.6,
+        "homework": 45.2,
+        "entity_recognition": 57.9,
+        "creative_writing_vision": 38.4
       }
     },
     {
@@ -2016,12 +2016,12 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 45.5,
         "diagram": 38.5,
+        "chinese": 61.6,
         "ocr": 45.9,
         "english": 71.1,
-        "chinese": 61.6,
-        "homework": 48.6
+        "homework": 48.6,
+        "creative_writing_vision": 45.5
       }
     },
     {
@@ -2036,15 +2036,15 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 37.2,
-        "captioning": 54.3,
         "diagram": 36.1,
-        "ocr": 41.8,
-        "english": 71.1,
         "chinese": 60.8,
-        "entity_recognition": 40.9,
         "humor": 42.9,
-        "homework": 39.1
+        "ocr": 41.8,
+        "captioning": 54.3,
+        "english": 71.1,
+        "homework": 39.1,
+        "entity_recognition": 40.9,
+        "creative_writing_vision": 37.2
       }
     },
     {
@@ -2059,14 +2059,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 56.7,
         "diagram": 38.6,
+        "chinese": 64.2,
+        "humor": 57.7,
         "ocr": 40.8,
         "english": 71.8,
-        "chinese": 64.2,
+        "homework": 23.5,
         "entity_recognition": 53.9,
-        "humor": 57.7,
-        "homework": 23.5
+        "creative_writing_vision": 56.7
       }
     },
     {
@@ -2081,11 +2081,11 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 5.8,
         "diagram": 41.3,
         "ocr": 47.8,
         "english": 69.7,
-        "homework": 56.9
+        "homework": 56.9,
+        "creative_writing_vision": 5.8
       }
     },
     {
@@ -2100,13 +2100,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 41.4,
         "diagram": 34.4,
-        "ocr": 42.8,
-        "english": 68.4,
         "chinese": 64.0,
         "humor": 28.3,
-        "homework": 40.2
+        "ocr": 42.8,
+        "english": 68.4,
+        "homework": 40.2,
+        "creative_writing_vision": 41.4
       }
     },
     {
@@ -2121,14 +2121,14 @@
       "effort": "High",
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 30.3,
         "diagram": 38.3,
+        "chinese": 64.0,
+        "humor": 25.6,
         "ocr": 43.2,
         "english": 68.5,
-        "chinese": 64.0,
+        "homework": 44.3,
         "entity_recognition": 0.3,
-        "humor": 25.6,
-        "homework": 44.3
+        "creative_writing_vision": 30.3
       }
     },
     {
@@ -2143,8 +2143,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 66.4,
-        "chinese": 53.5
+        "chinese": 53.5,
+        "english": 66.4
       }
     },
     {
@@ -2159,15 +2159,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 32.0,
-        "captioning": 50.7,
         "diagram": 34.6,
-        "ocr": 41.3,
-        "english": 68.1,
         "chinese": 61.5,
-        "entity_recognition": 38.2,
         "humor": 40.4,
-        "homework": 48.6
+        "ocr": 41.3,
+        "captioning": 50.7,
+        "english": 68.1,
+        "homework": 48.6,
+        "entity_recognition": 38.2,
+        "creative_writing_vision": 32.0
       }
     },
     {
@@ -2216,15 +2216,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 36.8,
-        "captioning": 43.1,
         "diagram": 31.7,
-        "ocr": 38.5,
-        "english": 66.3,
         "chinese": 56.9,
-        "entity_recognition": 21.9,
         "humor": 35.1,
-        "homework": 30.5
+        "ocr": 38.5,
+        "captioning": 43.1,
+        "english": 66.3,
+        "homework": 30.5,
+        "entity_recognition": 21.9,
+        "creative_writing_vision": 36.8
       }
     },
     {
@@ -2257,15 +2257,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 37.9,
-        "captioning": 39.1,
         "diagram": 30.2,
-        "ocr": 38.3,
-        "english": 66.4,
         "chinese": 55.3,
-        "entity_recognition": 22.2,
         "humor": 33.5,
-        "homework": 39.9
+        "ocr": 38.3,
+        "captioning": 39.1,
+        "english": 66.4,
+        "homework": 39.9,
+        "entity_recognition": 22.2,
+        "creative_writing_vision": 37.9
       }
     },
     {
@@ -2280,13 +2280,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 0.0,
         "diagram": 37.6,
-        "ocr": 40.9,
-        "english": 67.5,
         "chinese": 57.6,
         "humor": 0.0,
-        "homework": 51.2
+        "ocr": 40.9,
+        "english": 67.5,
+        "homework": 51.2,
+        "creative_writing_vision": 0.0
       }
     },
     {
@@ -2318,11 +2318,11 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 25.0,
         "diagram": 33.4,
         "ocr": 34.8,
         "english": 66.1,
-        "homework": 50.0
+        "homework": 50.0,
+        "creative_writing_vision": 25.0
       }
     },
     {
@@ -2391,15 +2391,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 44.2,
-        "captioning": 29.3,
         "diagram": 28.6,
-        "ocr": 34.8,
-        "english": 64.3,
         "chinese": 56.3,
-        "entity_recognition": 3.5,
         "humor": 28.0,
-        "homework": 20.6
+        "ocr": 34.8,
+        "captioning": 29.3,
+        "english": 64.3,
+        "homework": 20.6,
+        "entity_recognition": 3.5,
+        "creative_writing_vision": 44.2
       }
     },
     {
@@ -2432,8 +2432,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 61.1,
-        "chinese": 64.6
+        "chinese": 64.6,
+        "english": 61.1
       }
     },
     {
@@ -2448,15 +2448,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 35.7,
-        "captioning": 32.5,
         "diagram": 23.2,
-        "ocr": 29.3,
-        "english": 65.9,
         "chinese": 51.1,
-        "entity_recognition": 27.1,
         "humor": 26.9,
-        "homework": 18.1
+        "ocr": 29.3,
+        "captioning": 32.5,
+        "english": 65.9,
+        "homework": 18.1,
+        "entity_recognition": 27.1,
+        "creative_writing_vision": 35.7
       }
     },
     {
@@ -2471,12 +2471,12 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 12.3,
         "diagram": 30.1,
+        "chinese": 61.3,
         "ocr": 33.4,
         "english": 64.2,
-        "chinese": 61.3,
-        "homework": 16.6
+        "homework": 16.6,
+        "creative_writing_vision": 12.3
       }
     },
     {
@@ -2491,8 +2491,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 60.5,
-        "chinese": 55.6
+        "chinese": 55.6,
+        "english": 60.5
       }
     },
     {
@@ -2508,10 +2508,10 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "diagram": 18.7,
-        "ocr": 27.9,
-        "english": 62.6,
         "chinese": 53.5,
         "humor": 4.6,
+        "ocr": 27.9,
+        "english": 62.6,
         "homework": 17.6
       }
     },
@@ -2527,14 +2527,14 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 34.6,
-        "captioning": 24.3,
         "diagram": 21.3,
-        "ocr": 26.8,
-        "english": 63.4,
         "chinese": 48.0,
         "humor": 26.5,
-        "homework": 24.7
+        "ocr": 26.8,
+        "captioning": 24.3,
+        "english": 63.4,
+        "homework": 24.7,
+        "creative_writing_vision": 34.6
       }
     },
     {
@@ -2549,15 +2549,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 24.3,
-        "captioning": 11.1,
         "diagram": 23.0,
-        "ocr": 28.5,
-        "english": 62.9,
         "chinese": 50.9,
-        "entity_recognition": 0.0,
         "humor": 19.1,
-        "homework": 20.8
+        "ocr": 28.5,
+        "captioning": 11.1,
+        "english": 62.9,
+        "homework": 20.8,
+        "entity_recognition": 0.0,
+        "creative_writing_vision": 24.3
       }
     },
     {
@@ -2606,9 +2606,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "diagram": 22.4,
+        "chinese": 53.0,
         "ocr": 29.4,
         "english": 57.0,
-        "chinese": 53.0,
         "homework": 35.5
       }
     },
@@ -2624,15 +2624,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 37.4,
-        "captioning": 0.0,
         "diagram": 15.0,
-        "ocr": 22.5,
-        "english": 60.9,
         "chinese": 51.2,
-        "entity_recognition": 5.2,
         "humor": 16.4,
-        "homework": 23.7
+        "ocr": 22.5,
+        "captioning": 0.0,
+        "english": 60.9,
+        "homework": 23.7,
+        "entity_recognition": 5.2,
+        "creative_writing_vision": 37.4
       }
     },
     {
@@ -2647,13 +2647,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 6.5,
         "diagram": 16.9,
-        "ocr": 25.2,
-        "english": 58.7,
         "chinese": 46.5,
         "humor": 0.9,
-        "homework": 19.7
+        "ocr": 25.2,
+        "english": 58.7,
+        "homework": 19.7,
+        "creative_writing_vision": 6.5
       }
     },
     {
@@ -2668,8 +2668,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 60.1,
-        "chinese": 46.3
+        "chinese": 46.3,
+        "english": 60.1
       }
     },
     {
@@ -2684,8 +2684,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 58.2,
-        "chinese": 45.4
+        "chinese": 45.4,
+        "english": 58.2
       }
     },
     {
@@ -2700,15 +2700,15 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 16.2,
-        "captioning": 32.1,
         "diagram": 13.4,
-        "ocr": 21.9,
-        "english": 60.0,
         "chinese": 49.6,
-        "entity_recognition": 6.7,
         "humor": 17.6,
-        "homework": 17.5
+        "ocr": 21.9,
+        "captioning": 32.1,
+        "english": 60.0,
+        "homework": 17.5,
+        "entity_recognition": 6.7,
+        "creative_writing_vision": 16.2
       }
     },
     {
@@ -2724,9 +2724,9 @@
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
         "diagram": 17.0,
+        "chinese": 42.8,
         "ocr": 24.0,
         "english": 53.8,
-        "chinese": 42.8,
         "homework": 5.7
       }
     },
@@ -2757,8 +2757,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 52.9,
-        "chinese": 40.3
+        "chinese": 40.3,
+        "english": 52.9
       }
     },
     {
@@ -2773,13 +2773,13 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "creative_writing_vision": 17.1,
         "diagram": 14.9,
-        "ocr": 17.4,
-        "english": 57.5,
         "chinese": 40.4,
         "humor": 1.7,
-        "homework": 14.0
+        "ocr": 17.4,
+        "english": 57.5,
+        "homework": 14.0,
+        "creative_writing_vision": 17.1
       }
     },
     {
@@ -2794,8 +2794,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 52.2,
-        "chinese": 40.7
+        "chinese": 40.7,
+        "english": 52.2
       }
     },
     {
@@ -2810,8 +2810,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 53.3,
-        "chinese": 25.5
+        "chinese": 25.5,
+        "english": 53.3
       }
     },
     {
@@ -2844,8 +2844,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 48.7,
-        "chinese": 29.1
+        "chinese": 29.1,
+        "english": 48.7
       }
     },
     {
@@ -2860,8 +2860,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 49.4,
-        "chinese": 36.1
+        "chinese": 36.1,
+        "english": 49.4
       }
     },
     {
@@ -2876,8 +2876,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 47.4,
-        "chinese": 26.3
+        "chinese": 26.3,
+        "english": 47.4
       }
     },
     {
@@ -2909,8 +2909,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 44.2,
-        "chinese": 26.8
+        "chinese": 26.8,
+        "english": 44.2
       }
     },
     {
@@ -2925,8 +2925,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 44.1,
-        "chinese": 22.4
+        "chinese": 22.4,
+        "english": 44.1
       }
     },
     {
@@ -2971,8 +2971,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 40.7,
-        "chinese": 34.0
+        "chinese": 34.0,
+        "english": 40.7
       }
     },
     {
@@ -3002,8 +3002,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 43.8,
-        "chinese": 15.7
+        "chinese": 15.7,
+        "english": 43.8
       }
     },
     {
@@ -3018,8 +3018,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 34.1,
-        "chinese": 19.5
+        "chinese": 19.5,
+        "english": 34.1
       }
     },
     {
@@ -3034,8 +3034,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 39.1,
-        "chinese": 8.7
+        "chinese": 8.7,
+        "english": 39.1
       }
     },
     {
@@ -3050,8 +3050,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 35.6,
-        "chinese": 11.4
+        "chinese": 11.4,
+        "english": 35.6
       }
     },
     {
@@ -3066,8 +3066,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 35.7,
-        "chinese": 13.1
+        "chinese": 13.1,
+        "english": 35.7
       }
     },
     {
@@ -3082,8 +3082,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 37.6,
-        "chinese": 32.8
+        "chinese": 32.8,
+        "english": 37.6
       }
     },
     {
@@ -3098,8 +3098,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 33.0,
-        "chinese": 11.7
+        "chinese": 11.7,
+        "english": 33.0
       }
     },
     {
@@ -3159,8 +3159,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 31.7,
-        "chinese": 20.5
+        "chinese": 20.5,
+        "english": 31.7
       }
     },
     {
@@ -3175,8 +3175,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 26.9,
-        "chinese": 9.8
+        "chinese": 9.8,
+        "english": 26.9
       }
     },
     {
@@ -3221,8 +3221,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 30.0,
-        "chinese": 4.7
+        "chinese": 4.7,
+        "english": 30.0
       }
     },
     {
@@ -3237,8 +3237,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 32.9,
-        "chinese": 0.0
+        "chinese": 0.0,
+        "english": 32.9
       }
     },
     {
@@ -3253,8 +3253,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 21.0,
-        "chinese": 4.8
+        "chinese": 4.8,
+        "english": 21.0
       }
     },
     {
@@ -3269,8 +3269,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 27.9,
-        "chinese": 11.3
+        "chinese": 11.3,
+        "english": 27.9
       }
     },
     {
@@ -3300,8 +3300,8 @@
       "effort": null,
       "url": "https://lmarena.ai/leaderboard",
       "subscores": {
-        "english": 25.0,
-        "chinese": 4.7
+        "chinese": 4.7,
+        "english": 25.0
       }
     },
     {
