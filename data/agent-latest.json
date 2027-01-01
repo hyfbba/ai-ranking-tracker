@@ -1,7 +1,7 @@
 {
   "board": "agent",
   "source": "BenchLeader",
-  "fetchedAt": 1798778628811,
+  "fetchedAt": 1798812814595,
   "resultDate": null,
   "entries": [
     {
@@ -9,7 +9,7 @@
       "name": "Claude Fable 5.2",
       "vendor": "Anthropic",
       "score": 1440.9,
-      "index": 77.0,
+      "index": 76.9,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-fable-5-2"
@@ -29,7 +29,7 @@
       "name": "Claude Opus 5.5",
       "vendor": "Anthropic",
       "score": 1383.4,
-      "index": 77.2,
+      "index": 77.1,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/claude-opus-5-5"
@@ -59,7 +59,7 @@
       "name": "Gemini 4 Neon",
       "vendor": "Google",
       "score": 1336.4,
-      "index": 78.4,
+      "index": 78.3,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gemini-4-neon"
@@ -69,7 +69,7 @@
       "name": "Gemini 4 Carbon",
       "vendor": "Google",
       "score": 1313.2,
-      "index": 77.2,
+      "index": 77.1,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-carbon"
@@ -169,7 +169,7 @@
       "name": "GPT-6.1 Terra",
       "vendor": "OpenAI",
       "score": 1236.8,
-      "index": 69.3,
+      "index": 69.4,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-1-terra"
@@ -179,7 +179,7 @@
       "name": "Gemini 4 Argon",
       "vendor": "Google",
       "score": 1225.5,
-      "index": 71.1,
+      "index": 71.0,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-4-argon"
@@ -199,7 +199,7 @@
       "name": "MiniMax M4",
       "vendor": "MiniMax",
       "score": 1220.6,
-      "index": 65.1,
+      "index": 65.0,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/minimax-m4"
@@ -249,7 +249,7 @@
       "name": "Claude Fable 5",
       "vendor": "Anthropic",
       "score": 1182.3,
-      "index": 67.8,
+      "index": 67.7,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/claude-fable-5"
@@ -259,7 +259,7 @@
       "name": "GPT-6 Sol",
       "vendor": "OpenAI",
       "score": 1170.5,
-      "index": 67.6,
+      "index": 67.5,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/gpt-6-sol"
@@ -329,7 +329,7 @@
       "name": "GPT-5.6 Sol",
       "vendor": "OpenAI",
       "score": 1141.1,
-      "index": 66.4,
+      "index": 66.3,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gpt-5-6-sol"
@@ -409,7 +409,7 @@
       "name": "Grok 4.7",
       "vendor": "xAI",
       "score": 1104.1,
-      "index": 60.6,
+      "index": 60.5,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/grok-4-7"
@@ -439,7 +439,7 @@
       "name": "Inkling 2 Small",
       "vendor": "其他",
       "score": 1101.9,
-      "index": 58.1,
+      "index": 58.0,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/inkling-2-small"
@@ -469,7 +469,7 @@
       "name": "GLM-5.3",
       "vendor": "Zhipu AI",
       "score": 1098.2,
-      "index": 61.5,
+      "index": 61.4,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/glm-5-3"
@@ -489,7 +489,7 @@
       "name": "Muse Ember 1.1",
       "vendor": "Meta",
       "score": 1091.1,
-      "index": 61.7,
+      "index": 61.8,
       "priceUsdPerM": null,
       "effort": "max",
       "url": "https://benchleader.com/models/muse-ember-1-1"
@@ -509,7 +509,7 @@
       "name": "Qwen4 35B A3B",
       "vendor": "Alibaba",
       "score": 1089.5,
-      "index": 52.1,
+      "index": 52.2,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/qwen4-35b-a3b"
@@ -559,7 +559,7 @@
       "name": "GPT-5.6 Terra",
       "vendor": "OpenAI",
       "score": 1067.6,
-      "index": 61.1,
+      "index": 61.0,
       "priceUsdPerM": null,
       "effort": "xhigh",
       "url": "https://benchleader.com/models/gpt-5-6-terra"
@@ -579,7 +579,7 @@
       "name": "GLM-5.3-Flash",
       "vendor": "Zhipu AI",
       "score": 1060.9,
-      "index": 64.2,
+      "index": 64.1,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/glm-5-3-flash"
@@ -589,7 +589,7 @@
       "name": "Hy4 Flash",
       "vendor": "Tencent",
       "score": 1057.5,
-      "index": 49.8,
+      "index": 49.9,
       "priceUsdPerM": null,
       "effort": null,
       "url": "https://benchleader.com/models/hy4-flash"
@@ -599,7 +599,7 @@
       "name": "Gemini 3.7 Flash",
       "vendor": "Google",
       "score": 1049.7,
-      "index": 65.0,
+      "index": 64.9,
       "priceUsdPerM": null,
       "effort": "high",
       "url": "https://benchleader.com/models/gemini-3-7-flash"
